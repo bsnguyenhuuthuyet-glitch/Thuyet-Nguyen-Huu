@@ -1,0 +1,746 @@
+{
+"vais-cham": [
+[
+0.75,
+"Gãy xương, chấn thương.",
+"gãi xương, chấn thương.",
+1.5
+],
+[
+1.0,
+"Lộ xương, vết thương sâu hoặc chảy máu nhiều.",
+"Lộ xương, vết thương sâu hoặc chảy máu nhiều.",
+2.9
+],
+[
+0.71,
+"Giữ an toàn và gọi một một năm.",
+"Giữ an toàn và gọi 115.",
+1.8
+],
+[
+1.0,
+"Theo dõi ngón tay, ngón chân.",
+"Theo dõi ngón tay, ngón chân.",
+2.2
+],
+[
+0.94,
+"Mỗi ngày xem màu da, độ ấm, cảm giác của các ngón và vùng da ở mép bột.",
+"Mỗi ngày xem màu da, độ ấm, cảm giác của các ngón và vùng da ở mét bột.",
+5.2
+],
+[
+0.33,
+"Ngừng hút thuốc.",
+"Đừng bút thuốc.",
+0.6
+],
+[
+1.0,
+"Hỏi bác sĩ trước khi chuyển giai đoạn, vì mỗi kiểu gãy và mỗi ca mổ có mức chịu lực khác nhau.",
+"Hỏi bác sĩ trước khi chuyển giai đoạn vì mỗi kiểu gãy và mỗi ca mổ có mức chịu lực khác nhau.",
+5.5
+],
+[
+1.0,
+"Phòng ngã cho người lớn tuổi.",
+"phòng ngã cho người lớn tuổi.",
+1.4
+],
+[
+1.0,
+"Nước hầm xương chứa ít canxi và không thay được bữa ăn đủ chất.",
+"Nước hầm xương chứa ít canxi và không thay được bữa ăn đủ chất.",
+3.7
+],
+[
+1.0,
+"Ngày mổ của bạn.",
+"Ngày mổ của bạn.",
+0.8
+],
+[
+0.6,
+"gối duỗi thẳng, nhấc được chân thẳng, sưng giảm dần.",
+"Cối rũi thẳng nhất được chân thẳng xưng giảm dần.",
+3.0
+],
+[
+0.93,
+"Đạp xe tại chỗ nhẹ, nhún gối nông có điểm tựa khi được phép.",
+"Đạp xe tại chỗ nhẹ, nhún khối nông có điểm tựa khi được phép.",
+3.7
+],
+[
+1.0,
+"tập mạnh hơn, bắt đầu chạy.",
+"Tập mạnh hơn, bắt đầu chạy.",
+1.6
+],
+[
+0.88,
+"Một nghiên cứu theo dõi hai năm cho thấy, trong chín tháng đầu, cứ hoãn trở lại thể thao thêm một tháng thì tỷ lệ chấn thương lại giảm khoảng một nửa.",
+"Một nghiên cứu theo dõi 2 năm cho thấy trong 9 tháng đầu cứ hoãn trở lại thể thao thêm 1 tháng thì tỷ lệ chấn thương lại giảm khoảng 1 nửa.",
+8.9
+],
+[
+1.0,
+"Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ.",
+"Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ.",
+3.1
+],
+[
+0.83,
+"Sụn chêm cần thời gian lành, nên lịch tập thường chậm hơn trong bốn đến sáu tuần đầu.",
+"Dụng chêm cần thời gian lành nên lịch tập thường chậm hơn trong 4 đến 6 tuần đầu.",
+5.1
+],
+[
+0.71,
+"Ấn khoeo xuống nẹp, siết cơ đùi.",
+"Ấn Khoao xuống nẹp, xếp cơ đùi",
+2.0
+],
+[
+0.25,
+"Gọi một một năm ngay.",
+"gọi 1-1-5 ngày.",
+1.2
+],
+[
+1.0,
+"Khi còn dùng nạng, lên thì bước chân lành trước, xuống thì đưa nạng và chân mổ xuống trước.",
+"Khi còn dùng nạng lên thì bước chân lành trước, xuống thì đưa nạng và chân mổ xuống trước.",
+5.3
+],
+[
+1.0,
+"Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.",
+"Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.",
+3.7
+],
+[
+0.79,
+"Đau háng đột ngột, dữ dội, thường sau khi cúi, xoay người hoặc ngã.",
+"Đau háng đột một, sữ sội, thường sau khi cúi, xoay người hoặc ngã.",
+4.6
+],
+[
+0.92,
+"Không ăn uống, vì có thể cần gây mê để nắn khớp.",
+"Không ăn uống vì có thể cần cây mê để nắn khớp.",
+3.5
+],
+[
+1.0,
+"Bắt chéo chân.",
+"Bắt chéo chân.",
+0.8
+],
+[
+0.95,
+"Không vừa gập háng sâu, vừa khép gối vào trong, vừa xoay bàn chân ra ngoài hoặc vặn người.",
+"Không vừa gập háng sâu, vừa khép, khối vào trong, vừa xoay bàn chân ra ngoài hoặc vặn người.",
+5.8
+],
+[
+1.0,
+"Khi còn nằm viện, tập đứng và đi bằng khung.",
+"Khi còn nằm viện tập đứng và đi bằng khung,",
+2.5
+],
+[
+0.91,
+"Vẫn kiêng chặt, dù đi lại đã gần như bình thường.",
+"vẫn kiêm chặt, dù đi lại đã gần như bình thường.",
+3.0
+],
+[
+1.0,
+"Khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.",
+"Khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.",
+5.1
+],
+[
+1.0,
+"Chảy máu do thuốc chống đông.",
+"Chảy máu do thuốc chống đông.",
+1.5
+],
+[
+0.6,
+"Có được ngồi chiếu, ngồi xếp bằng, quỳ lạy không?",
+"có được mồi chiếu, mồi xếp bằng quỷ lại không?",
+3.4
+],
+[
+1.0,
+"Tụ máu sau mổ.",
+"Tụ máu sau mổ.",
+1.1
+],
+[
+0.94,
+"gọi một một năm hoặc đến bệnh viện có khoa cột sống, đồng thời gọi nơi đã mổ.",
+"gọi một một năm hoặc đến bệnh viện có khoa cuộc sống, đồng thời gọi nơi đã mổ.",
+4.6
+],
+[
+1.0,
+"Không được coi là dị cảm thông thường.",
+"không được coi là dị cảm thông thường.",
+2.0
+],
+[
+1.0,
+"Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.",
+"Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.",
+4.3
+],
+[
+1.0,
+"tăng dần vận động.",
+"tăng dần vận động.",
+0.8
+],
+[
+0.86,
+"Không siết quá chặt để giảm đau.",
+"không xít quá chặt để giảm đau.",
+1.7
+],
+[
+0.92,
+"Vết mổ nhỏ, nhưng đĩa đệm bên trong cần nhiều tuần để lành.",
+"Vết mổ nhỏ nhưng đĩa đệ bên trong cần nhiều tuần để lành.",
+3.3
+],
+[
+0.5,
+"Ngồi có tựa lưng.",
+"Ngôi có tượng lưng.",
+1.0
+],
+[
+0.83,
+"Đột ngột khó thở, đau ngực.",
+"Đột một khó thở, đau ngực.",
+1.7
+],
+[
+1.0,
+"Liên hệ và đặt lịch khám.",
+"Liên hệ và đặt lịch khám.",
+1.9
+],
+[
+0.53,
+"Thứ Sáu ngày một tháng một năm hai nghìn không trăm hai mươi bảy nghỉ Tết Dương lịch.",
+"Thứ 6 ngày 1 tháng 1 năm 2027 nghỉ Tết Dương Lịch",
+4.4
+],
+[
+1.0,
+"Phần tương ứng đã mở bên dưới.",
+"Phần tương ứng đã mở bên dưới.",
+1.9
+]
+],
+"vais-rat-cham": [
+[
+0.75,
+"Gãy xương, chấn thương.",
+"Cải xương, chấn thương.",
+1.7
+],
+[
+1.0,
+"Lộ xương, vết thương sâu hoặc chảy máu nhiều.",
+"Lộ xương, vết thương sâu hoặc chảy máu nhiều.",
+3.6
+],
+[
+0.71,
+"Giữ an toàn và gọi một một năm.",
+"Giữ an toàn và gọi 1-1-5",
+2.1
+],
+[
+1.0,
+"Theo dõi ngón tay, ngón chân.",
+"Theo dõi ngón tay, ngón chân.",
+2.6
+],
+[
+0.94,
+"Mỗi ngày xem màu da, độ ấm, cảm giác của các ngón và vùng da ở mép bột.",
+"Mỗi ngày xem màu da, độ ấm, cảm giác của các ngón và vùng da ở mét bột.",
+6.4
+],
+[
+0.33,
+"Ngừng hút thuốc.",
+"Gừng hú thuốc.",
+0.8
+],
+[
+1.0,
+"Hỏi bác sĩ trước khi chuyển giai đoạn, vì mỗi kiểu gãy và mỗi ca mổ có mức chịu lực khác nhau.",
+"Hỏi bác sĩ trước khi chuyển giai đoạn vì mỗi kiểu gãy và mỗi ca mổ có mức chịu lực khác nhau.",
+7.0
+],
+[
+1.0,
+"Phòng ngã cho người lớn tuổi.",
+"phòng ngã cho người lớn tuổi.",
+1.8
+],
+[
+1.0,
+"Nước hầm xương chứa ít canxi và không thay được bữa ăn đủ chất.",
+"Nước hầm xương chứa ít canxi và không thay được bữa ăn đủ chất.",
+4.5
+],
+[
+1.0,
+"Ngày mổ của bạn.",
+"Ngày mổ của bạn.",
+0.9
+],
+[
+0.6,
+"gối duỗi thẳng, nhấc được chân thẳng, sưng giảm dần.",
+"Cối rũi thẳng, nhấp được chân thẳng, xưng giảm dần.",
+3.7
+],
+[
+0.93,
+"Đạp xe tại chỗ nhẹ, nhún gối nông có điểm tựa khi được phép.",
+"Đạp xe tại chỗ nhẹ, nhún khối nông có điểm tựa khi được phép.",
+4.7
+],
+[
+1.0,
+"tập mạnh hơn, bắt đầu chạy.",
+"Tập mạnh hơn, bắt đầu chạy.",
+1.9
+],
+[
+0.97,
+"Một nghiên cứu theo dõi hai năm cho thấy, trong chín tháng đầu, cứ hoãn trở lại thể thao thêm một tháng thì tỷ lệ chấn thương lại giảm khoảng một nửa.",
+"Một nghiên cứu theo dõi hai năm cho thấy trong chín tháng đầu cứu hoãn trở lại thể thao thêm một tháng thì tỷ lệ chấn thương lại giảm khoảng một nửa.",
+10.9
+],
+[
+1.0,
+"Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ.",
+"Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ.",
+3.8
+],
+[
+0.83,
+"Sụn chêm cần thời gian lành, nên lịch tập thường chậm hơn trong bốn đến sáu tuần đầu.",
+"Dụng chêm cần thời gian lành nên lịch tập thường chậm hơn trong 4 đến 6 tuần đầu.",
+6.3
+],
+[
+0.43,
+"Ấn khoeo xuống nẹp, siết cơ đùi.",
+"Tấn khoao xuống nẹt, xiết cơ đùi.",
+2.4
+],
+[
+0.8,
+"Gọi một một năm ngay.",
+"gọi một một năm này.",
+1.5
+],
+[
+0.89,
+"Khi còn dùng nạng, lên thì bước chân lành trước, xuống thì đưa nạng và chân mổ xuống trước.",
+"Khi còn dùng nạ, lên thì bước chân lành trước, xuống thì đưa nạ và chân mổ xuống trước.",
+6.7
+],
+[
+1.0,
+"Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.",
+"Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.",
+4.6
+],
+[
+0.86,
+"Đau háng đột ngột, dữ dội, thường sau khi cúi, xoay người hoặc ngã.",
+"Đau háng đột một, dữ dội, thường sau khi cúi, say người hoặc ngã.",
+5.8
+],
+[
+0.92,
+"Không ăn uống, vì có thể cần gây mê để nắn khớp.",
+"Không ăn uống vì có thể cần cây mê để nắn khớp.",
+4.2
+],
+[
+1.0,
+"Bắt chéo chân.",
+"Bắt chéo chân.",
+1.0
+],
+[
+1.0,
+"Không vừa gập háng sâu, vừa khép gối vào trong, vừa xoay bàn chân ra ngoài hoặc vặn người.",
+"không vừa gập háng sâu, vừa khép, gối vào trong, vừa xoay bàn chân ra ngoài hoặc vặn người.",
+7.4
+],
+[
+1.0,
+"Khi còn nằm viện, tập đứng và đi bằng khung.",
+"Khi còn nằm viện, tập đứng và đi bằng khung.",
+3.2
+],
+[
+0.91,
+"Vẫn kiêng chặt, dù đi lại đã gần như bình thường.",
+"Vẫn kiên chặt, dù đi lại đã gần như bình thường.",
+3.7
+],
+[
+1.0,
+"Khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.",
+"Khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.",
+6.2
+],
+[
+0.83,
+"Chảy máu do thuốc chống đông.",
+"Chảy máu so thuốc chống đông.",
+1.9
+],
+[
+0.7,
+"Có được ngồi chiếu, ngồi xếp bằng, quỳ lạy không?",
+"Có được mồi chiếu, mồi xếp bằng quỳ lại không?",
+4.3
+],
+[
+1.0,
+"Tụ máu sau mổ.",
+"Tụ máu sau mổ.",
+1.4
+],
+[
+0.89,
+"gọi một một năm hoặc đến bệnh viện có khoa cột sống, đồng thời gọi nơi đã mổ.",
+"gọi một một năm hoặc đến bệnh viện có khoa cuộc sống, đồng thời gọi nơi đã ngủ.",
+5.8
+],
+[
+1.0,
+"Không được coi là dị cảm thông thường.",
+"không được coi là dị cảm thông thường.",
+2.6
+],
+[
+1.0,
+"Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.",
+"Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.",
+5.4
+],
+[
+1.0,
+"tăng dần vận động.",
+"tăng dần vận động.",
+1.1
+],
+[
+0.86,
+"Không siết quá chặt để giảm đau.",
+"không xít quá chặt để giảm đau.",
+2.1
+],
+[
+0.92,
+"Vết mổ nhỏ, nhưng đĩa đệm bên trong cần nhiều tuần để lành.",
+"Vết mổ nhỏ nhưng đĩa đệ bên trong cần nhiều tuần để lành.",
+4.2
+],
+[
+0.75,
+"Ngồi có tựa lưng.",
+"Ngôi có tựa lưng.",
+1.3
+],
+[
+1.0,
+"Đột ngột khó thở, đau ngực.",
+"Đột ngột khó thở, đau ngực.",
+2.1
+],
+[
+1.0,
+"Liên hệ và đặt lịch khám.",
+"Liên hệ và đặt lịch khám.",
+2.4
+],
+[
+0.53,
+"Thứ Sáu ngày một tháng một năm hai nghìn không trăm hai mươi bảy nghỉ Tết Dương lịch.",
+"Thứ 6 ngày 1 tháng 1 năm 2027 nghỉ Tết Dương Lịch",
+5.7
+],
+[
+1.0,
+"Phần tương ứng đã mở bên dưới.",
+"Phần tương ứng đã mở bên dưới.",
+2.4
+]
+],
+"25h-cham": [
+[
+0.0,
+"Gãy xương, chấn thương.",
+"Thầy sừng trạch tương",
+0.8
+],
+[
+0.56,
+"Lộ xương, vết thương sâu hoặc chảy máu nhiều.",
+"Ngựa sườn, bếch thương sâu hoặc chạy máu nhiều",
+3.0
+],
+[
+0.57,
+"Giữ an toàn và gọi một một năm.",
+"Dự an toàn và gọi 1-1-5",
+2.3
+],
+[
+0.31,
+"Theo dõi ngón tay, ngón chân.",
+"theo dõi món giá ích nói chuyện",
+1.3
+],
+[
+0.67,
+"Mỗi ngày xem màu da, độ ấm, cảm giác của các ngón và vùng da ở mép bột.",
+"Mua này sẽ mau ra độ ấm cảm giác của các ngón và vùng da ở nét bột.",
+5.4
+],
+[
+0.0,
+"Ngừng hút thuốc.",
+"Cảm ơn các bạn đã theo dõi và hẹn gặp lại.",
+1.0
+],
+[
+0.68,
+"Hỏi bác sĩ trước khi chuyển giai đoạn, vì mỗi kiểu gãy và mỗi ca mổ có mức chịu lực khác nhau.",
+"Hỏi bác sĩ trước khi chuyên giải đoàn, ghi mỗi kiểu vai và mỗi ca mộ có mức trực lực khác nhau",
+7.3
+],
+[
+0.33,
+"Phòng ngã cho người lớn tuổi.",
+"Phong na trong người ấn tuổi",
+2.0
+],
+[
+0.69,
+"Nước hầm xương chứa ít canxi và không thay được bữa ăn đủ chất.",
+"Nước hầm sườn chữa ít canh sĩ và không thay được mưa ăn đủ chất",
+4.6
+],
+[
+0.0,
+"Ngày mổ của bạn.",
+"Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn",
+1.0
+],
+[
+0.2,
+"gối duỗi thẳng, nhấc được chân thẳng, sưng giảm dần.",
+"Vối rùi tăng nhất được trệm tăng xưng giảm dẫn",
+3.6
+],
+[
+0.5,
+"Đạp xe tại chỗ nhẹ, nhún gối nông có điểm tựa khi được phép.",
+"Đạm xe tai trộm nhẹ nhóm cố nâm có điểm từ khi được phép",
+4.5
+],
+[
+0.67,
+"tập mạnh hơn, bắt đầu chạy.",
+"tực mạnh hơn bắt đầu chai",
+1.8
+],
+[
+0.69,
+"Một nghiên cứu theo dõi hai năm cho thấy, trong chín tháng đầu, cứ hoãn trở lại thể thao thêm một tháng thì tỷ lệ chấn thương lại giảm khoảng một nửa.",
+"Một nghiên cứu theo dõi 2 năm cho thấy trong 9 tháng đầu cứu ban trở lại thể tạo thêm 1 tháng thì tỉ lệ chấn tường lại giam khoảng 1 nửa",
+10.6
+],
+[
+0.5,
+"Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ.",
+"Phước giúp giảm nguy cơ cùng nấu độc ở chất sau mô",
+4.2
+],
+[
+0.61,
+"Sụn chêm cần thời gian lành, nên lịch tập thường chậm hơn trong bốn đến sáu tuần đầu.",
+"Dùng trên cân thời gian lành nên lịch tập tưởng chân hơn trong 4 đến 6 tuần đầu",
+5.6
+],
+[
+0.0,
+"Ấn khoeo xuống nẹp, siết cơ đùi.",
+"Đánh qua súng nhạc shipper rùi",
+2.0
+],
+[
+0.0,
+"Gọi một một năm ngay.",
+"và ngụm ngụm nặng ngày.",
+1.4
+],
+[
+0.84,
+"Khi còn dùng nạng, lên thì bước chân lành trước, xuống thì đưa nạng và chân mổ xuống trước.",
+"Khi còn dùng nang lên thì bước chân lạnh trước xuống thì đưa nang và chân mổ xuống trước.",
+6.7
+],
+[
+0.87,
+"Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.",
+"Hãy nói do công việc của bạn để bác si hẹn thời điểm phù hợp.",
+3.7
+],
+[
+0.57,
+"Đau háng đột ngột, dữ dội, thường sau khi cúi, xoay người hoặc ngã.",
+"Đau hạng lột một dữ dối thường sau khi cúi xoay người thọc na",
+5.1
+],
+[
+0.83,
+"Không ăn uống, vì có thể cần gây mê để nắn khớp.",
+"Không ăn uống vì có thể cần gây nguyệt để năn khớp",
+4.0
+],
+[
+1.0,
+"Bắt chéo chân.",
+"Bắt chéo chân",
+1.3
+],
+[
+0.68,
+"Không vừa gập háng sâu, vừa khép gối vào trong, vừa xoay bàn chân ra ngoài hoặc vặn người.",
+"Không vừa gập hắng sâu, vừa khép gối vào trong, vừa xoài ban trận ra ngoại hoặc văn người.",
+6.4
+],
+[
+0.5,
+"Khi còn nằm viện, tập đứng và đi bằng khung.",
+"Khi con nam viên tập đứng và đi vòng khùng",
+3.3
+],
+[
+0.91,
+"Vẫn kiêng chặt, dù đi lại đã gần như bình thường.",
+"Vẫn thiêm chặt dù đi lại đã gần như bình thường",
+3.9
+],
+[
+0.78,
+"Khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.",
+"Khám lại và hỏi bác sĩ tự thế nào nực nới, tự thế nào nên tránh lâu ra?",
+5.8
+],
+[
+0.0,
+"Chảy máu do thuốc chống đông.",
+"Trang láo gió phúc trống ngâu",
+2.2
+],
+[
+0.6,
+"Có được ngồi chiếu, ngồi xếp bằng, quỳ lạy không?",
+"Có được ngôi chiếu, ngôi xếp bằng, quy lại không?",
+3.9
+],
+[
+0.25,
+"Tụ máu sau mổ.",
+"Thì mỗi sau luôn",
+0.8
+],
+[
+0.61,
+"gọi một một năm hoặc đến bệnh viện có khoa cột sống, đồng thời gọi nơi đã mổ.",
+"Ngồi muộn một năm hoặc đến banh viễn có khỏa cô sống đồng thời gọi nơi đã mồ",
+6.1
+],
+[
+0.75,
+"Không được coi là dị cảm thông thường.",
+"không được gọi là dị cảm thông thương.",
+2.1
+],
+[
+0.71,
+"Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.",
+"Tránh trầm thứ bấm nguyện mạnh gần vết mộ khi chưa hỏi bác sĩ",
+4.2
+],
+[
+0.0,
+"tăng dần vận động.",
+"Tháng ra bệnh nâu",
+1.2
+],
+[
+0.71,
+"Không siết quá chặt để giảm đau.",
+"Không xiết quá chặt để răng đau",
+3.2
+],
+[
+0.54,
+"Vết mổ nhỏ, nhưng đĩa đệm bên trong cần nhiều tuần để lành.",
+"Vết mộ nhỏ, những điện đêm bên trong cần nhiều thuận để lạnh.",
+4.3
+],
+[
+0.25,
+"Ngồi có tựa lưng.",
+"vui có tươi yêu.",
+1.1
+],
+[
+0.33,
+"Đột ngột khó thở, đau ngực.",
+"Được mượt khó thật đau ngược",
+1.9
+],
+[
+0.17,
+"Liên hệ và đặt lịch khám.",
+"Lên hay vả đặn như khám",
+2.3
+],
+[
+0.32,
+"Thứ Sáu ngày một tháng một năm hai nghìn không trăm hai mươi bảy nghỉ Tết Dương lịch.",
+"Từ 6 ngày 1 tháng 1 năm 2020 bay nhị Tết du lịch",
+5.8
+],
+[
+0.57,
+"Phần tương ứng đã mở bên dưới.",
+"Phận thưởng cứng đã mở bên dưới",
+2.3
+]
+]
+}
