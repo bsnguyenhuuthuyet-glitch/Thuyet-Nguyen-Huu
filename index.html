@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Cẩm nang sau mổ xương khớp</title>
+<meta name="claude:search" content="Có nút loa đọc to nội dung bằng tiếng Việt. Bốn tab: gãy xương, dây chằng gối, thay khớp háng, nội soi cột sống. Trang web tiếng Việt cho người bệnh chấn thương chỉnh hình, ưu tiên xem trên điện thoại. Tab gãy xương: kiểm tra triệu chứng, sơ cứu, bó bột, vết mổ. Tab dây chằng gối: chọn ngày mổ để xem giai đoạn phục hồi, bài tập có hình, lưu ý mảnh ghép, thuốc phòng huyết khối, dấu hiệu nguy hiểm. Nền xanh trời, hình minh họa chân bó bột kê cao. Còn gọi là cẩm nang người bệnh, trang phòng khám.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c2230);--ink:light-dark(#0e2f44,#eaf5f9);--sky:light-dark(#9bdcec,#15465c);--soft:light-dark(#e3f5f9,#12303f);--line:light-dark(#b5d3dc,#33596b);--red:#c9251c;--redtxt:light-dark(#b01c14,#ffa59d);--act:light-dark(#0e2f44,#9bdcec);--acti:light-dark(#fff,#0c2230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;padding-bottom:76px;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(32px,6vw,64px) max(5vw,16px)}
+section>*,footer>*{max-width:1080px;margin-inline:auto}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(2.1rem,6vw,3.2rem);line-height:1.12}h2{font-size:clamp(1.6rem,4.5vw,2.2rem);line-height:1.2;margin-bottom:10px}h3{font-size:1.15rem;line-height:1.35;margin-bottom:6px}
+section>p{margin-bottom:22px}p{max-width:68ch}ul,ol{padding-left:1.25em}li{margin-block:7px}a{color:inherit}
+.tint{background:var(--soft)}[hidden]{display:none!important}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:28px 44px}
+button,.btn{font:inherit;font-weight:600;min-height:48px;padding:10px 20px;border:2px solid var(--act);border-radius:10px;background:var(--act);color:var(--acti);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.red{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid #ff8a3d;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--sky);padding-block:18px 0}
+header>div{max-width:1080px;margin:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}
+.top b{display:block;line-height:1.3}.top span{font-size:.9rem}
+#size{background:none;color:var(--ink);border-color:var(--ink);padding:6px 14px;flex:none}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px 36px;align-items:center}
+.tabs{display:flex;gap:6px;margin-bottom:26px;border-bottom:2px solid var(--ink)}.tabs a{min-height:48px;padding:10px 14px;display:flex;align-items:center;font-weight:600;line-height:1.25;text-decoration:none;border-radius:10px 10px 0 0}@media(max-width:640px){.tabs{display:grid;grid-template-columns:1fr 1fr;border:0}.tabs a{border:2px solid var(--ink);border-radius:10px;justify-content:center;text-align:center;padding:8px}}.tabs a[aria-current]{background:var(--act);color:var(--acti)}
+.hero p{margin:14px 0 20px}.cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero svg{display:block;width:100%;height:auto;align-self:end}
+</style>
+<header><div>
+<div class="top"><div><b>Cẩm nang sau mổ xương khớp</b><span>BS Nguyễn Hữu Thuyết, Chấn thương chỉnh hình</span></div><button id="size" type="button">Cỡ chữ to</button></div>
+<nav class="tabs" aria-label="Chủ đề"><a href="#gay-xuong">Gãy xương</a><a href="#day-chang-goi">Dây chằng gối</a><a href="#thay-khop-hang">Thay khớp háng</a><a href="#noi-soi-cot-song">Nội soi cột sống</a></nav>
+<div class="hero" id="gay-xuong" data-v="x"><div>
+<h1>Gãy xương, chấn thương: cần làm gì ngay lúc này?</h1>
+<p>Hướng dẫn ngắn, dễ làm theo cho người bệnh và người nhà, từ lúc bị nạn đến khi vận động trở lại. Không tiện đọc thì bấm vào hình cái loa để nghe.</p>
+<div class="cta"><a class="btn red" href="#kiem-tra">Kiểm tra dấu hiệu nguy hiểm</a></div></div>
+<svg viewBox="0 0 600 400" role="img" aria-label="Chân bó bột được kê trên gối, cao hơn tim">
+<rect x="360" y="0" width="190" height="150" rx="8" fill="#fff6d8"/><circle cx="500" cy="50" r="28" fill="#ffc94d"/><path d="M360 125q50-45 100-12t90-18v55H360z" fill="#6fb9a0"/><path d="M455 0v150M360 75h190" stroke="#fff" stroke-width="8"/><rect x="348" y="146" width="214" height="13" rx="5" fill="#fff"/>
+<rect y="338" width="600" height="62" fill="#2d7f9c"/><path d="M0 338h600v14H0z" fill="#4da3bf"/>
+<rect x="270" y="286" width="300" height="60" rx="30" fill="#ffb067"/><path d="M285 326q140 22 270 0-8 20-30 20H300q-10 0-15-20z" fill="#e88d42"/>
+<rect x="292" y="232" width="262" height="62" rx="31" fill="#ffd9a8"/><path d="M306 274q120 22 236 0-8 20-28 20H322q-10 0-16-20z" fill="#f1ba79"/>
+<path d="M-30 330 190 246" stroke="#d99a72" stroke-width="104" stroke-linecap="round"/><path d="M-30 322 190 240" stroke="#edb48e" stroke-width="86" stroke-linecap="round"/>
+<path d="M-40 332 92 280" stroke="#17506b" stroke-width="124"/>
+<g fill="#edb48e"><circle cx="488" cy="70" r="17"/><circle cx="510" cy="76" r="12"/><circle cx="526" cy="84" r="11"/><circle cx="540" cy="93" r="10"/></g>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M212 240 474 190 504 112" stroke="#c9d9df" stroke-width="86"/><path d="M212 234 470 184 500 110" stroke="#fff" stroke-width="72"/></g>
+<g stroke="#c9d9df" stroke-width="4" fill="none"><path d="M236 198q22 32 14 68M292 188q22 32 14 68M348 178q22 32 14 68M404 166q24 34 20 66M470 124q30 14 62 10"/></g>
+<text x="24" y="60" font-size="25" font-weight="700" fill="currentColor">Kê chân cao hơn tim</text><text x="24" y="90" font-size="21" fill="currentColor">để giảm sưng nề</text><path d="M150 106q28 62 100 72m-19-13 19 13-20 10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+</svg></div>
+<div class="hero" id="day-chang-goi" data-v="g" hidden><div>
+<h1>Sau mổ tái tạo dây chằng chéo trước</h1>
+<p>Làm gì, tập gì và tránh gì trong từng giai đoạn, từ ngày đầu về nhà đến khi chơi thể thao trở lại. Không tiện đọc thì bấm vào hình cái loa để nghe.</p>
+<div class="cta"><a class="btn" href="#giai-doan">Tôi đang ở giai đoạn nào?</a><a class="btn red" href="#nguy-hiem-goi">Dấu hiệu nguy hiểm</a></div></div>
+<svg viewBox="0 0 600 400" role="img" aria-label="Khớp gối nhìn từ trước, mảnh ghép dây chằng chéo trước nằm giữa xương đùi và xương chày">
+<path d="M190 0h210q6 80 34 130 26 48 14 110-8 50-6 160H156q4-100-8-160-14-60 14-112Q188 80 190 0z" fill="#edb48e"/><path d="M362 0h38q6 80 34 130 26 48 14 110-8 50-6 160h-40q0-100 8-160 8-60-16-110-30-60-32-130z" fill="#d99a72"/>
+<path d="M248 0h92q-2 70 26 104 34 36 22 78-12 36-52 30-22-4-28-34-6-16-14-16t-14 16q-6 30-28 34-40 6-52-30-12-42 22-78 28-34 26-104z" fill="#fffaf0" stroke="#c9b99a" stroke-width="4"/>
+<path d="M204 238q90-14 180 0 8 30-24 54-22 20-22 108h-88q0-88-22-108-32-24-24-54z" fill="#fffaf0" stroke="#c9b99a" stroke-width="4"/>
+<path d="M206 232q6-18 22-16 24 6 46 4 4 8-6 12-30 6-62 0zM382 232q-6-18-22-16-24 6-46 4-4 8 6 12 30 6 62 0z" fill="#6fb3c9"/>
+<path d="M315 168Q300 205 280 240" stroke="#a81b14" stroke-width="24" fill="none" stroke-linecap="round"/><path d="M311 168Q297 203 277 238" stroke="#e2483d" stroke-width="15" fill="none" stroke-linecap="round"/>
+<g font-size="21" font-weight="700" fill="currentColor"><text x="466" y="66">Xương đùi</text><text x="466" y="340">Xương chày</text><text x="466" y="222">Sụn chêm</text><text x="6" y="176">Mảnh ghép</text><text x="6" y="202">dây chằng</text></g>
+<path d="M458 60H350M458 334H345M458 216H372M122 182 282 206" stroke="currentColor" stroke-width="3" fill="none"/>
+</svg></div>
+<div class="hero" id="thay-khop-hang" data-v="h" hidden><div>
+<h1>Sau mổ thay khớp háng</h1>
+<p>Cách phòng trật khớp, tập đi an toàn và nhận ra biến chứng sớm. Không tiện đọc thì bấm vào hình cái loa để nghe.</p>
+<div class="cta"><a class="btn" href="#tu-the-hang">Tư thế nên và tránh</a><a class="btn red" href="#trat-khop">Nghi trật khớp</a></div></div>
+<svg viewBox="0 0 600 400" role="img" aria-label="Khớp háng nhân tạo gồm ổ cối, chỏm và chuôi nằm trong xương đùi">
+<path d="M110 0h260q80 50 84 150 4 90-14 250H290q-10-90-40-130-60-30-140-40z" fill="#edb48e"/><path d="M330 0h40q80 50 84 150 4 90-14 250h-40q18-160 8-250-14-90-78-150z" fill="#d99a72"/>
+<path d="M130 40q60-44 130-26 62 16 70 84l-70 66q-14 40-50 52-34 8-44-20-8-26 14-46-54-40-50-110z" fill="#fffaf0" stroke="#c9b99a" stroke-width="4"/>
+<path d="M352 208q20-46 58-34 26 12 18 56-12 60-12 170h-62q4-90-8-140-6-30 6-52z" fill="#fffaf0" stroke="#c9b99a" stroke-width="4"/>
+<path d="M352 198 392 214Q398 230 392 262L384 376H374L366 262Q362 232 344 216z" fill="#8fa3ad" stroke="#5d727c" stroke-width="3"/>
+<path d="M306 158 366 208" stroke="#5d727c" stroke-width="25"/><path d="M306 158 366 208" stroke="#a9bbc4" stroke-width="18"/>
+<path d="M250 188A58 58 0 0 1 338 112" fill="none" stroke="#5d727c" stroke-width="20" stroke-linecap="round"/><path d="M250 188A58 58 0 0 1 338 112" fill="none" stroke="#c4d2d9" stroke-width="12" stroke-linecap="round"/>
+<circle cx="300" cy="154" r="37" fill="#dfe8ec" stroke="#5d727c" stroke-width="3"/><path d="M276 146a27 27 0 0 1 20-18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<g font-size="21" font-weight="700" fill="currentColor"><text x="4" y="256">Chỏm khớp</text><text x="470" y="66">Ổ cối</text><text x="470" y="92">nhân tạo</text><text x="470" y="300">Chuôi khớp</text></g><path d="M126 246 282 172M462 76 330 106M462 294H388" stroke="currentColor" stroke-width="3" fill="none"/></svg></div>
+<div class="hero" id="noi-soi-cot-song" data-v="c" hidden><div>
+<h1>Sau mổ nội soi cột sống thắt lưng</h1>
+<p>Phân biệt tê bì thường gặp với dấu hiệu tụ máu nguy hiểm, và cách vận động để lưng mau lành. Không tiện đọc thì bấm vào hình cái loa để nghe.</p>
+<div class="cta"><a class="btn" href="#di-cam">Tôi bị tê, rát chân</a><a class="btn red" href="#tu-mau">Dấu hiệu cấp cứu</a></div></div>
+<svg viewBox="0 0 600 400" role="img" aria-label="Cột sống thắt lưng nhìn nghiêng, ống nội soi đi tới đĩa đệm bị thoát vị">
+<path d="M120 0h270q-30 100-20 190t40 210H110q30-110 24-200T120 0z" fill="#edb48e"/><path d="M340 0h50q-30 100-20 190t40 210h-54q-32-120-36-210T340 0z" fill="#d99a72"/>
+<path d="M292 0q-16 100-10 200t26 200" stroke="#c99a1e" stroke-width="20" fill="none"/><path d="M292 0q-16 100-10 200t26 200" stroke="#ffd45e" stroke-width="13" fill="none"/>
+<g fill="#fffaf0" stroke="#c9b99a" stroke-width="4"><path d="M174-20h88q-8 32-2 64h-90q8-32 4-64zM168 76h88q-8 32-4 64h-88q8-32 4-64zM162 172h88q-6 32 0 64h-88q6-32 0-64zM164 268h92q-2 32 8 64h-92q2-32-8-64zM176 364h94q2 30 10 60h-94z"/><path d="M308 40l62 26q8 12-8 14l-60-10zM300 134l62 26q8 12-8 14l-58-10zM306 318l66 26q8 12-8 14l-58-10z"/></g>
+<g fill="#6fb3c9" stroke="#3f8199" stroke-width="3"><rect x="168" y="48" width="88" height="24" rx="10"/><rect x="162" y="144" width="88" height="24" rx="10"/><rect x="172" y="336" width="94" height="24" rx="10"/></g><path d="M170 240h82q22 0 24 12t-24 12h-82q-8-12 0-24z" fill="#e2483d" stroke="#a81b14" stroke-width="3"/>
+<path d="M284 250 440 214" stroke="#40545e" stroke-width="22"/><path d="M284 247 440 211" stroke="#a9bbc4" stroke-width="12"/><path d="M436 190l44-10 12 50-44 10z" fill="#17506b"/>
+<g font-size="21" font-weight="700" fill="currentColor"><text x="4" y="116">Đốt sống</text><text x="4" y="246">Đĩa đệm</text><text x="4" y="272">thoát vị</text><text x="440" y="50">Dây</text><text x="440" y="76">thần kinh</text><text x="446" y="274">Ống nội soi</text></g><path d="M100 110h76M100 252h76M430 54 292 34" stroke="currentColor" stroke-width="3" fill="none"/></svg></div>
+</div></header>
+<style>.lh{background:#0e2f44;color:#fff;padding:20px max(5vw,16px)}.lh>div{max-width:1080px;margin:auto;display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}.lh p{flex:1 1 280px;line-height:1.5}.lh b{display:block}.nghi-le{display:block;margin-top:10px;padding:10px 12px;border-radius:8px;background:#ffe28a;color:#0e2f44}.lh .cta .btn{background:#fff;color:#0e2f44;border-color:#fff}.lh .cta .vien{background:none;color:#fff}</style>
+<div class="lh" id="lh-nhanh"><div><p><b>Khám với BS Nguyễn Hữu Thuyết: sáng thứ Sáu, 7 giờ đến 11 giờ</b>Phòng khám theo yêu cầu, Bệnh viện Đa khoa Trung ương Cần Thơ. Nghỉ các ngày lễ, Tết. Vui lòng liên hệ trước khi đến khám.<span class="nghi-le" data-den="2027-01-01"><b>Thứ Sáu 1/1/2027 nghỉ Tết Dương lịch. Khám lại sáng thứ Sáu 8/1/2027.</b></span></p><div class="cta"><a class="btn" href="https://zalo.me/0919131737">Zalo 0919 131 737</a><a class="btn vien" href="tel:19009095">Tổng đài 1900 9095</a><a class="btn vien" href="#lien-he">Xem đủ thông tin</a></div></div></div>
+<main data-v="x">
+
+<style>
+fieldset{border:0;padding:0;margin:0}legend{font-weight:700;font-size:1.1rem;padding:0 0 8px}
+label.c{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
+.c input{width:24px;height:24px;margin:1px 0 0;flex:none;accent-color:var(--red)}
+#kq{margin-top:28px;padding:20px;border-radius:12px;background:var(--soft)}
+#kq[data-m="3"],#kq[data-m="2"]{background:var(--red);color:#fff}
+#kq h3{font-size:1.35rem}#kq .cta{margin-top:14px}#kq[data-m="3"] .btn,#kq[data-m="2"] button{background:#fff;color:#8f150e;border-color:#fff}
+#tin{white-space:pre-wrap;margin-top:12px;overflow-wrap:anywhere}
+</style>
+<section id="kiem-tra"><h2>Tôi có cần đi viện ngay không?</h2>
+<p>Đánh dấu tất cả những gì bạn đang gặp. Trang này không lưu hay gửi thông tin của bạn đi đâu.</p>
+<div class="two">
+<fieldset><legend>Vừa bị chấn thương</legend>
+<label class="c"><input type="checkbox" id="a1" data-m="3">Lơ mơ, ngất, khó thở hoặc da tái lạnh</label>
+<label class="c"><input type="checkbox" id="a2" data-m="3">Lộ xương, vết thương sâu hoặc chảy máu nhiều</label>
+<label class="c"><input type="checkbox" id="a3" data-m="3">Đau cổ, đau lưng kèm tê hoặc yếu tay chân</label>
+<label class="c"><input type="checkbox" id="a4" data-m="3">Nghi gãy đùi, háng hoặc khung chậu, không đứng được</label>
+<label class="c"><input type="checkbox" id="a5" data-m="2">Tay chân biến dạng, không cử động hoặc không chịu lực được</label>
+<label class="c"><input type="checkbox" id="a6" data-m="2">Bàn tay, bàn chân lạnh, tím, tái hoặc mất cảm giác</label></fieldset>
+<fieldset><legend>Đang bó bột, mang nẹp hoặc sau mổ</legend>
+<label class="c"><input type="checkbox" id="b1" data-m="3">Đột ngột khó thở, đau ngực hoặc ho ra máu</label>
+<label class="c"><input type="checkbox" id="b2" data-m="2">Đau dữ dội, tăng dần, uống thuốc và kê cao không đỡ</label>
+<label class="c"><input type="checkbox" id="b3" data-m="2">Bột quá chặt; ngón tê bì, tím, lạnh hoặc không cử động được</label>
+<label class="c"><input type="checkbox" id="b4" data-m="2">Bắp chân hoặc cả chân sưng, đau, nóng mới xuất hiện</label>
+<label class="c"><input type="checkbox" id="b5" data-m="2">Sốt, vết mổ đỏ lan, chảy mủ, hôi hoặc hở miệng</label>
+<label class="c"><input type="checkbox" id="b6" data-m="1">Bột ướt, nứt, mềm, lỏng hoặc cọ đau da</label></fieldset>
+</div>
+<div id="kq" data-m="0" aria-live="polite"><h3 id="kh">Chưa chọn dấu hiệu nào</h3><p id="kp">Nếu bạn vẫn lo lắng hoặc triệu chứng nặng dần, hãy đi khám dù dấu hiệu không có trong danh sách.</p><p id="tin" hidden></p><div class="cta"><a class="btn" id="g" href="tel:115" hidden>Gọi 115</a><button type="button" id="cp" hidden>Chép nội dung để báo bác sĩ</button></div></div>
+</section>
+
+<style>
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px 40px}
+.steps li{counter-increment:s;position:relative;padding-left:56px;margin:0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--act);color:var(--acti);font-weight:700;display:grid;place-items:center}
+.no{margin-top:30px;padding:20px;border-radius:12px;background:var(--bg)}.no h3{color:var(--redtxt)}
+</style>
+<section id="so-cuu" class="tint"><h2>Sơ cứu khi nghi gãy xương</h2><p>Khi chưa chắc có gãy hay không, hãy xử trí như gãy xương.</p>
+<ol class="steps">
+<li><h3>Giữ an toàn và gọi 115</h3>Xem người bị nạn có tỉnh, có thở bình thường không. Nếu không gọi được 115, đưa đến cơ sở y tế gần nhất.</li>
+<li><h3>Cầm máu</h3>Ép chặt bằng gạc hoặc vải sạch. Nếu lộ xương, che phủ và ép quanh vết thương, không ép lên đầu xương.</li>
+<li><h3>Giữ nguyên tư thế, cố định lại</h3>Nẹp bằng thanh gỗ hoặc bìa cứng có lót vải, dài qua khớp trên và khớp dưới chỗ gãy. Buộc vừa đủ, không siết.</li>
+<li><h3>Tháo nhẫn, vòng, đồng hồ</h3>Làm sớm, trước khi tay chân sưng lên.</li>
+<li><h3>Chườm lạnh qua lớp vải</h3>Mỗi lần khoảng 15 đến 20 phút. Không đặt đá trực tiếp lên da.</li>
+<li><h3>Theo dõi ngón tay, ngón chân</h3>Nếu lạnh, tím hoặc tê sau khi nẹp, nới dây buộc và đi cấp cứu ngay.</li></ol>
+<div class="no"><h3>Không nên làm</h3><ul><li>Không tự nắn, kéo xương hoặc đẩy xương lộ vào trong.</li><li>Không đắp lá, bôi dầu nóng hoặc xoa bóp chỗ đau.</li><li>Không tự di chuyển người nghi chấn thương cổ, lưng, trừ khi nơi đó đang nguy hiểm.</li><li>Không cho ăn uống nếu chấn thương nặng, vì có thể phải mổ sớm.</li></ul></div></section>
+
+<section id="bo-bot"><h2>Chăm sóc khi bó bột</h2><p>Sưng nhiều nhất trong những ngày đầu, nên đây là lúc cần theo dõi kỹ nhất.</p>
+<div class="two"><div><h3>Nên làm</h3><ul><li>Kê tay hoặc chân cao hơn tim trong 1 đến 3 ngày đầu.</li><li>Cử động nhẹ các ngón không bị thương nhiều lần trong ngày.</li><li>Giữ bột khô. Khi tắm, bọc kín hai lớp ni lông và không để nước chảy vào.</li><li>Mỗi ngày xem màu da, độ ấm, cảm giác của các ngón và vùng da ở mép bột.</li><li>Chỉ đi trên bột khi bác sĩ cho phép.</li></ul></div>
+<div><h3>Không nên làm</h3><ul><li>Không chọc que, đũa hay móc áo vào trong bột để gãi.</li><li>Không rắc phấn, đổ dầu hoặc rút lớp bông lót.</li><li>Không ngâm bột trong nước, kể cả khi đã bọc.</li><li>Không tự cắt hoặc tháo bột. Nếu thấy quá chặt, đến viện ngay để được nới.</li></ul></div></div></section>
+
+<section id="sau-mo" class="tint"><h2>Trước và sau khi mổ</h2><p>Luôn ưu tiên lời dặn riêng của bác sĩ mổ cho bạn.</p>
+<div class="two"><div><h3>Trước mổ</h3><ul><li>Báo mọi thuốc đang dùng, nhất là thuốc chống đông, tiểu đường, thuốc nam. Không tự ngừng thuốc.</li><li>Báo tiền sử dị ứng, bệnh tim, phổi, gan, thận.</li><li>Nhịn ăn uống đúng giờ được dặn.</li><li>Ngừng hút thuốc: thuốc lá làm xương và vết mổ lâu lành.</li></ul></div>
+<div><h3>Vết mổ</h3><ul><li>Giữ băng sạch và khô, rửa tay trước khi chạm vào.</li><li>Thay băng, cắt chỉ theo lịch hẹn.</li><li>Không rắc bột kháng sinh hoặc đắp lá lên vết mổ.</li></ul></div>
+<div><h3>Thuốc và ăn uống</h3><ul><li>Dùng thuốc đúng đơn. Không tự mua thêm thuốc giảm đau hoặc kháng sinh.</li><li>Ăn đủ đạm: cá, thịt, trứng, sữa, đậu; thêm rau quả và uống đủ nước. Người có bệnh thận, tim hoặc tiểu đường hỏi bác sĩ về chế độ riêng.</li></ul></div></div></section>
+
+<style>.ex{border-top:2px solid var(--ink);padding-top:14px}.stop{margin-top:26px;font-weight:600;color:var(--redtxt)}</style>
+<section id="tap"><h2>Tập vận động từng giai đoạn</h2><p>Hỏi bác sĩ trước khi chuyển giai đoạn, vì mỗi kiểu gãy và mỗi ca mổ có mức chịu lực khác nhau.</p>
+<div class="two"><div class="ex"><h3>Khi còn bất động</h3><ul><li>Co duỗi các ngón tay, ngón chân.</li><li>Gồng cơ rồi thả lỏng, không làm khớp cử động, nếu bác sĩ cho phép.</li><li>Vận động các khớp không bị bất động.</li></ul></div>
+<div class="ex"><h3>Khi được phép cử động</h3><ul><li>Gập duỗi khớp chậm, trong mức chịu được.</li><li>Tập ít nhưng nhiều lần trong ngày.</li><li>Không nhờ người khác bẻ hoặc kéo mạnh khớp.</li></ul></div>
+<div class="ex"><h3>Khi được phép chịu lực</h3><ul><li>Dùng nạng hoặc khung tập đi đúng cách.</li><li>Tăng dần lực tì theo mức bác sĩ dặn.</li><li>Tập thăng bằng khi có người hoặc điểm tựa bên cạnh.</li></ul></div></div>
+<p class="stop">Dừng tập và liên hệ bác sĩ nếu đau tăng mạnh, sưng nhiều hơn hoặc nghe tiếng "rắc" kèm đau.</p></section>
+
+<section id="phong-nga" class="tint"><h2>Phòng ngã cho người lớn tuổi</h2><p>Một cú ngã nhẹ cũng có thể gây gãy cổ xương đùi, cổ tay hoặc đốt sống ở người loãng xương.</p>
+<div class="two"><ul><li>Lắp tay vịn và thảm chống trượt trong nhà vệ sinh.</li><li>Để đèn ngủ trên lối đi ban đêm.</li><li>Dọn dây điện, thảm trơn, đồ đạc vướng chân.</li></ul><ul><li>Đi dép vừa chân, có đế chống trượt.</li><li>Đứng dậy từ từ, ngồi nghỉ ở mép giường trước.</li><li>Khám mắt, xem lại thuốc gây chóng mặt và hỏi bác sĩ về đo loãng xương.</li></ul></div></section>
+
+<style>details{border-top:1px solid var(--line)}summary{padding:15px 0;font-weight:600;cursor:pointer;min-height:48px}details p{padding-bottom:18px}</style>
+<section id="hoi-dap"><h2>Câu hỏi thường gặp</h2>
+<details open><summary>Bao lâu thì xương liền?</summary><p>Thường từ vài tuần đến vài tháng, tùy xương gãy, kiểu gãy, tuổi và bệnh kèm theo. Hết đau chưa chắc xương đã liền; bác sĩ dựa vào khám và phim X-quang để quyết định.</p></details>
+<details><summary>Uống nước hầm xương có mau liền không?</summary><p>Nước hầm xương chứa ít canxi và không thay được bữa ăn đủ chất. Nên chú trọng đủ đạm và các nguồn canxi như sữa, cá nhỏ ăn cả xương, đậu phụ.</p></details>
+<details><summary>Có phải mổ lấy nẹp vít ra không?</summary><p>Không phải ai cũng cần. Quyết định tùy vị trí, tuổi, triệu chứng và mức độ liền xương. Hãy hỏi trong lần tái khám.</p></details>
+<details><summary>Có nên bó thuốc nam thay vì đến viện?</summary><p>Không nên bó khi chưa chụp phim và khám. Bó chặt có thể gây thiếu máu nuôi chi, loét da hoặc nhiễm trùng, còn xương lệch có thể liền sai trục.</p></details>
+<details><summary>Đi tái khám cần mang gì?</summary><p>Giấy ra viện, đơn thuốc, các phim X-quang cũ, thẻ bảo hiểm y tế, giấy tờ tùy thân và danh sách câu hỏi muốn hỏi bác sĩ.</p></details></section>
+
+</main>
+<main data-v="g" hidden>
+<style>.lb{display:block;font-weight:600;margin-bottom:6px}#ngay-mo{font:inherit;min-height:48px;width:100%;max-width:280px;padding:8px 12px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink)}#kq-tuan{margin:12px 0 22px;font-weight:600}
+.gd summary{font-size:1.1rem}.gd .two{padding-bottom:22px}.gd.nay{background:var(--soft);padding-inline:16px;border-radius:12px;border-color:transparent}.qua{font-weight:600;padding-bottom:20px}</style>
+<section id="giai-doan"><h2>Tôi đang ở giai đoạn nào?</h2><p>Mốc thời gian chỉ để tham khảo. Chỉ chuyển giai đoạn khi gối đạt yêu cầu và bác sĩ đồng ý.</p>
+<label class="lb" for="ngay-mo">Ngày mổ của bạn</label><input type="date" id="ngay-mo"><p id="kq-tuan" aria-live="polite">Chọn ngày mổ để mở đúng giai đoạn.</p>
+<details class="gd" open><summary>Tuần 1 đến 2: đeo nẹp, chưa tì chân</summary><div class="two"><div><h3>Nên làm</h3><ul><li>Đeo nẹp gối cho đến khi cắt chỉ, thường khoảng 2 tuần.</li><li>Đi bằng hai nạng, không tì chân mổ xuống đất.</li><li>Chườm lạnh qua lớp vải, mỗi lần 15 đến 20 phút, và kê cao chân.</li><li>Tập cổ chân, gồng cơ đùi, nâng chân thẳng khi vẫn đeo nẹp.</li><li>Dùng thuốc phòng huyết khối đúng đơn.</li></ul></div><div><h3>Tránh</h3><ul><li>Tự tháo nẹp để đi lại hoặc tập gập gối.</li><li>Kê gối dưới khoeo khi nằm, vì gối dễ bị co, khó duỗi thẳng.</li><li>Đi lại nhiều khi gối còn sưng căng.</li></ul></div></div><p class="qua">Mục tiêu: gối duỗi thẳng, nhấc được chân thẳng, sưng giảm dần.</p></details>
+<details class="gd"><summary>Tuần 3: cắt chỉ xong, tháo nẹp khi tập</summary><div class="two"><div><h3>Nên làm</h3><ul><li>Tháo nẹp để tập duỗi và gập gối sau khi đã cắt chỉ và bác sĩ đồng ý.</li><li>Tăng độ gập từ từ, luôn giữ gối duỗi thẳng được hoàn toàn.</li><li>Tiếp tục đi hai nạng, chưa tì chân mổ.</li></ul></div><div><h3>Tránh</h3><ul><li>Tháo nẹp tập khi vết mổ chưa lành hoặc chưa cắt chỉ.</li><li>Nhờ người khác bẻ gối.</li><li>Bỏ nạng sớm vì thấy đỡ đau.</li></ul></div></div><p class="qua">Mục tiêu: gối duỗi hết, gập tăng dần, tập xong không sưng thêm.</p></details>
+<details class="gd"><summary>Tuần 4 đến 6: bắt đầu chịu lực</summary><div class="two"><div><h3>Nên làm</h3><ul><li>Từ tuần thứ 4, tì chân mổ tăng dần, lúc đầu vẫn dùng nạng.</li><li>Bỏ nạng khi đi không khập khiễng và được bác sĩ đồng ý.</li><li>Đạp xe tại chỗ nhẹ, nhún gối nông có điểm tựa khi được phép.</li></ul></div><div><h3>Tránh</h3><ul><li>Dồn hết trọng lượng ngay trong ngày đầu tập đi.</li><li>Ngồi xổm, quỳ, xoay người trên chân mổ.</li></ul></div></div><p class="qua">Mục tiêu: đi đều hai chân, gối ít sưng, không sưng thêm sau khi tập.</p></details>
+<details class="gd"><summary>Tuần 7 đến 12: lấy lại sức cơ, thăng bằng</summary><div class="two"><div><h3>Nên làm</h3><ul><li>Tập cơ đùi trước, đùi sau, mông và bắp chân, tăng tải từ từ.</li><li>Tập đứng một chân, lên xuống bậc thấp.</li><li>Đạp xe tại chỗ đều đặn.</li></ul></div><div><h3>Tránh</h3><ul><li>Chạy, nhảy hoặc đổi hướng đột ngột.</li><li>Chủ quan vì gối đã hết đau: mảnh ghép vẫn đang trong quá trình lành.</li></ul></div></div><p class="qua">Mục tiêu: biên độ gối gần như bên lành, lên xuống cầu thang vững.</p></details>
+<details class="gd"><summary>Tháng 4 đến 6: tập mạnh hơn, bắt đầu chạy</summary><p>Chỉ chạy lại khi bác sĩ hoặc kỹ thuật viên đã kiểm tra: gối không sưng hoặc sưng rất ít, duỗi hết và gập gần hết, sức cơ đùi trước đạt trên 80% bên lành, nhảy lò cò không đau.</p><p>Bắt đầu chạy thẳng, đường bằng, xen kẽ đi bộ. Nếu gối sưng lại, giảm tập và báo bác sĩ.</p></details>
+<details class="gd"><summary>Tháng 7 đến 9: nhảy, đổi hướng có kiểm soát</summary><p>Tập tiếp đất bằng hai chân rồi một chân, sau đó mới đến đổi hướng và động tác riêng của môn thể thao. Nên có người hướng dẫn.</p><p>Chưa thi đấu hoặc đá bóng đối kháng, dù bạn cảm thấy gối đã khỏe.</p></details>
+<details class="gd"><summary>Sau 9 tháng: xét trở lại thể thao</summary><p>Đủ 9 tháng chưa phải là đủ điều kiện. Cần khám lại, đo sức cơ, làm bài kiểm tra nhảy và tự tin khi vận động.</p><p>Một nghiên cứu theo dõi 2 năm cho thấy, trong 9 tháng đầu, cứ hoãn trở lại thể thao thêm một tháng thì tỷ lệ chấn thương lại giảm khoảng một nửa.</p></details>
+</section>
+
+<section class="tint" id="manh-ghep"><h2>Lưu ý theo nơi lấy mảnh ghép</h2><p>Nếu chưa rõ mình được lấy gân nào, hãy hỏi bác sĩ hoặc xem giấy ra viện.</p><div class="two"><div class="ex"><h3>Gân cơ đùi sau (Hamstring)</h3><ul><li>Có thể đau, bầm tím mặt sau hoặc mặt trong đùi trong những tuần đầu.</li><li>Không tập móc gót có tạ hoặc dây kháng lực khi chưa được phép.</li><li>Tránh cúi gập người duỗi thẳng gối để kéo giãn mạnh sau đùi.</li><li>Tê vùng da mặt trong cẳng chân có thể gặp, hãy báo khi tái khám.</li></ul></div>
+<div class="ex"><h3>Gân mác dài</h3><ul><li>Có thêm vết mổ nhỏ ở mặt ngoài cổ chân, cần giữ khô và theo dõi như vết mổ ở gối.</li><li>Cử động cổ chân nhẹ nhàng, không gắng sức đẩy bàn chân ra ngoài khi chưa được phép.</li><li>Khi bắt đầu tập đi, mang giày vừa chân và tránh nền gồ ghề để không lật cổ chân.</li><li>Đi khám ngay nếu không nhấc được bàn chân hoặc tê nhiều ở mu bàn chân.</li></ul></div></div></section>
+
+<section id="huyet-khoi"><h2>Thuốc phòng huyết khối</h2><p>Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ. Dùng đúng loại, đúng liều và đủ số ngày ghi trong đơn.</p><div class="two"><div><h3>Nên làm</h3><ul><li>Uống hoặc tiêm vào cùng một giờ mỗi ngày.</li><li>Nếu quên thuốc, gọi hỏi nơi điều trị. Không dùng gấp đôi để bù.</li><li>Báo bác sĩ nếu từng loét dạ dày, chảy máu, bệnh gan, thận, hoặc đang có thai.</li><li>Nói rõ bạn đang dùng thuốc này khi nhổ răng, làm thủ thuật hoặc mua thuốc khác.</li></ul></div>
+<div><h3>Không nên làm</h3><ul><li>Không tự ngừng thuốc vì thấy khỏe.</li><li>Không tự mua thêm aspirin, ibuprofen, diclofenac hoặc thuốc nam, vì có thể tăng chảy máu.</li></ul><h3 style="margin-top:16px">Đi cấp cứu ngay nếu</h3><ul><li>Nôn ra máu, đi ngoài phân đen hoặc có máu, tiểu ra máu.</li><li>Chảy máu không cầm, bầm tím lan nhanh, gối căng to đột ngột.</li><li>Ngã đập đầu, dù chưa thấy triệu chứng.</li></ul></div></div></section>
+
+<section class="tint" id="sun-chem"><h2>Nếu có khâu sụn chêm kèm theo</h2><p>Sụn chêm cần thời gian lành, nên lịch tập thường chậm hơn trong 4 đến 6 tuần đầu.</p><div class="two"><ul><li>Có thể phải dùng nạng và nẹp lâu hơn, và bắt đầu chịu lực muộn hơn.</li><li>Thường giới hạn gập gối đến 90 độ trong giai đoạn đầu.</li></ul><ul><li>Không ngồi xổm hoặc gập sâu khi đang đứng chịu lực.</li><li>Làm theo mức riêng bác sĩ ghi cho bạn, không theo lịch của người khác.</li></ul></div></section>
+
+<style>.bt b{display:block;font-size:.95rem;color:var(--redtxt)}.bt svg{display:block;width:100%;max-width:420px;height:auto;background:var(--soft);border-radius:12px;margin-bottom:12px}</style>
+<section id="bai-tap-goi"><h2>Năm bài tập đầu tiên</h2><p>Tập chậm, ngày 3 đến 4 đợt nếu bác sĩ không dặn khác. Căng nhẹ là bình thường; đau nhói thì dừng.</p><div class="two bt" id="bt"></div></section>
+
+<section class="tint" id="nguy-hiem-goi"><h2>Dấu hiệu cần đi viện</h2>
+<div class="two"><div class="no" style="margin:0"><h3>Gọi 115 ngay</h3><ul><li>Đột ngột khó thở, đau ngực, ho ra máu hoặc ngất.</li><li>Vết mổ chảy máu nhiều, ép không cầm.</li></ul></div>
+<div class="no" style="margin:0"><h3>Đến cấp cứu trong ngày</h3><ul><li>Bắp chân sưng, đau hoặc nóng mới xuất hiện.</li><li>Sốt, gối nóng đỏ, sưng đau tăng, vết mổ chảy mủ hoặc rỉ dịch kéo dài.</li><li>Đau dữ dội không đỡ dù đã uống thuốc theo đơn.</li><li>Bàn chân lạnh, tím, tê hoặc không nhấc lên được.</li></ul></div>
+<div class="no" style="margin:0"><h3>Gọi nơi điều trị sớm</h3><ul><li>Gối không duỗi thẳng được hoặc bị kẹt.</li><li>Ngã, nghe tiếng "rắc" hoặc gối lỏng, khuỵu.</li><li>Gối sưng lại sau khi tăng tập, nghỉ vẫn không giảm.</li></ul></div></div></section>
+
+<section id="hoi-goi"><h2>Sinh hoạt hằng ngày</h2>
+<details open><summary>Lên xuống cầu thang thế nào?</summary><p>Khi còn dùng nạng, lên thì bước chân lành trước, xuống thì đưa nạng và chân mổ xuống trước. Luôn vịn tay vịn, có người đi cùng trong những ngày đầu.</p></details>
+<details><summary>Khi nào được đi xe máy, lái ô tô?</summary><p>Khi không còn dùng thuốc giảm đau gây buồn ngủ, đã bỏ nạng, chống chân vững và phanh gấp được an toàn. Mổ gối phải thường phải chờ lâu hơn. Hãy hỏi bác sĩ trước khi lái lại.</p></details>
+<details><summary>Tắm và chăm sóc vết mổ ra sao?</summary><p>Giữ băng khô và sạch. Không ngâm bồn, bơi hoặc đắp lá cho đến khi vết mổ lành hẳn và bác sĩ cho phép.</p></details>
+<details><summary>Tê vùng da quanh vết mổ có sao không?</summary><p>Tê một vùng da nhỏ phía trước gối hoặc cẳng chân khá thường gặp và có thể giảm dần. Nếu tê lan xuống bàn chân hoặc yếu chân, đi khám ngay.</p></details>
+<details><summary>Bao giờ đi làm lại?</summary><p>Việc văn phòng thường sớm hơn nhiều so với việc phải đứng lâu, mang vác hoặc leo trèo. Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.</p></details>
+<details><summary>Cần hỏi gì trước khi ra viện?</summary><p>Tôi có khâu sụn chêm không? Mảnh ghép lấy từ đâu? Được chịu lực bao nhiêu, gập gối đến mức nào? Khi ngủ và khi đi có cần đeo nẹp không? Dùng thuốc phòng huyết khối trong bao nhiêu ngày? Khi nào cắt chỉ và tái khám?</p></details></section>
+<script>{
+const ve=(p,ex,nep)=>`<svg viewBox="0 0 420 170" aria-hidden="true"><path d="M0 146h420v24H0z" fill="#4da3bf"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M80 124 190 130" stroke="#e88d42" stroke-width="34"/><path d="M${p[0]}L${p[1]}L${p[2]}" stroke="#edb48e" stroke-width="22"/><path d="M${p[2]}l${p[3]}" stroke="#edb48e" stroke-width="16"/><path d="M${p[0]}L${p[1]}" stroke="#17506b" stroke-width="28"/></g><circle cx="42" cy="118" r="21" fill="#edb48e"/><path d="M21 118a21 21 0 0 1 32-18q-16 4-18 36-14-4-14-18z" fill="#3a2a22"/><circle cx="${p[1].split(' ')[0]}" cy="${p[1].split(' ')[1]}"  r="8" fill="#e2483d"/>${nep?`<path d="${nep}" stroke="#c9d9df" stroke-width="34" fill="none"/><path d="${nep}" stroke="#fff" stroke-width="27" fill="none"/>`:''}${ex}</svg>`;
+const mt=d=>`<path d="${d}" fill="none" stroke="#c9251c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+document.getElementById('bt').innerHTML=[
+['Gập duỗi cổ chân','Kéo mũi chân về phía mình rồi duỗi ra, chậm và đều, 10 đến 20 lần. Nếu lấy gân mác dài, chỉ cử động trong mức không đau.',ve(['195 130','280 132','364 132','6 -28'],mt('M350 86q24-22 48 0m-46-13-2 13 13 0M385 86l13 0-2-13'),'M224 131 334 132'),1],
+['Gồng cơ đùi trước','Ấn khoeo xuống nẹp, siết cơ đùi. Giữ 5 giây rồi thả lỏng, làm 10 lần.',ve(['195 130','280 132','364 132','6 -28'],mt('M250 60v36m-10-11 10 11 10-11'),'M224 131 334 132'),1],
+['Nâng chân thẳng','Siết cơ đùi, giữ gối thẳng rồi nâng chân khoảng 30 cm. Giữ 3 đến 5 giây, hạ chậm, làm 10 lần. Nếu chưa nhấc được, tập thêm bài gồng cơ.',ve(['195 130','276 104','354 78','-3 -28'],mt('M386 128V84m-10 11 10-11 10 11'),'M222 121 328 87'),1],
+['Duỗi thẳng gối','Đặt khăn cuộn dưới gót, để trống phía dưới gối. Thả lỏng cho gối tự duỗi thẳng 5 đến 10 phút.',ve(['195 130','280 124','362 112','6 -26'],'<ellipse cx="358" cy="135" rx="24" ry="12" fill="#fff" stroke="#c9d9df" stroke-width="3"/>'+mt('M280 60v36m-10-11 10 11 10-11')),0],
+['Trượt gót gập gối','Nằm ngửa, kéo gót từ từ về phía mông rồi duỗi ra, làm 10 lần. Không vượt quá mức gập bác sĩ cho phép.',ve(['195 130','264 66','318 132','26 -2'],mt('M396 112h-40m11-10-11 10 11 10')),0]
+].map(b=>`<div>${b[2]}<b>${b[3]?'Từ những ngày đầu, vẫn đeo nẹp':'Sau cắt chỉ, tháo nẹp khi tập'}</b><h3>${b[0]}</h3><p>${b[1]}</p></div>`).join('')}</script>
+</main>
+
+<main data-v="h" hidden>
+<style>.canh{background:var(--red);color:#fff;padding:20px;border-radius:12px;margin-top:26px}.canh h3{font-size:1.3rem}.canh .btn{background:#fff;color:#8f150e;border-color:#fff;margin-top:12px}.canh+p{margin-top:20px}
+.the{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:28px 32px}.the p{margin-bottom:12px}.the svg{display:block;width:100%;max-width:400px;height:auto;background:light-dark(#fff,#cfe8f0);border-radius:12px;margin-bottom:10px}.the b{display:block;color:var(--redtxt)}.the b.ok{color:light-dark(#14605a,#8fe0d2)}
+.hai{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}.hai>div{border:2px solid var(--line);border-radius:12px;padding:18px}.hai>div.do{border-color:var(--red)}.hai .do h3{color:var(--redtxt)}</style>
+<section id="trat-khop"><h2>Trật khớp háng nhân tạo: nhận ra và phòng tránh</h2>
+<p>Trật khớp là khi chỏm khớp mới bật ra khỏi ổ cối. Khoảng 1 đến 2 trong 100 người gặp phải. Nguy cơ cao nhất trong vài tháng đầu, khi phần mềm quanh khớp chưa lành.</p>
+<div class="two"><div class="ex"><h3>Nghi trật khớp khi</h3><ul><li>Đau háng đột ngột, dữ dội, thường sau khi cúi, xoay người hoặc ngã.</li><li>Có cảm giác khớp bật ra hoặc nghe tiếng "cục".</li><li>Chân mổ ngắn hơn, xoay vào trong hoặc ra ngoài khác thường.</li><li>Không đứng, không nhấc được chân mổ.</li></ul></div>
+<div class="ex"><h3>Ai cần cẩn thận hơn</h3><ul><li>Từng mổ cứng cột sống.</li><li>Có bệnh thần kinh, khó giữ thăng bằng hoặc hay quên.</li><li>Thừa cân nhiều.</li><li>Thay khớp vì hoại tử chỏm, gãy cổ xương đùi, hoặc đã từng mổ khớp háng đó.</li></ul></div></div>
+<div class="canh"><h3>Nếu nghi trật khớp: gọi 115</h3><p>Nằm yên, giữ chân ở tư thế ít đau nhất, chèn gối hai bên. Không cố đứng dậy. Không để ai kéo hoặc nắn chân. Không ăn uống, vì có thể cần gây mê để nắn khớp.</p><a class="btn" href="tel:115">Gọi 115</a></div></section>
+
+<section class="tint" id="tu-the-hang"><h2>Tư thế nên và tránh</h2><p>Với khớp háng mổ đường sau, kiêng chặt tất cả tư thế xấu trong 3 tháng đầu. Từ tháng thứ 4 đến hết 1 năm, vẫn tránh các động tác phối hợp dễ gây trật khớp. Người có nguy cơ cao kiêng chặt đủ 1 năm.</p><div class="the" id="th"></div>
+<div class="two" style="margin-top:30px"><div class="ex"><h3>3 tháng đầu: kiêng chặt</h3><ul><li>Không gập háng quá 90 độ: gối luôn thấp hơn háng khi ngồi.</li><li>Không bắt chéo chân, không khép chân mổ qua đường giữa.</li><li>Không xoay bàn chân mổ vào trong.</li></ul></div><div class="ex"><h3>Tháng 4 đến hết 1 năm: tránh phối hợp</h3><ul><li>Không vừa gập háng sâu, vừa khép gối vào trong, vừa xoay bàn chân ra ngoài hoặc vặn người.</li><li>Không ngồi xổm. Không ngồi thấp rồi cúi xỏ giày với hai gối chụm vào nhau.</li><li>Chỉ chuyển sang mức này sau khi bác sĩ đã khám lại và đồng ý.</li></ul></div><div class="ex"><h3>Kiêng chặt đủ 1 năm nếu nguy cơ cao</h3><ul><li>Đã từng trật khớp hoặc mổ lại khớp háng đó.</li><li>Từng mổ cứng cột sống, có bệnh thần kinh hoặc hay quên.</li><li>Thay khớp vì gãy cổ xương đùi hoặc hoại tử chỏm, hoặc thừa cân nhiều.</li></ul><p>Bác sĩ sẽ cho biết bạn có thuộc nhóm này không. Nếu chưa rõ, hãy kiêng chặt và hỏi khi tái khám.</p></div></div></section>
+
+<section id="lich-hang"><h2>Phục hồi từng giai đoạn</h2><p>Bạn được đứng và tì chân mổ sớm, tập đi bằng khung ngay tại bệnh viện. Nếu bác sĩ dặn riêng mức tì chân khác, hãy theo lời dặn đó.</p>
+<details open><summary>Tuần 1 đến 2: đi lại an toàn</summary><ul><li>Khi còn nằm viện, tập đứng và đi bằng khung. Lần đầu phải có nhân viên y tế đỡ, vì dễ chóng mặt.</li><li>Đưa khung ra trước, bước chân mổ, rồi bước chân lành.</li><li>Về nhà tiếp tục đi bằng khung, quãng ngắn, nhiều lần trong ngày, có người ở gần.</li><li>Gập duỗi cổ chân, gồng cơ đùi và cơ mông nhiều lần trong ngày.</li><li>Ngồi ghế cao có tay vịn, mỗi lần không quá lâu.</li><li>Giữ vết mổ khô, dùng thuốc phòng huyết khối đúng đơn.</li></ul></details>
+<details><summary>Tuần 3 đến 6: đi vững, đi đều</summary><ul><li>Tăng dần quãng đường đi. Chỉ chuyển từ khung sang gậy khi đi vững và được bác sĩ đồng ý.</li><li>Tập dạng chân sang bên và duỗi gối theo hướng dẫn.</li><li>Tiếp tục giữ các tư thế phòng trật khớp, dù đã hết đau.</li></ul></details>
+<details><summary>Tuần 7 đến 12: lấy lại sức cơ</summary><ul><li>Vẫn kiêng chặt, dù đi lại đã gần như bình thường. Hẹn khám lại ở mốc 3 tháng.</li><li>Tập cơ mông, thăng bằng, lên xuống cầu thang.</li><li>Đạp xe tại chỗ, yên cao; bơi khi vết mổ lành hẳn và bác sĩ cho phép.</li></ul></details>
+<details><summary>Tháng 4 đến hết 1 năm: nới dần, vẫn tránh động tác phối hợp</summary><ul><li>Đi bộ, đạp xe yên cao là phù hợp. Khi bơi, tránh kiểu ếch vì khớp háng phải xoay nhiều.</li><li>Sau khi khám ở mốc 3 tháng, bác sĩ cho biết bạn được nới tư thế nào.</li><li>Vẫn không ngồi xổm, không vừa cúi sâu vừa chụm gối hoặc vặn người.</li><li>Nếu thuộc nhóm nguy cơ cao, tiếp tục kiêng chặt như 3 tháng đầu.</li><li>Tái khám và chụp phim theo hẹn.</li></ul></details>
+<details><summary>Sau 1 năm: sống khỏe với khớp mới</summary><ul><li>Khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.</li><li>Hạn chế chạy, nhảy, mang vác nặng và môn đối kháng.</li><li>Tái khám và chụp phim theo hẹn, kể cả khi không đau.</li></ul></details></section>
+
+<section class="tint" id="bien-chung-hang"><h2>Các biến chứng khác cần biết</h2>
+<div class="two"><div class="ex"><h3>Nhiễm trùng khớp</h3><p>Có thể sớm hoặc nhiều năm sau. Để ý sốt, ớn lạnh, vết mổ đỏ, chảy dịch, đau háng tăng cả khi nghỉ. Báo nha sĩ và bác sĩ khác rằng bạn có khớp nhân tạo.</p></div>
+<div class="ex"><h3>Huyết khối</h3><p>Bắp chân hoặc cả chân sưng, đau, nóng. Cục máu lên phổi gây khó thở, đau ngực đột ngột.</p></div>
+<div class="ex"><h3>Gãy xương quanh khớp</h3><p>Thường do ngã. Đau đùi đột ngột, không đi được sau ngã thì phải đi viện, không tự nắn.</p></div>
+<div class="ex"><h3>Chảy máu do thuốc chống đông</h3><p>Không tự mua thêm aspirin, ibuprofen, diclofenac. Đi cấp cứu nếu phân đen, tiểu ra máu, chảy máu không cầm hoặc ngã đập đầu.</p></div></div></section>
+
+<section id="nguy-hiem-hang"><h2>Khi nào cần đi viện?</h2><div class="two"><div class="no"><h3>Gọi 115 ngay</h3><ul><li>Nghi trật khớp, hoặc ngã rồi không đứng được.</li><li>Đột ngột khó thở, đau ngực, ho ra máu hoặc ngất.</li><li>Chảy máu nhiều, ép không cầm.</li></ul></div><div class="no"><h3>Đến cấp cứu trong ngày</h3><ul><li>Sốt, ớn lạnh, vết mổ đỏ lan, chảy mủ hoặc rỉ dịch kéo dài.</li><li>Chân sưng, đau bắp chân mới xuất hiện.</li><li>Bàn chân tê nhiều hoặc không nhấc lên được.</li><li>Phân đen, tiểu ra máu, bầm tím lan nhanh.</li></ul></div></div></section>
+
+<section class="tint" id="hoi-hang"><h2>Sinh hoạt hằng ngày</h2>
+<details open><summary>Nhà dùng bồn cầu ngồi xổm thì làm sao?</summary><p>Không ngồi xổm trong 1 năm sau mổ. Dùng ghế ngồi vệ sinh có khung hoặc bệ ngồi cao, lắp tay vịn trước khi về nhà. Về lâu dài vẫn nên dùng bồn cầu bệt.</p></details>
+<details><summary>Có được ngồi chiếu, ngồi xếp bằng, quỳ lạy không?</summary><p>Không trong 3 tháng đầu, vì các tư thế này gập và xoay khớp nhiều. Khi cúng lễ, hãy ngồi ghế cao hoặc đứng. Sau đó, chỉ thử lại khi bác sĩ đã khám và đồng ý.</p></details>
+<details><summary>Ngủ thế nào cho an toàn?</summary><p>Nằm ngửa, kẹp gối giữa hai chân. Nếu nằm nghiêng, hỏi bác sĩ được nghiêng bên nào và luôn kẹp gối dày giữa hai chân.</p></details>
+<details><summary>Lên xuống xe ô tô ra sao?</summary><p>Đẩy ghế lùi xa, ngả nhẹ lưng ghế. Ngồi mông xuống trước, duỗi chân mổ, rồi xoay cả người và hai chân vào cùng lúc.</p></details>
+<details><summary>Khi nào được lái xe, quan hệ vợ chồng, đi làm?</summary><p>Chỉ lái xe khi đã ngừng thuốc giảm đau gây buồn ngủ và phanh gấp được an toàn. Quan hệ vợ chồng thường được sau vài tuần, tránh các tư thế kiêng. Bạn cứ hỏi thẳng bác sĩ về những việc này.</p></details></section>
+</main>
+
+<main data-v="c" hidden>
+<section id="tu-mau"><h2>Tụ máu sau mổ: phải nhận ra thật sớm</h2>
+<p>Máu đọng trong ống sống có thể chèn ép dây thần kinh. Biến chứng này ít gặp, thường xuất hiện trong những giờ hoặc vài ngày đầu, đôi khi muộn hơn. Xử lý sớm thì khả năng hồi phục tốt hơn.</p>
+<div class="canh"><h3>Đi cấp cứu ngay, kể cả ban đêm, nếu có một dấu hiệu</h3><ul><li>Đau lưng hoặc chân dữ dội, tăng nhanh, thuốc không đỡ.</li><li>Chân yếu đi, bước hụt, không nhấc được bàn chân.</li><li>Tê vùng bẹn, hậu môn hoặc bộ phận sinh dục.</li><li>Bí tiểu, són tiểu hoặc không giữ được phân.</li></ul><a class="btn" href="tel:115">Gọi 115</a></div>
+<div class="two" style="margin-top:26px"><div class="ex"><h3>Cần làm ngay</h3><ul><li>Đang nằm viện: bấm chuông gọi điều dưỡng ngay.</li><li>Đã về nhà: gọi 115 hoặc đến bệnh viện có khoa cột sống, đồng thời gọi nơi đã mổ.</li><li>Nói rõ ngày mổ, giờ bắt đầu yếu hoặc tê, và thuốc chống đông đang dùng.</li></ul></div><div class="ex"><h3>Không nên làm</h3><ul><li>Không uống thêm thuốc giảm đau rồi chờ đến sáng.</li><li>Không xoa bóp, chườm nóng hoặc bẻ lưng.</li><li>Không ăn uống, vì có thể phải mổ gấp.</li></ul></div></div></section>
+
+<section class="tint" id="di-cam"><h2>Tê bì, rát bỏng ở chân sau mổ (dị cảm)</h2>
+<p>Rễ thần kinh có thể bị kích thích khi mổ, dù mổ một cổng hay hai cổng. Trong một số nghiên cứu nội soi qua lỗ liên hợp, khoảng 1 trong 10 người gặp tình trạng này. Phần lớn giảm dần theo thời gian, thường tính bằng tuần, có khi vài tháng.</p>
+<div class="hai"><div><h3>Hay gặp ở dị cảm</h3><ul><li>Rát bỏng, châm chích, kiến bò dọc một vùng chân.</li><li>Chạm nhẹ hoặc quần áo cọ vào cũng khó chịu.</li><li>Có thể xuất hiện sau vài ngày đầu dễ chịu.</li><li>Chân vẫn khỏe, đi tiểu bình thường.</li></ul></div><div class="do"><h3>Không được coi là dị cảm thông thường</h3><ul><li>Chân yếu đi hoặc yếu tăng dần.</li><li>Tê lan sang hai chân hoặc vùng bẹn, hậu môn.</li><li>Khó tiểu, són tiểu.</li><li>Đau dữ dội tăng nhanh. Gặp các dấu hiệu này phải đi cấp cứu ngay.</li></ul></div></div>
+<div class="two" style="margin-top:28px"><div class="ex"><h3>Giúp dễ chịu hơn</h3><ul><li>Dùng thuốc giảm đau thần kinh đúng đơn. Thuốc có thể gây buồn ngủ, chóng mặt, nên đứng dậy từ từ và chưa lái xe.</li><li>Mặc quần áo mềm, rộng.</li><li>Đi bộ nhẹ nhiều lần trong ngày.</li><li>Kiểm tra da bàn chân mỗi ngày nếu còn tê.</li></ul></div><div class="ex"><h3>Tránh</h3><ul><li>Chườm nóng, hơ lửa hoặc ngâm nước nóng vùng tê, vì dễ bỏng mà không biết.</li><li>Tự ngừng đột ngột thuốc giảm đau thần kinh.</li><li>Châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.</li></ul></div></div>
+<p style="margin-top:22px"><b>Hẹn khám sớm</b> nếu rát bỏng làm mất ngủ, không đỡ khi dùng thuốc, hoặc chưa giảm sau vài tuần.</p></section>
+
+<section id="lich-lung"><h2>Phục hồi từng giai đoạn</h2><p>Dành cho mổ nội soi thắt lưng lấy đĩa đệm hoặc giải ép. Nếu có đặt vít, hàn xương hoặc mổ cổ, lịch sẽ khác.</p>
+<details open><summary>Ngày đầu: đi lại sớm, theo dõi kỹ</summary><ul><li>Đeo đai rồi mới ngồi dậy, đi lại khi nhân viên y tế cho phép, có người đỡ lần đầu.</li><li>Trước khi về, bạn phải đi tiểu được và cử động hai bàn chân tốt.</li><li>Người nhà ở cạnh ít nhất 24 giờ đầu.</li></ul></details>
+<details><summary>Tuần 1 đến 2: đi bộ ngắn, ngồi ít</summary><ul><li>Đeo đai và đi bộ vài phút mỗi lần, nhiều lần trong ngày.</li><li>Đổi tư thế sau mỗi 30 đến 45 phút.</li><li>Giữ vết mổ khô, không ngâm nước.</li><li>Không cúi, không vặn lưng, không mang vật nặng quá 3 đến 5 kg.</li></ul></details>
+<details><summary>Tuần 3 đến 6: tăng dần vận động</summary><ul><li>Kéo dài quãng đi bộ.</li><li>Bắt đầu tập cơ bụng, cơ lưng khi được hướng dẫn.</li><li>Việc nhẹ, việc văn phòng có thể trở lại nếu bác sĩ đồng ý.</li></ul></details>
+<details><summary>Tuần 7 đến 12: trở lại công việc</summary><ul><li>Tăng sức cơ thân mình, học cách nâng vật đúng.</li><li>Việc nặng và thể thao thường cần đợi khoảng 3 tháng và khám lại trước.</li></ul></details></section>
+
+<section class="tint" id="dai-lung"><h2>Đeo đai cột sống đúng cách</h2><p>Sau mổ, bạn cần đeo đai cột sống. Đai nhắc bạn không cúi, không vặn lưng, nhưng không thay cho việc giữ đúng tư thế.</p><div class="two"><div class="ex"><h3>Nên làm</h3><ul><li>Đeo đai trước khi ngồi dậy, đứng và đi lại.</li><li>Mặc áo mỏng bên trong, đai ôm vừa, vẫn thở và ăn được thoải mái.</li><li>Xem da dưới đai và vết mổ mỗi ngày.</li><li>Đeo đến ngày bác sĩ cho bỏ, rồi giảm dần theo hướng dẫn.</li></ul></div><div class="ex"><h3>Không nên làm</h3><ul><li>Không siết quá chặt để giảm đau.</li><li>Không mang vật nặng vì nghĩ đã có đai bảo vệ.</li><li>Không tự bỏ đai sớm, cũng không tự đeo kéo dài thêm, vì cơ lưng sẽ yếu đi.</li></ul></div></div></section>
+
+<section id="mot-hai-cong"><h2>Mổ một cổng hay hai cổng khác gì?</h2><p>Khác nhau ở số đường vào, còn cách chăm sóc và dấu hiệu nguy hiểm thì giống nhau.</p><div class="two"><div class="ex"><h3>Nội soi một cổng</h3><p>Thường có một vết mổ nhỏ. Dễ gặp cảm giác tê, rát dọc chân hơn nếu ống nội soi đi qua lỗ bên cạnh cột sống.</p></div><div class="ex"><h3>Nội soi hai cổng</h3><p>Thường có hai vết mổ nhỏ gần nhau, cần giữ khô cả hai. Hãy theo dõi thật kỹ dấu hiệu tụ máu trong những ngày đầu.</p></div></div><p style="margin-top:22px">Nếu có ống dẫn lưu, không tự kéo hoặc rút ống. Báo điều dưỡng khi ống tuột, hoặc máu ra nhiều đột ngột.</p></section>
+
+<section class="tint" id="tu-the-lung"><h2>Bảo vệ lưng khi sinh hoạt</h2><p>Vết mổ nhỏ, nhưng đĩa đệm bên trong cần nhiều tuần để lành.</p><div class="the" id="tl"></div></section>
+
+<section id="bien-chung-lung"><h2>Các biến chứng khác cần biết</h2><div class="two"><div class="ex"><h3>Rách màng cứng</h3><p>Đau đầu nhiều khi ngồi hoặc đứng, đỡ khi nằm; vết mổ rỉ dịch trong như nước. Hãy nằm nghỉ và liên hệ nơi mổ ngay trong ngày.</p></div>
+<div class="ex"><h3>Nhiễm trùng</h3><p>Sốt, ớn lạnh, vết mổ đỏ, chảy dịch hoặc đau lưng tăng dần sau khi đã đỡ. Cần khám ngay trong ngày.</p></div>
+<div class="ex"><h3>Thoát vị tái phát</h3><p>Đau lan xuống chân trở lại như trước mổ, thường sau khi cúi hoặc nâng nặng. Nếu không yếu chân, hãy nghỉ và hẹn khám sớm.</p></div>
+<div class="ex"><h3>Huyết khối</h3><p>Bắp chân sưng, đau, nóng: đi viện trong ngày. Đột ngột khó thở, đau ngực: gọi 115.</p></div></div></section>
+
+<section class="tint" id="hoi-lung"><h2>Sinh hoạt hằng ngày</h2>
+<details open><summary>Còn tê chân sau mổ có phải mổ hỏng không?</summary><p>Không hẳn. Đau thường giảm trước, còn tê hồi phục chậm hơn, nhất là khi dây thần kinh đã bị ép lâu. Điều quan trọng là tê không lan rộng và chân không yếu thêm.</p></details>
+<details><summary>Khi nằm và khi tắm có đeo đai không?</summary><p>Hãy hỏi bác sĩ trước khi ra viện. Khi được tháo đai, vẫn giữ lưng thẳng và lăn người cả khối, không cúi hoặc vặn lưng.</p></details>
+<details><summary>Khi nào được đi xe máy, lái ô tô?</summary><p>Khi không còn thuốc gây buồn ngủ, chân không yếu, phanh gấp được mà không đau. Tránh đường xóc và ngồi lâu trong những tuần đầu.</p></details>
+<details><summary>Đang dùng thuốc chống đông hoặc aspirin thì sao?</summary><p>Hỏi rõ bác sĩ ngày uống lại và ghi vào giấy ra viện. Không tự uống lại sớm và cũng không tự bỏ thuốc.</p></details></section>
+</main>
+<script>{
+// Mỗi hình: d = các đoạn chi [đường, màu, nét], đầu, đồ vật
+const DA='#edb48e',DO='#d99a72',QU='#17506b',AO='#e88d42',GH='#8a6242';
+const H=(sau,d,dau,tr='')=>`<svg viewBox="0 0 300 190" aria-hidden="true"><path d="M0 172h300v18H0z" fill="#4da3bf"/>${sau}<g fill="none" stroke-linecap="round" stroke-linejoin="round">${d.map(([p,c,w])=>`<path d="${p}" stroke="${c}" stroke-width="${w}"/>`).join('')}</g><circle cx="${dau[0]}" cy="${dau[1]}" r="16" fill="${DA}"/><path d="M${dau[0]-16} ${dau[1]}a16 16 0 0 1 32 0q-16-9-32 0z" fill="#3a2a22"/>${tr}</svg>`;
+const DAU=ok=>`<circle cx="272" cy="28" r="17" fill="${ok?'#14776d':'#c9251c'}"/><path d="${ok?'M264 28l6 7 11-14':'M265 21l14 14m0-14-14 14'}" stroke="#fff" stroke-width="4.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+const ghe=(y,x=104,w=74)=>`<path d="M${x} ${y}h${w}v10H${x}zM${x} ${y-70}h10v70H${x}zM${x+2} ${y}h8V172h-8zM${x+w-10} ${y}h8V172h-8z" fill="${GH}"/>`;
+const giuong='<path d="M20 128h262v20H20zM28 148h10v24H28zM264 148h10v24h-10z" fill="#8a6242"/><rect x="24" y="112" width="254" height="18" rx="8" fill="#ffd9a8"/>';
+const ve=(id,a)=>document.getElementById(id).innerHTML=a.map(([ok,t,m,h])=>`<div>${h}<b class="${ok?'ok':''}">${ok?'Nên':'Tránh'}</b><h3>${t}</h3><p>${m}</p></div>`).join('');
+ve('th',[
+[1,'Ngồi ghế cao, có tay vịn','Háng cao hơn gối, hai bàn chân đặt trên sàn. Trượt mông ra mép ghế rồi mới đứng dậy.',H(ghe(106),[['M138 96 206 104 208 158',QU,20],['M208 150v12h18',DA,13],['M138 88V52',AO,28],['M140 56 160 84 182 84',DA,11]],[140,20],DAU(1))],
+[0,'Ngồi ghế thấp, ngồi xổm','Khi gối cao hơn háng, khớp bị gập quá mức và dễ trật.',H(ghe(142),[['M138 132 196 100 204 158',QU,20],['M204 152v10h18',DA,13],['M140 124 156 88',AO,28],['M158 92 186 104',DA,11]],[166,56],DAU(0))],
+[0,'Cúi nhặt đồ khi đang ngồi','Dùng cây gắp dài hoặc nhờ người khác. Dùng cây xỏ giày, xỏ tất.',H(ghe(106),[['M138 96 206 104 208 158',QU,20],['M208 150v12h18',DA,13],['M142 88 190 70',AO,28],['M192 74 236 156',DA,11]],[218,58],'<rect x="228" y="158" width="26" height="12" rx="4" fill="#e2483d"/>'+DAU(0))],
+[0,'Bắt chéo chân','Không vắt chân này qua chân kia, kể cả khi nằm hoặc ngồi.',H(ghe(106),[['M138 98 204 106 206 158',QU,20],['M206 150v12h18',DA,13],['M138 92 212 82 240 128','#3b86a8',18],['M240 126l4 10 16-4',DA,12],['M138 84V50',AO,28],['M140 54 160 74 184 72',DA,11]],[140,20],DAU(0))],
+[1,'Kẹp gối giữa hai chân khi ngủ','Gối dày giữ hai chân không chụm và không xoay vào trong.',H(giuong,[['M78 100H140',AO,26],['M146 106 252 112',QU,16],['M146 92 200 70 252 72',QU,16],['M250 72h16M250 112h16',DA,11]],[50,98],'<ellipse cx="212" cy="92" rx="34" ry="10" fill="#ffc94d" stroke="#d99a1e" stroke-width="3"/>'+DAU(1))],
+[0,'Xoay người trên chân mổ','Khi muốn quay người, bước từng bước nhỏ, không đứng yên rồi vặn hông.',H('',[['M146 100 138 164',QU,20],['M160 100 172 164',QU,20],['M138 162h-16M172 162h16',DA,12],['M153 90V52',AO,30],['M148 58 118 82M158 58 190 78',DA,11]],[153,20],'<path d="M108 112q44 26 88 0m-12-6 13 5-6 13" fill="none" stroke="#c9251c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'+DAU(0))]
+]);
+ve('tl',[
+[1,'Bước 1: nằm nghiêng cả khối','Co gối, lăn vai và hông cùng lúc sang một bên, lưng giữ thẳng.',H(giuong,[['M78 98H146',AO,28],['M150 100 206 82 242 104',QU,18],['M240 104h18',DA,12],['M86 92 116 76',DA,11]],[48,96],DAU(1))],
+[1,'Bước 2: thả chân, chống tay ngồi dậy','Đưa hai chân ra khỏi giường, dùng tay đẩy người lên. Nằm xuống thì làm ngược lại.',H(giuong,[['M150 102 212 108 214 156',QU,18],['M214 152v10h16',DA,12],['M146 96 112 62',AO,28],['M112 66 78 108',DA,11]],[94,34],DAU(1))],
+[0,'Cúi gập lưng để nâng đồ','Không nâng vật nặng trong giai đoạn đầu. Không vặn lưng khi đang cầm đồ.',H('',[['M112 88 120 162',QU,20],['M120 162h18',DA,12],['M112 80 170 62',AO,28],['M172 68 196 132',DA,11]],[200,54],'<rect x="178" y="132" width="50" height="38" rx="4" fill="#c98d4f"/>'+DAU(0))],
+[1,'Gập gối, giữ lưng thẳng','Khi đã được phép nâng vật nhẹ: hạ người bằng hai gối, ôm vật sát người rồi đứng lên bằng chân.',H('',[['M118 128 172 116 156 162',QU,20],['M156 162h18',DA,12],['M118 118 134 74',AO,28],['M136 80 166 98 196 100',DA,11]],[142,40],'<rect x="184" y="84" width="38" height="32" rx="4" fill="#c98d4f"/>'+DAU(1))],
+[1,'Ngồi có tựa lưng','Tựa lưng sát ghế, hai chân chạm sàn, đứng dậy đi lại sau 30 đến 45 phút.',H(ghe(108),[['M138 98 204 100 206 158',QU,20],['M206 150v12h18',DA,13],['M136 90V54',AO,28],['M138 58 158 86 182 88',DA,11]],[138,22],DAU(1))]
+])}</script>
+
+<style>#lien-he{background:var(--sky)}dl{margin:0;display:grid;gap:0 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}dl div{border-top:1px solid var(--ink);padding:13px 0}dt{font-size:.92rem}dd{margin:0;font-weight:600}
+footer{font-size:.92rem;padding-block:28px}footer p+p{margin-top:10px}
+.bar{position:fixed;inset:auto 0 0;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;background:var(--bg);border-top:1px solid var(--line);z-index:5}
+.bar a{min-height:60px;display:grid;place-items:center;text-align:center;font-size:14px;line-height:1.25;font-weight:600;text-decoration:none;padding:4px}.bar a:first-child{background:var(--red);color:#fff;font-size:16px}</style>
+<section id="lien-he"><h2>Liên hệ và đặt lịch khám</h2><p>Trường hợp khẩn cấp hãy gọi 115, không chờ tin nhắn trả lời.</p>
+<dl><div><dt>Bác sĩ</dt><dd>Nguyễn Hữu Thuyết, Trưởng khoa Phẫu thuật cột sống</dd></div><div><dt>Nơi điều trị</dt><dd>Trung tâm Chấn thương chỉnh hình, Bệnh viện Đa khoa Trung ương Cần Thơ</dd></div><div><dt>Tổng đài bệnh viện</dt><dd><a href="tel:19009095">1900 9095</a></dd></div><div><dt>Zalo</dt><dd><a class="btn" href="https://zalo.me/0919131737">Nhắn Zalo 0919 131 737</a><span hidden>. </span><p style="margin-top:8px;font-weight:400">Tin nhắn có thể không được trả lời ngay. Có dấu hiệu nguy hiểm thì gọi 115 hoặc đến cấp cứu.</p></dd></div><div><dt>Nơi khám</dt><dd>Phòng khám theo yêu cầu. Khi đăng ký, nói rõ: "Tôi muốn khám đích danh bác sĩ Nguyễn Hữu Thuyết".</dd></div><div><dt>Ngày giờ khám</dt><dd>Sáng thứ Sáu hằng tuần, từ 7 giờ đến 11 giờ.<p style="margin-top:6px;font-weight:400">Không khám vào các ngày nghỉ lễ, Tết. Vui lòng nhắn Zalo hoặc gọi tổng đài trước khi đến khám để khỏi mất công đi lại. <span class="nghi-le" data-den="2027-01-01"><b>Thứ Sáu 1/1/2027 nghỉ Tết Dương lịch. Khám lại sáng thứ Sáu 8/1/2027.</b></span></p></dd></div><div><dt>Địa chỉ</dt><dd>315 Nguyễn Văn Linh, phường Tân An, thành phố Cần Thơ</dd></div></dl></section>
+<footer><p><b>Bản nháp, nội dung đang chờ bác sĩ duyệt.</b> Thông tin trên trang giúp người bệnh tham khảo, không thay thế việc khám và chỉ định trực tiếp.</p>
+<p>Tham khảo: <a href="https://www.orthoinfo.org/treatment/nonsurgical-treatments/care-of-casts-and-splints">Hội Phẫu thuật Chỉnh hình Hoa Kỳ, chăm sóc bột và nẹp</a>; <a href="https://viettimes.vn/cach-so-cuu-nan-nhan-gay-xuong-do-tai-nan-giao-thong-post180667.html">VietTimes, sơ cứu gãy xương theo hướng dẫn của Cục Quản lý Khám, chữa bệnh</a>; <a href="https://www.aspetar.com/en/professionals/aspetar-clinical-guidelines/recommendations-on-rehabilitation-after-aclr">Aspetar, hướng dẫn phục hồi sau tái tạo dây chằng chéo trước</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389">Grindem và cộng sự, thời điểm trở lại thể thao và nguy cơ chấn thương lại</a>; <a href="https://www.orthoinfo.org/recovery/activities-after-hip-replacement/">AAOS, sinh hoạt sau thay khớp háng</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7612258">Kunutsor và cộng sự, yếu tố nguy cơ trật khớp háng nhân tạo</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7063325">Dị cảm sau nội soi qua lỗ liên hợp</a>; <a href="https://link.springer.com/article/10.1007/s00586-022-07421-6">Tụ máu ngoài màng cứng sau mổ cột sống, phân tích gộp</a>.</p></footer>
+<nav class="bar" aria-label="Truy cập nhanh" data-v="x"><a href="tel:115">Gọi 115</a><a href="#so-cuu">Sơ cứu</a><a href="#bo-bot">Bó bột</a><a href="#lien-he">Liên hệ</a></nav>
+<nav class="bar" aria-label="Truy cập nhanh" data-v="h" hidden><a href="tel:115">Gọi 115</a><a href="#trat-khop">Trật khớp</a><a href="#tu-the-hang">Tư thế</a><a href="#lien-he">Liên hệ</a></nav>
+<nav class="bar" aria-label="Truy cập nhanh" data-v="c" hidden><a href="tel:115">Gọi 115</a><a href="#tu-mau">Tụ máu</a><a href="#di-cam">Tê, rát</a><a href="#lien-he">Liên hệ</a></nav>
+<nav class="bar" aria-label="Truy cập nhanh" data-v="g" hidden><a href="tel:115">Gọi 115</a><a href="#giai-doan">Giai đoạn</a><a href="#bai-tap-goi">Bài tập</a><a href="#lien-he">Liên hệ</a></nav>
+
+<script>{
+const $=i=>document.getElementById(i),K=[
+["Chưa chọn dấu hiệu nào","Nếu bạn vẫn lo lắng hoặc triệu chứng nặng dần, hãy đi khám dù dấu hiệu không có trong danh sách."],
+["Liên hệ nơi điều trị trong hôm nay","Bột có thể cần được kiểm tra hoặc thay. Nếu xuất hiện đau tăng, tê hoặc tím ngón, đi cấp cứu ngay."],
+["Đến cấp cứu ngay bây giờ","Đến cơ sở y tế gần nhất, không chờ đến ngày hẹn. Gọi 115 nếu bạn không tự đi được an toàn."],
+["Gọi 115 ngay","Giữ người bệnh nằm yên, theo dõi nhịp thở. Nếu không gọi được 115, tìm người hỗ trợ đưa đến cơ sở y tế gần nhất."]];
+const B=[...document.querySelectorAll('.c input')];let msg='';
+function ve(){const s=B.filter(b=>b.checked),m=Math.max(0,...s.map(b=>+b.dataset.m));
+$('kq').dataset.m=m;$('kh').textContent=K[m][0];$('kp').textContent=K[m][1];$('g').hidden=m<2;$('cp').hidden=$('tin').hidden=!m;
+msg='Tôi đang có các dấu hiệu:\n'+s.map(b=>'- '+b.parentNode.textContent.trim()).join('\n');$('tin').textContent=msg;$('cp').textContent='Chép nội dung để báo bác sĩ'}
+B.forEach(b=>b.addEventListener('change',ve));ve();
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg);$('cp').textContent='Đã chép'}catch{$('cp').textContent='Hãy nhấn giữ đoạn chữ để chép'}};
+const xem=()=>{const id=location.hash.slice(1),e=id?$(id):null,p=e?.closest('[data-v]');
+if(p||!id){const v=p?p.dataset.v:'x';document.querySelectorAll('[data-v]').forEach(n=>n.hidden=n.dataset.v!==v);
+document.querySelectorAll('.tabs a').forEach(a=>$(a.hash.slice(1)).dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+if(e){if(e.classList.contains('hero'))scrollTo(0,0);else e.scrollIntoView()}};
+addEventListener('hashchange',xem);xem();
+const G=[...document.querySelectorAll('.gd')],MOC=[14,21,42,84,182,273,1e9];
+$('ngay-mo').addEventListener('change',()=>{const [y,m,d]=$('ngay-mo').value.split('-').map(Number),o=$('kq-tuan');G.forEach(g=>g.classList.remove('nay'));
+if(!y){o.textContent='Chọn ngày mổ để mở đúng giai đoạn.';return}
+const t=new Date(),n=Math.round((Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())-Date.UTC(y,m-1,d))/864e5);
+if(n<0||n>3650){o.textContent='Ngày mổ chưa đúng, hãy kiểm tra lại.';return}
+const k=MOC.findIndex(x=>n<x);G.forEach((g,i)=>g.open=i===k);G[k].classList.add('nay');
+o.textContent='Hôm nay là ngày thứ '+n+' sau mổ, tuần thứ '+(Math.floor(n/7)+1)+'. Phần tương ứng đã mở bên dưới.'});
+// Thông báo nghỉ lễ tự ẩn sau ngày ghi ở data-den
+{const t=new Date(),nay=[t.getFullYear(),String(t.getMonth()+1).padStart(2,'0'),String(t.getDate()).padStart(2,'0')].join('-');document.querySelectorAll('.nghi-le').forEach(e=>{e.hidden=nay>e.dataset.den;if(e.hidden)e.remove()})}
+let to=false;const co=()=>{document.documentElement.style.fontSize=to?'120%':'';$('size').textContent=to?'Cỡ chữ thường':'Cỡ chữ to'};
+try{to=localStorage.getItem('co-chu')==='to'}catch{}co();
+$('size').onclick=()=>{to=!to;co();try{localStorage.setItem('co-chu',to?'to':'')}catch{}};
+}</script>
+<style>
+.nghe{background:var(--bg);color:var(--ink);border-color:var(--ink);gap:10px;margin:2px 0 18px}button.nghe svg{width:26px;height:26px;flex:none;margin:0;background:none;border-radius:0}
+.nghe.nho{padding:0;width:48px;height:48px;border-radius:50%;margin:0 0 0 auto;flex:none}
+.hero .nghe{margin:0}summary:has(.nghe){display:flex;align-items:center;gap:12px}summary:has(.nghe)::-webkit-details-marker{display:none}summary:has(.nghe)::before{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(-45deg);flex:none;margin:0 4px}details[open]>summary:has(.nghe)::before{transform:rotate(45deg)}
+label.c .nghe{align-self:center}
+.dang-doc{background:#ffe28a!important;color:#0e2f44!important;border-radius:6px;box-shadow:0 0 0 5px #ffe28a}
+#may{position:fixed;inset:auto 0 60px;z-index:6;background:#ffe28a;color:#0e2f44;padding:10px max(16px,5vw);display:flex;flex-wrap:wrap;align-items:center;gap:10px;box-shadow:0 -3px 12px #0003}#may span{flex:1 1 70px;font-weight:600;line-height:1.35}
+#may button{background:#0e2f44;color:#fff;border-color:#0e2f44}
+</style>
+<div id="may" role="status" hidden><span id="may-chu"></span><button type="button" id="may-tam">Tạm dừng</button><button type="button" id="may-dung">Dừng</button></div>
+<script>{
+const $=i=>document.getElementById(i),S=window.speechSynthesis,LOA='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg>';
+const CHON='h1,h2,h3,p,li,summary,label.c,.lb,.bt b,.the b,dl>div';
+let hang=[],vt=0,luot=0,cho,giu,sang;
+const chu=e=>{const c=e.cloneNode(true);c.querySelectorAll('button,svg,input,style').forEach(n=>n.remove());
+return [...c.childNodes].map(n=>n.textContent.trim()).filter(Boolean).join(c.matches('li,dl>div')&&c.children.length?'. ':' ').replace(/\s+/g,' ')};
+const doc=t=>t.replace(/0919 131 737|1900 9095/g,m=>m.replace(/ /g,'').split('').join(' ')).replace(/\bBS\b/g,'Bác sĩ').replace(/\b115\b/g,'một một năm').replace(/\bcm\b/g,'xăng ti mét').replace(/(\d)%/g,'$1 phần trăm').replace(/X-quang/g,'ích quang').replace(/Hamstring/g,'ham string').replace(/["()]|^- /g,' ').trim();
+// Chia theo câu vì một số trình duyệt ngắt câu đọc quá dài
+const gom=(g,tatCa)=>{const o=[];for(const r of [].concat(g))for(const e of [r,...r.querySelectorAll(CHON)]){
+if(!e.matches(CHON)||e.closest('[hidden]')||e.parentElement.closest('li,dl>div,label.c'))continue;
+if(e.closest('#kq')&&!r.closest('#kq'))continue;
+const d=e.closest('.gd');if(d&&!d.open&&e.tagName!=='SUMMARY'&&!tatCa)continue;
+// Người nghe không thấy tiêu đề 'Tránh', nên nhắc lại ở từng ý
+let t=chu(e);if(t&&e.tagName==='LI'&&e.parentElement.previousElementSibling?.textContent==='Tránh')t='Tránh '+t[0].toLowerCase()+t.slice(1);if(t)for(const s of t.match(/[^.!?;:]+[.!?;:]*/g))if(/[\p{L}\d]/u.test(s))o.push([e,doc(s.trim())])}return o};
+const bao=(t,tam)=>{$('may').hidden=false;$('may-chu').textContent=t;$('may-tam').hidden=!tam};
+const tat=()=>{luot++;clearTimeout(cho);S?.cancel();sang?.classList.remove('dang-doc');sang=null};
+const dung=()=>{tat();hang=[];$('may').hidden=true};
+const giong=()=>{const v=S.getVoices(),x=v.filter(a=>/^vi/i.test(a.lang));return{v:x.find(a=>a.localService)||x[0],co:!v.length||x.length>0}};
+function tiep(){const l=++luot;clearTimeout(cho);
+if(vt>=hang.length){dung();return}
+const [e,t]=hang[vt];if(sang!==e){sang?.classList.remove('dang-doc');sang=e;const d=e.closest('details');if(d)d.open=true;e.classList.add('dang-doc');const b=e.getBoundingClientRect();if(b.top<20||b.bottom>innerHeight-170)e.scrollIntoView({block:'center'})}
+const u=giu=new SpeechSynthesisUtterance(t),g=giong();u.lang='vi-VN';if(g.v)u.voice=g.v;u.rate=.9;
+u.onstart=()=>clearTimeout(cho);
+u.onend=()=>{if(l===luot){vt++;tiep()}};
+u.onerror=()=>{if(l===luot)loi()};
+cho=setTimeout(()=>{if(l===luot)loi()},6000);S.speak(u)}
+function loi(){tat();bao('Máy chưa đọc được tiếng Việt. Hãy mở trang bằng Chrome hoặc Safari, hoặc nhờ người nhà cài giọng đọc tiếng Việt.',false)}
+function nghe(g,tatCa){dung();if(!S||!window.SpeechSynthesisUtterance||!giong().co){loi();return}
+hang=gom(g,tatCa);vt=0;if(!hang.length)return;$('may-tam').textContent='Tạm dừng';bao('Đang đọc',true);tiep()}
+$('may-dung').onclick=dung;
+$('may-tam').onclick=()=>{if($('may-tam').textContent==='Tạm dừng'){luot++;clearTimeout(cho);S.cancel();$('may-tam').textContent='Đọc tiếp';$('may-chu').textContent='Đang tạm dừng'}else{$('may-tam').textContent='Tạm dừng';$('may-chu').textContent='Đang đọc';tiep()}};
+const nut=(chuNut,ten,f)=>{const b=document.createElement('button');b.type='button';b.className='nghe'+(chuNut?'':' nho');b.innerHTML=LOA+(chuNut?'<span>'+chuNut+'</span>':'');b.setAttribute('aria-label',ten);b.onclick=ev=>{ev.preventDefault();ev.stopPropagation();f()};return b};
+document.querySelectorAll('.hero').forEach(h=>h.querySelector('.cta').prepend(nut('Nghe cả trang','Nghe cả trang',()=>nghe([h.firstElementChild,...document.querySelectorAll(`main[data-v="${h.dataset.v}"]>section`),$('lien-he')]))));
+document.querySelectorAll('section').forEach(s=>{const h=s.querySelector('h2');h.after(nut('Nghe phần này','Nghe phần: '+h.textContent,()=>nghe(s)))});
+document.querySelectorAll('summary').forEach(s=>{const t=s.textContent;s.append(nut('','Nghe: '+t,()=>nghe(s.parentNode,true)))});
+document.querySelectorAll('label.c').forEach(s=>s.append(nut('','Nghe: '+s.textContent.trim(),()=>nghe(s))));
+document.querySelectorAll('#bt>div,.the>div').forEach(s=>s.append(nut('Nghe','Nghe: '+s.querySelector('h3').textContent,()=>nghe(s))));
+$('kh').after(nut('Nghe kết quả','Nghe kết quả',()=>nghe($('kq'))));
+S?.getVoices();
+document.querySelectorAll('.tabs a').forEach(a=>a.addEventListener('click',dung));addEventListener('pagehide',()=>S?.cancel());
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
