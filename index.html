@@ -391,7 +391,8 @@ u.onstart=()=>clearTimeout(cho);
 u.onend=()=>{if(l===luot){vt++;tiep()}};
 u.onerror=()=>{if(l===luot)loi()};
 cho=setTimeout(()=>{if(l===luot)loi()},6000);S.speak(u)}
-function loi(){tat();bao('Máy chưa đọc được tiếng Việt. Hãy mở trang bằng Chrome hoặc Safari, hoặc nhờ người nhà cài giọng đọc tiếng Việt.',false)}
+const cach=()=>{const u=navigator.userAgent;return 'Máy này chưa có giọng đọc tiếng Việt. '+(/iPhone|iPad/.test(u)?'Hãy mở trang bằng Safari, hoặc nhờ người nhà tải giọng tiếng Việt trong Cài đặt, Trợ năng.':/Android/.test(u)?'Hãy mở trang bằng Chrome, hoặc nhờ người nhà cài giọng tiếng Việt trong mục Chuyển văn bản thành giọng nói.':'Trên máy tính, hãy thử mở trang bằng Microsoft Edge, hoặc mở trên điện thoại.')};
+function loi(){tat();bao(cach(),false)}
 function nghe(g,tatCa){dung();if(!S||!window.SpeechSynthesisUtterance||!giong().co){loi();return}
 hang=gom(g,tatCa);vt=0;if(!hang.length)return;$('may-tam').textContent='Tạm dừng';bao('Đang đọc',true);tiep()}
 $('may-dung').onclick=dung;
