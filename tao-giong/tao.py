@@ -1,3 +1,4 @@
+import numpy as np
 import json,wave,subprocess,os,re,difflib,unicodedata
 from piper import PiperVoice,SynthesisConfig
 d=json.load(open('tao-giong/cau.json'));os.makedirs('am',exist_ok=True);os.makedirs('w',exist_ok=True)
@@ -11,7 +12,7 @@ m=WhisperModel('small',compute_type='int8')
 def g(s): return re.sub(r'[^\w ]','',unicodedata.normalize('NFC',s).lower()).split()
 r=[]
 for k,x in d.items():
-    s=' '.join(q.text for q in m.transcribe(f'am/{k}.mp3',language='vi',beam_size=3)[0]).strip()
+    s=' '.join(q.text for q in m.transcribe(np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f'am/{k}.mp3','-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32),language='vi',beam_size=3)[0]).strip()
     with wave.open(f'w/{k}.wav') as f: t=f.getnframes()/f.getframerate()
     r.append({'k':k,'noi':x['noi'],'nghe':s,'giay':round(t,1),'giong':round(difflib.SequenceMatcher(None,g(x['noi']),g(s)).ratio(),2)})
 json.dump(sorted(r,key=lambda a:a['giong']),open('tao-giong/bao-cao.json','w'),ensure_ascii=False,indent=0)
