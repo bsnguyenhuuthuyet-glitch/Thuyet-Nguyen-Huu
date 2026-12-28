@@ -1,3929 +1,1382 @@
 [
-{
-"k": "1190e6d7",
-"noi": "Cầm máu.",
-"nghe": "Cảm ơn mọi người.",
-"giay": 0.7,
-"giong": 0.0
-},
-{
-"k": "e816683f",
-"noi": "Trước mổ.",
-"nghe": "Chúc bộ.",
-"giay": 0.4,
-"giong": 0.0
-},
-{
-"k": "21b7338c",
-"noi": "Vết mổ.",
-"nghe": "Vịt mô.",
-"giay": 0.4,
-"giong": 0.0
-},
-{
-"k": "895ac0d0",
-"noi": "Tránh.",
-"nghe": "Hẹn!",
-"giay": 0.2,
-"giong": 0.0
-},
-{
-"k": "a0216bac",
-"noi": "Tuần ba.",
-"nghe": "",
-"giay": 0.7,
-"giong": 0.0
-},
-{
-"k": "b43d95af",
-"noi": "Trượt gót gập gối.",
-"nghe": "Chượt khót cập cối!",
-"giay": 1.0,
-"giong": 0.0
-},
-{
-"k": "b6891017",
-"noi": "Ai cần cẩn thận hơn.",
-"nghe": "tài cân cân thân hôn.",
-"giay": 1.0,
-"giong": 0.0
-},
-{
-"k": "72f81e1d",
-"noi": "Nên.",
-"nghe": "Này!",
-"giay": 0.2,
-"giong": 0.0
-},
-{
-"k": "ec001252",
-"noi": "kiêng chặt.",
-"nghe": "Tiến chân",
-"giay": 0.5,
-"giong": 0.0
-},
-{
-"k": "fb8140c4",
-"noi": "Không ngồi xổm.",
-"nghe": "",
-"giay": 0.6,
-"giong": 0.0
-},
-{
-"k": "af528dce",
-"noi": "Nhiễm trùng khớp.",
-"nghe": "diễn chung khứ.",
-"giay": 0.7,
-"giong": 0.0
-},
-{
-"k": "29260233",
-"noi": "Huyết khối.",
-"nghe": "Quý vị quý vị quý vị.",
-"giay": 0.5,
-"giong": 0.0
-},
-{
-"k": "1490db58",
-"noi": "Thường do ngã.",
-"nghe": "Cần xong nạ!",
-"giay": 0.7,
-"giong": 0.0
-},
-{
-"k": "f44adae1",
-"noi": "Cần làm ngay.",
-"nghe": "",
-"giay": 0.6,
-"giong": 0.0
-},
-{
-"k": "03b16dbc",
-"noi": "Ngày đầu.",
-"nghe": "Đó.",
-"giay": 0.4,
-"giong": 0.0
-},
-{
-"k": "5d16f50f",
-"noi": "Nội soi hai cổng.",
-"nghe": "đội sai 2 cầm.",
-"giay": 1.0,
-"giong": 0.0
-},
-{
-"k": "abd47398",
-"noi": "Bước một.",
-"nghe": "Bết mùi!",
-"giay": 0.4,
-"giong": 0.0
-},
-{
-"k": "ee830505",
-"noi": "Thoát vị tái phát.",
-"nghe": "",
-"giay": 0.8,
-"giong": 0.0
-},
-{
-"k": "3617e306",
-"noi": "Không hẳn.",
-"nghe": "Công thân.",
-"giay": 0.4,
-"giong": 0.0
-},
-{
-"k": "956e399c",
-"noi": "Liên hệ và đặt lịch khám.",
-"nghe": "Linh he vã đặc lý càng",
-"giay": 1.6,
-"giong": 0.0
-},
-{
-"k": "d36789df",
-"noi": "Câu hỏi thường gặp.",
-"nghe": "tất cả các tàu hỏi thương khắc.",
-"giay": 0.8,
-"giong": 0.18
-},
-{
-"k": "625e17af",
-"noi": "Da lô Nhắn Da lô không chín một chín một ba một bảy ba bảy.",
-"nghe": "Sa Lô Nhấn, Sa Lô 0919131737",
-"giay": 2.8,
-"giong": 0.19
-},
-{
-"k": "518788c0",
-"noi": "đeo nẹp, chưa tì chân.",
-"nghe": "đeo nẹt chứ tỷ trân.",
-"giay": 1.1,
-"giong": 0.2
-},
-{
-"k": "f3f78112",
-"noi": "Ngồi ghế thấp, ngồi xổm.",
-"nghe": "Mùi kế thấp, mùi sồn.",
-"giay": 1.3,
-"giong": 0.2
-},
-{
-"k": "bf11541a",
-"noi": "Hay gặp ở dị cảm.",
-"nghe": "Hãy gặp ồ sĩ cầm.",
-"giay": 1.2,
-"giong": 0.2
-},
-{
-"k": "2a74898a",
-"noi": "Gập gối, giữ lưng thẳng.",
-"nghe": "Cập cối sự lương thẳng.",
-"giay": 1.3,
-"giong": 0.2
-},
-{
-"k": "94bf75ef",
-"noi": "Còn tê chân sau mổ có phải mổ hỏng không?",
-"nghe": "con tê trên xong bộ có phản bộ Hồng Khung.",
-"giay": 2.1,
-"giong": 0.2
-},
-{
-"k": "00e3570e",
-"noi": "Tuần một đến hai.",
-"nghe": "Vần 1 đến 2.",
-"giay": 0.9,
-"giong": 0.25
-},
-{
-"k": "7b707ae1",
-"noi": "Sinh hoạt hằng ngày.",
-"nghe": "xinh hoạt thằng này.",
-"giay": 0.9,
-"giong": 0.25
-},
-{
-"k": "cdd0fc7e",
-"noi": "Nghi trật khớp khi.",
-"nghe": "Nhi trật khó kỳ.",
-"giay": 0.8,
-"giong": 0.25
-},
-{
-"k": "05cf986f",
-"noi": "Gãy xương quanh khớp.",
-"nghe": "Vãi sương quanh cướp.",
-"giay": 1.1,
-"giong": 0.25
-},
-{
-"k": "ac77a111",
-"noi": "Khó tiểu, són tiểu.",
-"nghe": "khó tiêu, phán tiêu.",
-"giay": 1.1,
-"giong": 0.25
-},
-{
-"k": "b8597bcc",
-"noi": "tăng dần vận động.",
-"nghe": "đăng dần vật đầu.",
-"giay": 0.7,
-"giong": 0.25
-},
-{
-"k": "f85f3509",
-"noi": "nằm nghiêng cả khối.",
-"nghe": "5 yên cà khối",
-"giay": 1.1,
-"giong": 0.25
-},
-{
-"k": "5cf6f948",
-"noi": "gọi một một năm.",
-"nghe": "khỏi mục mục năm.",
-"giay": 0.7,
-"giong": 0.25
-},
-{
-"k": "bbf618c3",
-"noi": "Nhịn ăn uống đúng giờ được dặn.",
-"nghe": "Vì anh uống trúng sờ được sạch.",
-"giay": 1.5,
-"giong": 0.29
-},
-{
-"k": "93851608",
-"noi": "Co duỗi các ngón tay, ngón chân.",
-"nghe": "Tòi sụi thắc ngắn tay món chân.",
-"giay": 1.8,
-"giong": 0.29
-},
-{
-"k": "72080011",
-"noi": "Ngừng hút thuốc.",
-"nghe": "Đừng bút thuốc.",
-"giay": 0.6,
-"giong": 0.33
-},
-{
-"k": "2047fd17",
-"noi": "Tránh nhờ người khác bẻ gối.",
-"nghe": "Chánh dờ người khác bè cuối.",
-"giay": 1.4,
-"giong": 0.33
-},
-{
-"k": "84f58bfd",
-"noi": "Tránh ngồi xổm, quỳ, xoay người trên chân mổ.",
-"nghe": "tránh ngủ sổng quỷ xanh ngừa trên chân mộ.",
-"giay": 2.2,
-"giong": 0.33
-},
-{
-"k": "aae1ecaf",
-"noi": "Sau chín tháng.",
-"nghe": "Sâu chín thẳng!",
-"giay": 0.8,
-"giong": 0.33
-},
-{
-"k": "3517c2ee",
-"noi": "Gân mác dài.",
-"nghe": "Cơn mắc dài!",
-"giay": 0.9,
-"giong": 0.33
-},
-{
-"k": "80bddca7",
-"noi": "Duỗi thẳng gối.",
-"nghe": "Suối thẳng cối.",
-"giay": 0.9,
-"giong": 0.33
-},
-{
-"k": "651abc3e",
-"noi": "Rách màng cứng.",
-"nghe": "sách màn cứng.",
-"giay": 0.9,
-"giong": 0.33
-},
-{
-"k": "ce68276d",
-"noi": "Tổng đài bệnh viện một chín không không chín không chín năm.",
-"nghe": "Tổng đại bệnh viện 19-009-095",
-"giay": 2.4,
-"giong": 0.35
-},
-{
-"k": "9a01ed2b",
-"noi": "Thả lỏng cho gối tự duỗi thẳng năm đến mười phút.",
-"nghe": "Tha lòng cho cối tự dụi thằng 5 đến 10 phút.",
-"giay": 2.4,
-"giong": 0.36
-},
-{
-"k": "c93fe50e",
-"noi": "Khi bơi, tránh kiểu ếch vì khớp háng phải xoay nhiều.",
-"nghe": "Khi bơi, chánh kiểu ít vị khứa tháng phải so nhiêu.",
-"giay": 2.6,
-"giong": 0.36
-},
-{
-"k": "e277cca4",
-"noi": "Không tự mua thêm át pi rin, i bu pờ rô phen, đi cờ lô phê nắc.",
-"nghe": "Công tự mua thêm actijin Ibuker Zofen, đi cờ Lofenac.",
-"giay": 4.0,
-"giong": 0.37
-},
-{
-"k": "8451fc35",
-"noi": "Vận động các khớp không bị bất động.",
-"nghe": "vật động tác hướp không bị bắt đầu.",
-"giay": 1.5,
-"giong": 0.38
-},
-{
-"k": "625bda56",
-"noi": "gối duỗi thẳng, nhấc được chân thẳng, sưng giảm dần.",
-"nghe": "Cối dũ ít thẳng nhất được chân thẳng xưng sẵn dân.",
-"giay": 2.5,
-"giong": 0.38
-},
-{
-"k": "68d9feb8",
-"noi": "Không ngồi xổm trong một năm sau mổ.",
-"nghe": "không mồi sổng trong 1 năm xong 1.",
-"giay": 1.7,
-"giong": 0.38
-},
-{
-"k": "a6f929d3",
-"noi": "Thứ Sáu ngày một tháng một năm hai nghìn không trăm hai mươi bảy nghỉ Tết Dương lịch.",
-"nghe": "Thứ 6 ngày 1 tháng 1 năm 2000, 027 nghỉ tiếp sương lịch.",
-"giay": 3.7,
-"giong": 0.39
-},
-{
-"k": "06e90aa5",
-"noi": "Chăm sóc khi bó bột.",
-"nghe": "chẳng sắc khi bỏ bột.",
-"giay": 1.0,
-"giong": 0.4
-},
-{
-"k": "060a7270",
-"noi": "Giữ băng khô và sạch.",
-"nghe": "Sự bán cố và sạch.",
-"giay": 1.1,
-"giong": 0.4
-},
-{
-"k": "e8c74801",
-"noi": "Mảnh ghép lấy từ đâu?",
-"nghe": "Mình kép lấy từ đầu.",
-"giay": 1.2,
-"giong": 0.4
-},
-{
-"k": "9078ef4d",
-"noi": "Đau dữ dội tăng nhanh.",
-"nghe": "đau sức sụi tăng nhành.",
-"giay": 1.2,
-"giong": 0.4
-},
-{
-"k": "858742ba",
-"noi": "Bắp chân sưng, đau, nóng.",
-"nghe": "bắt chân xưng đau nắng.",
-"giay": 1.5,
-"giong": 0.4
-},
-{
-"k": "4a7727bb",
-"noi": "cắt chỉ xong, tháo nẹp khi tập.",
-"nghe": "Tắt chỉ xong Tháo Nè Kỳ Tực.",
-"giay": 1.7,
-"giong": 0.43
-},
-{
-"k": "4ae427a7",
-"noi": "Kẹp gối giữa hai chân khi ngủ.",
-"nghe": "đẹp cối sữa hai chân kinh ngủ.",
-"giay": 1.5,
-"giong": 0.43
-},
-{
-"k": "c93295ab",
-"noi": "Khám lại sáng thứ Sáu ngày tám tháng một năm hai nghìn không trăm hai mươi bảy.",
-"nghe": "Hám lại sáng thứ 6 ngày 8 tháng 1 năm 2000-027.",
-"giay": 3.8,
-"giong": 0.43
-},
-{
-"k": "eaead365",
-"noi": "Không nhờ người khác bẻ hoặc kéo mạnh khớp.",
-"nghe": "công dờ người khác bè hoặc kéo manh khứt.",
-"giay": 2.0,
-"giong": 0.44
-},
-{
-"k": "e1e5ee23",
-"noi": "Tuần bảy đến mười hai.",
-"nghe": "tuần 7 đến 12",
-"giay": 1.2,
-"giong": 0.44
-},
-{
-"k": "f6946dd8",
-"noi": "Đủ chín tháng chưa phải là đủ điều kiện.",
-"nghe": "Đồ chiến thắng chưa phải là đồ điều kiệt.",
-"giay": 1.9,
-"giong": 0.44
-},
-{
-"k": "2deb9c0e",
-"noi": "Giữ năm giây rồi thả lỏng, làm mười lần.",
-"nghe": "Sự 5 xây rồi thả lòng làm 10 lần.",
-"giay": 2.2,
-"giong": 0.44
-},
-{
-"k": "5ae54643",
-"noi": "Gọi một một năm ngay.",
-"nghe": "gọi 1-1 năm nay.",
-"giay": 1.0,
-"giong": 0.44
-},
-{
-"k": "4bed69ab",
-"noi": "Nội soi một cổng.",
-"nghe": "nội xa với một cọng.",
-"giay": 0.9,
-"giong": 0.44
-},
-{
-"k": "b8ff587f",
-"noi": "Không gập háng quá chín mươi độ.",
-"nghe": "không cụp hãng quá 90 độ.",
-"giay": 1.4,
-"giong": 0.46
-},
-{
-"k": "a6089fd8",
-"noi": "Gãy xương, chấn thương.",
-"nghe": "Cãi xương trân thương",
-"giay": 1.1,
-"giong": 0.5
-},
-{
-"k": "0c063332",
-"noi": "Không tự ngừng thuốc.",
-"nghe": "không tự dừng thúc.",
-"giay": 0.8,
-"giong": 0.5
-},
-{
-"k": "d5a08454",
-"noi": "Dùng thuốc đúng đơn.",
-"nghe": "Dùng thuốc đồn đân",
-"giay": 0.8,
-"giong": 0.5
-},
-{
-"k": "f2659cb5",
-"noi": "Ngày mổ của bạn.",
-"nghe": "Ngay 1 của bạn.",
-"giay": 0.7,
-"giong": 0.5
-},
-{
-"k": "90e31e48",
-"noi": "Mục tiêu.",
-"nghe": "Bục tiêu.",
-"giay": 0.4,
-"giong": 0.5
-},
-{
-"k": "8fb25223",
-"noi": "Tuần bốn đến sáu.",
-"nghe": "tuần 4 đến 6.",
-"giay": 1.0,
-"giong": 0.5
-},
-{
-"k": "06b276cf",
-"noi": "Tháng bốn đến sáu.",
-"nghe": "tháng 4 đến 6",
-"giay": 0.9,
-"giong": 0.5
-},
-{
-"k": "f3856c6f",
-"noi": "Tháng bảy đến chín.",
-"nghe": "tháng 7 đến 9.",
-"giay": 1.0,
-"giong": 0.5
-},
-{
-"k": "b02c2319",
-"noi": "Gập duỗi cổ chân.",
-"nghe": "gặp suỗi cổ chân.",
-"giay": 1.3,
-"giong": 0.5
-},
-{
-"k": "5ae0fdfd",
-"noi": "Gồng cơ đùi trước.",
-"nghe": "gồm cơ đổi trước.",
-"giay": 0.9,
-"giong": 0.5
-},
-{
-"k": "3aee00cc",
-"noi": "Ngã, nghe tiếng  rắc  hoặc gối lỏng, khuỵu.",
-"nghe": "ngã nghe tiếng giắt hoặc cuối lòng khuyệu.",
-"giay": 2.0,
-"giong": 0.5
-},
-{
-"k": "fe3b419c",
-"noi": "Không cố đứng dậy.",
-"nghe": "không có đứng sạch.",
-"giay": 0.8,
-"giong": 0.5
-},
-{
-"k": "a4a0c87a",
-"noi": "Cúi nhặt đồ khi đang ngồi.",
-"nghe": "của nhạc đồ khi đang mồi.",
-"giay": 1.1,
-"giong": 0.5
-},
-{
-"k": "4a552031",
-"noi": "Dùng cây xỏ giày, xỏ tất.",
-"nghe": "dùng cây xả dây xả tất.",
-"giay": 1.7,
-"giong": 0.5
-},
-{
-"k": "074ec684",
-"noi": "Gối dày giữ hai chân không chụm và không xoay vào trong.",
-"nghe": "bối xảy giữ 2 chân không trụn và không xay vào trăm.",
-"giay": 2.6,
-"giong": 0.5
-},
-{
-"k": "6c1d08a4",
-"noi": "Tuần ba đến sáu.",
-"nghe": "tuần 3 đến 6.",
-"giay": 1.2,
-"giong": 0.5
-},
-{
-"k": "edb33e40",
-"noi": "Chân sưng, đau bắp chân mới xuất hiện.",
-"nghe": "Trân xưng nào bắt chân mới xuất hiện.",
-"giay": 1.9,
-"giong": 0.5
-},
-{
-"k": "cb3ec140",
-"noi": "Tụ máu sau mổ.",
-"nghe": "tụ máu sang bộ.",
-"giay": 0.9,
-"giong": 0.5
-},
-{
-"k": "a1bfdec5",
-"noi": "Rát bỏng, châm chích, kiến bò dọc một vùng chân.",
-"nghe": "giác bằng trong chiếc kiến bò dọc một phùng chân.",
-"giay": 2.6,
-"giong": 0.5
-},
-{
-"k": "98540582",
-"noi": "Đeo đai cột sống đúng cách.",
-"nghe": "đeo đài cổ xuống đúng cách.",
-"giay": 1.2,
-"giong": 0.5
-},
-{
-"k": "dd4629a9",
-"noi": "Bảo vệ lưng khi sinh hoạt.",
-"nghe": "bảo vệ lương khí sinh ngoài.",
-"giay": 1.2,
-"giong": 0.5
-},
-{
-"k": "b5d244bf",
-"noi": "Bước hai.",
-"nghe": "Bước thay!",
-"giay": 0.5,
-"giong": 0.5
-},
-{
-"k": "8ccc8229",
-"noi": "thả chân, chống tay ngồi dậy.",
-"nghe": "Tha chân chúng ta ngồi dậy.\"",
-"giay": 1.4,
-"giong": 0.5
-},
-{
-"k": "064a4af9",
-"noi": "Ngồi có tựa lưng.",
-"nghe": "vui có trượt lưng.",
-"giay": 0.8,
-"giong": 0.5
-},
-{
-"k": "dbc0f43a",
-"noi": "Nhiễm trùng.",
-"nghe": "Diễn trùng",
-"giay": 0.5,
-"giong": 0.5
-},
-{
-"k": "284691af",
-"noi": "Tôi muốn khám đích danh bác sĩ Nguyễn Hữu Thuyết .",
-"nghe": "tôi muốn cảm tích xanh bác sĩ nguyện nhậu thuyết.",
-"giay": 2.0,
-"giong": 0.5
-},
-{
-"k": "857a0e04",
-"noi": "Tránh kê gối dưới khoeo khi nằm, vì gối dễ bị co, khó duỗi thẳng.",
-"nghe": "tránh kê khối xứ qua khi nằm, vì khối sẽ bị con khó rỗi thẳng.",
-"giay": 3.6,
-"giong": 0.53
-},
-{
-"k": "e07c3730",
-"noi": "Khoảng một đến hai trong một trăm người gặp phải.",
-"nghe": "khoảng 1-200 người gặp phải.",
-"giay": 2.0,
-"giong": 0.53
-},
-{
-"k": "2f81d908",
-"noi": "Về lâu dài vẫn nên dùng bồn cầu bệt.",
-"nghe": "và ve lâu xài vẫn nên dùng bộng cầu biệt.",
-"giay": 1.8,
-"giong": 0.53
-},
-{
-"k": "7ce53c9f",
-"noi": "Siết cơ đùi, giữ gối thẳng rồi nâng chân khoảng ba mươi xăng ti mét.",
-"nghe": "sít cơ đuổi giữ khối thẳng rồi nâng chân khoảng 30cm.",
-"giay": 3.7,
-"giong": 0.54
-},
-{
-"k": "1e1b9385",
-"noi": "Sốt, vết mổ đỏ lan, chảy mủ, hôi hoặc hở miệng.",
-"nghe": "xuất vết mổ đỏ lan, chảy mũ khôi hoặc khở biệt.",
-"giay": 2.9,
-"giong": 0.55
-},
-{
-"k": "0db12b38",
-"noi": "Không rắc bột kháng sinh hoặc đắp lá lên vết mổ.",
-"nghe": "không giác bộ cáng sinh hoặc đắt lá lên vết bộ.",
-"giay": 2.3,
-"giong": 0.55
-},
-{
-"k": "2094cf27",
-"noi": "Gân cơ đùi sau  ham trinh.",
-"nghe": "cơ đuổi sau 2 trinh.",
-"giay": 1.5,
-"giong": 0.55
-},
-{
-"k": "921b567f",
-"noi": "Đột ngột khó thở, đau ngực, ho ra máu hoặc ngất.",
-"nghe": "đột một khó thở đông ngực kho ra máu gọt ngứt.",
-"giay": 2.7,
-"giong": 0.55
-},
-{
-"k": "9731fd80",
-"noi": "Bột ướt, nứt, mềm, lỏng hoặc cọ đau da.",
-"nghe": "bột ướt nhất mềm, lòng hoặc gọn đau xa.",
-"giay": 2.5,
-"giong": 0.56
-},
-{
-"k": "ca0d975b",
-"noi": "Không nên bó khi chưa chụp phim và khám.",
-"nghe": "Công nên bỏ khi chụt chụp phim và cám.",
-"giay": 2.0,
-"giong": 0.56
-},
-{
-"k": "cdb25c00",
-"noi": "Tiếp tục đi hai nạng, chưa tì chân mổ.",
-"nghe": "Tiếp tục đi 2 nặng, chưa tỷ chân mồ.",
-"giay": 1.9,
-"giong": 0.56
-},
-{
-"k": "380fd6cc",
-"noi": "Thường giới hạn gập gối đến chín mươi độ trong giai đoạn đầu.",
-"nghe": "thường dưới hạn cập cối đến 90 độ trong sai đoạn đầu.",
-"giay": 2.7,
-"giong": 0.56
-},
-{
-"k": "ef5520a8",
-"noi": "Tê vùng da quanh vết mổ có sao không?",
-"nghe": "tế bùng ra quanh viết mổ có sao không?",
-"giay": 1.8,
-"giong": 0.56
-},
-{
-"k": "e7d2459d",
-"noi": "Nhà dùng bồn cầu ngồi xổm thì làm sao?",
-"nghe": "Nha sùng bồn câu ngồi sổng thì làm sao?",
-"giay": 2.2,
-"giong": 0.56
-},
-{
-"k": "93a46bde",
-"noi": "thêm rau quả và uống đủ nước.",
-"nghe": "thêm sau quả vào uống tổ nước.",
-"giay": 1.5,
-"giong": 0.57
-},
-{
-"k": "2b1550b2",
-"noi": "Tập ít nhưng nhiều lần trong ngày.",
-"nghe": "tập ít nhưng dù lệnh trong này.",
-"giay": 1.4,
-"giong": 0.57
-},
-{
-"k": "4a27d5bb",
-"noi": "Ấn khoeo xuống nẹp, siết cơ đùi.",
-"nghe": "ấn khoaiu xuống nẹt xích cơ đùi.",
-"giay": 1.6,
-"giong": 0.57
-},
-{
-"k": "053f3784",
-"noi": "Đau háng đột ngột, dữ dội, thường sau khi cúi, xoay người hoặc ngã.",
-"nghe": "đau hán tuột 1 giữ sụi thường sau khi cuối xoay người hoặc ngã.",
-"giay": 3.9,
-"giong": 0.57
-},
-{
-"k": "4da464cc",
-"noi": "Không đứng, không nhấc được chân mổ.",
-"nghe": "không đứng, không nhấp được trên mồ.",
-"giay": 1.5,
-"giong": 0.57
-},
-{
-"k": "b007a366",
-"noi": "Hẹn khám lại ở mốc ba tháng.",
-"nghe": "Hẹn cảm lại ở mức 3 tháng.",
-"giay": 1.4,
-"giong": 0.57
-},
-{
-"k": "da4e4390",
-"noi": "Nằm ngửa, kẹp gối giữa hai chân.",
-"nghe": "5 ngửa kẹp khối giữa 2 chân.",
-"giay": 1.7,
-"giong": 0.57
-},
-{
-"k": "911f78d0",
-"noi": "Giữ vết mổ khô, không ngâm nước.",
-"nghe": "sửa vết mổ cô không gâm nước.",
-"giay": 1.6,
-"giong": 0.57
-},
-{
-"k": "9e9c0781",
-"noi": "vết mổ rỉ dịch trong như nước.",
-"nghe": "vết mồ dị dịch trong dư nước.",
-"giay": 1.4,
-"giong": 0.57
-},
-{
-"k": "95b2ef8a",
-"noi": "Đang dùng thuốc chống đông hoặc át pi rin thì sao?",
-"nghe": "đang sổng thúc chống đông hoặc Addy Sin thì sao?",
-"giay": 2.4,
-"giong": 0.57
-},
-{
-"k": "e45f789d",
-"noi": "Nơi khám Phòng khám theo yêu cầu.",
-"nghe": "đôi khảm phòng khảm theo yêu cầu.",
-"giay": 1.6,
-"giong": 0.57
-},
-{
-"k": "6dde4805",
-"noi": "Đeo nẹp gối cho đến khi cắt chỉ, thường khoảng hai tuần.",
-"nghe": "đau nạc cối cho đến khi cách chỉ thường khoảng 2 tuần.",
-"giay": 2.8,
-"giong": 0.58
-},
-{
-"k": "5a77ce37",
-"noi": "Không tự mua thêm át pi rin, i bu pờ rô phen, đi cờ lô phê nắc hoặc thuốc nam, vì có thể tăng chảy máu.",
-"nghe": "Công tự mua thêm áp tí din, ibu cờ zô fen, đi cờ lô phê nắt hoặc thúc nam vì có thể tăng chảy máu.",
-"giay": 6.3,
-"giong": 0.59
-},
-{
-"k": "4837d3f0",
-"noi": "Sau mổ thay khớp háng.",
-"nghe": "Sau mổ thay khứ thắng",
-"giay": 1.2,
-"giong": 0.6
-},
-{
-"k": "3258fe57",
-"noi": "Buộc vừa đủ, không siết.",
-"nghe": "buộc vừa đồ không xếp.",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "579e6fbd",
-"noi": "Tháo nhẫn, vòng, đồng hồ.",
-"nghe": "Tháo dĩnh phần đồng hồ.",
-"giay": 1.7,
-"giong": 0.6
-},
-{
-"k": "7da73881",
-"noi": "Chườm lạnh qua lớp vải.",
-"nghe": "chùm lạnh qua lớp vài.",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "5092c9f7",
-"noi": "cá, thịt, trứng, sữa, đậu.",
-"nghe": "Tá thịt trứng sữa đầu.",
-"giay": 1.3,
-"giong": 0.6
-},
-{
-"k": "69d38b9b",
-"noi": "Đứng dậy từ từ, ngồi nghỉ ở mép giường trước.",
-"nghe": "Đứng dậy từ từ môi nhì ở mét dường trước.",
-"giay": 2.5,
-"giong": 0.6
-},
-{
-"k": "5b090db9",
-"noi": "Bao lâu thì xương liền?",
-"nghe": "bao lâu thị sức liền?",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "7f4fbcd0",
-"noi": "Đi cấp cứu ngay nếu.",
-"nghe": "Đi cấp cử ngay đúng?",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "4e0377a3",
-"noi": "Đến cấp cứu trong ngày.",
-"nghe": "đến tấp cứu trong này.",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "49f2cd7e",
-"noi": "Trật khớp háng nhân tạo.",
-"nghe": "trật khớp hãng dân tạo.",
-"giay": 0.9,
-"giong": 0.6
-},
-{
-"k": "b0237b81",
-"noi": "Từng mổ cứng cột sống.",
-"nghe": "từng mộ cứng cuộc sống.",
-"giay": 1.4,
-"giong": 0.6
-},
-{
-"k": "e0a44d47",
-"noi": "Tư thế nên và tránh.",
-"nghe": "thư thế đen và tránh.",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "12f01ca4",
-"noi": "Háng cao hơn gối, hai bàn chân đặt trên sàn.",
-"nghe": "Hắng cao hơn cối, 2 bản chân đặt trên sàn.",
-"giay": 2.4,
-"giong": 0.6
-},
-{
-"k": "c4845514",
-"noi": "Phục hồi từng giai đoạn.",
-"nghe": "phục hồi từng sai đoàn.",
-"giay": 1.0,
-"giong": 0.6
-},
-{
-"k": "732a47ce",
-"noi": "sống khỏe với khớp mới.",
-"nghe": "Sống khoẻ với khứa mới.",
-"giay": 1.3,
-"giong": 0.6
-},
-{
-"k": "08d12e0b",
-"noi": "Có được ngồi chiếu, ngồi xếp bằng, quỳ lạy không?",
-"nghe": "có được mồi chiếu, mồi xếp bằng quý lại không?",
-"giay": 2.8,
-"giong": 0.6
-},
-{
-"k": "76c44a31",
-"noi": "Tê lan sang hai chân hoặc vùng bẹn, hậu môn.",
-"nghe": "Tây Lan sang 2 chân hoặc vùng bệ tộ môn.",
-"giay": 2.3,
-"giong": 0.6
-},
-{
-"k": "e7fb9bee",
-"noi": "đi bộ ngắn, ngồi ít.",
-"nghe": "Đi bộ nắn mùi ít.",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "4923e5e8",
-"noi": "Kéo dài quãng đi bộ.",
-"nghe": "khéo xài quãng đi bộ.",
-"giay": 1.1,
-"giong": 0.6
-},
-{
-"k": "643615ff",
-"noi": "Máu đọng trong ống sống có thể chèn ép dây thần kinh.",
-"nghe": "Máu đặng trong ống súng có thể trên FZ thần kinh.",
-"giay": 2.6,
-"giong": 0.61
-},
-{
-"k": "038ecfd8",
-"noi": "Sau mổ nội soi cột sống thắt lưng.",
-"nghe": "sau một nội xoay cột sống thất lưng.",
-"giay": 1.7,
-"giong": 0.62
-},
-{
-"k": "d6fc8f2f",
-"noi": "Mỗi lần khoảng mười lăm đến hai mươi phút.",
-"nghe": "Mỗi lần khoảng 15 đến 20 phút.",
-"giay": 2.2,
-"giong": 0.62
-},
-{
-"k": "e4aeb4db",
-"noi": "Kê tay hoặc chân cao hơn tim trong một đến ba ngày đầu.",
-"nghe": "thay thay hoặc trên cao hơn tim trong 1 đến 3 ngày đầu.",
-"giay": 2.7,
-"giong": 0.62
-},
-{
-"k": "8e30da16",
-"noi": "Gập duỗi khớp chậm, trong mức chịu được.",
-"nghe": "gặp suối khớp chậm trong bước chịu được.",
-"giay": 1.7,
-"giong": 0.62
-},
-{
-"k": "ace553f8",
-"noi": "Khám mắt, xem lại thuốc gây chóng mặt và hỏi bác sĩ về đo loãng xương.",
-"nghe": "các mắt xem lại thu cây trong mặt và hỏi bác sĩ về đoan loãng sương.",
-"giay": 3.6,
-"giong": 0.62
-},
-{
-"k": "ed380edc",
-"noi": "Uống nước hầm xương có mau liền không?",
-"nghe": "quống nước khẩm sương có mau liền không?",
-"giay": 1.7,
-"giong": 0.62
-},
-{
-"k": "05c57fb3",
-"noi": "Có phải mổ lấy nẹp vít ra không?",
-"nghe": "Có phải mổ lĩnh hẹp fix ra không?",
-"giay": 1.6,
-"giong": 0.62
-},
-{
-"k": "e2147276",
-"noi": "Tập đứng một chân, lên xuống bậc thấp.",
-"nghe": "Tạp đứng một chân lên xung bập thấp.",
-"giay": 1.7,
-"giong": 0.62
-},
-{
-"k": "75d664c3",
-"noi": "Tránh chạy, nhảy hoặc đổi hướng đột ngột.",
-"nghe": "tránh chạy nhầy hoặc đổi hướng đuột mượt.",
-"giay": 2.0,
-"giong": 0.62
-},
-{
-"k": "6bd758b1",
-"noi": "Tránh cúi gập người duỗi thẳng gối để kéo giãn mạnh sau đùi.",
-"nghe": "tránh cuối gợp người dũi thẳng cuối để kéo sẵn mạnh sau đùi.",
-"giay": 3.2,
-"giong": 0.62
-},
-{
-"k": "12d24f30",
-"noi": "Kéo mũi chân về phía mình rồi duỗi ra, chậm và đều, mười đến hai mươi lần.",
-"nghe": "Cái cáo mũi chân về phía mình rồi rũi xa chậm và đều 10-20 lần.",
-"giay": 4.1,
-"giong": 0.62
-},
-{
-"k": "b931e8dd",
-"noi": "Sốt, gối nóng đỏ, sưng đau tăng, vết mổ chảy mủ hoặc rỉ dịch kéo dài.",
-"nghe": "xuốt cối nắng đỏ, sưng đau tăng, vết mồ chảy mù hoặc gì dịch kéo dài.",
-"giay": 4.1,
-"giong": 0.62
-},
-{
-"k": "0a67edb6",
-"noi": "Gối không duỗi thẳng được hoặc bị kẹt.",
-"nghe": "vối công suối thẳng được hoặc bị kẹt.",
-"giay": 1.7,
-"giong": 0.62
-},
-{
-"k": "b475b89e",
-"noi": "Mổ gối phải thường phải chờ lâu hơn.",
-"nghe": "Mùa cối phải thường phải cho lâu hơn.",
-"giay": 1.6,
-"giong": 0.62
-},
-{
-"k": "7dbc93c7",
-"noi": "Tắm và chăm sóc vết mổ ra sao?",
-"nghe": "đắng và chăm sóc vết mùa ra sau.",
-"giay": 1.8,
-"giong": 0.62
-},
-{
-"k": "4bf33a04",
-"noi": "Không ngồi thấp rồi cúi xỏ giày với hai gối chụm vào nhau.",
-"nghe": "Công ngồi thấp rồi cuối xỏ rầy với hai cối trụm vào nhau.",
-"giay": 2.9,
-"giong": 0.62
-},
-{
-"k": "a973d4de",
-"noi": "Bắp chân hoặc cả chân sưng, đau, nóng.",
-"nghe": "bắt chân hoặc cả chân xưng, đau, nấm.",
-"giay": 2.2,
-"giong": 0.62
-},
-{
-"k": "07e5881c",
-"noi": "Đẩy ghế lùi xa, ngả nhẹ lưng ghế.",
-"nghe": "đầy kế lùi xa ngả nhẹ lưng kế.",
-"giay": 2.2,
-"giong": 0.62
-},
-{
-"k": "7a3583d4",
-"noi": "Không xoa bóp, chườm nóng hoặc bẻ lưng.",
-"nghe": "không xa bóp trường nắng hoặc bẻ lưng.",
-"giay": 1.9,
-"giong": 0.62
-},
-{
-"k": "a1d4277e",
-"noi": "Sau mổ, bạn cần đeo đai cột sống.",
-"nghe": "Sau 1, bạn cần đau đai của sống.",
-"giay": 1.9,
-"giong": 0.62
-},
-{
-"k": "09b64b31",
-"noi": "Hỏi rõ bác sĩ ngày uống lại và ghi vào giấy ra viện.",
-"nghe": "Hỏi dạo bác sĩ này uống lại và khi vào giấy xa Việt.",
-"giay": 2.8,
-"giong": 0.62
-},
-{
-"k": "a82dee2d",
-"noi": "gối không sưng hoặc sưng rất ít, duỗi hết và gập gần hết, sức cơ đùi trước đạt trên tám mươi phần trăm bên lành, nhảy lò cò không đau.",
-"nghe": "gối không xưng hoặc xưng rất ít, rỗi hết và gặp cần hết. Sức cơ đùi trước đạt trên 80% bên lạnh nhảy lo có không đau.",
-"giay": 6.8,
-"giong": 0.63
-},
-{
-"k": "eb7cee6e",
-"noi": "Đổi tư thế sau mỗi ba mươi đến bốn mươi lăm phút.",
-"nghe": "đổi tư thế sau mỗi 30-45 phút.",
-"giay": 2.8,
-"giong": 0.63
-},
-{
-"k": "fcac302d",
-"noi": "gối duỗi hết, gập tăng dần, tập xong không sưng thêm.",
-"nghe": "Cối rỗi hết, cập tăng dần, tập xong không xưng thêm.",
-"giay": 2.9,
-"giong": 0.64
-},
-{
-"k": "c8689c77",
-"noi": "Có bệnh thần kinh, khó giữ thăng bằng hoặc hay quên.",
-"nghe": "có biện thần kinh, có sự thăng bằng hoặc hay quen.",
-"giay": 2.6,
-"giong": 0.64
-},
-{
-"k": "ee344328",
-"noi": "Vẫn không ngồi xổm, không vừa cúi sâu vừa chụm gối hoặc vặn người.",
-"nghe": "vẫn không bồi sổm, không vừa cuối sâu, vừa trụng cối hoặc vặn người.",
-"giay": 3.3,
-"giong": 0.64
-},
-{
-"k": "b1c36990",
-"noi": "Cục máu lên phổi gây khó thở, đau ngực đột ngột.",
-"nghe": "Cục máu lên phổi cây khó thờ, đong ngực đột mùt.",
-"giay": 2.6,
-"giong": 0.64
-},
-{
-"k": "57b9fcf8",
-"noi": "Sốt, ớn lạnh, vết mổ đỏ lan, chảy mủ hoặc rỉ dịch kéo dài.",
-"nghe": "xuất ấn lạnh vết mùa đỏ lan, chảy mùa hoặc gì dịch kéo dài.",
-"giay": 3.6,
-"giong": 0.64
-},
-{
-"k": "ca1fc863",
-"noi": "Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.",
-"nghe": "chánh trong tiếu bấm huyệt mạnh cần vết mồ khi chưa hỏi bác sĩ.",
-"giay": 3.6,
-"giong": 0.64
-},
-{
-"k": "7c883880",
-"noi": "Thường từ vài tuần đến vài tháng, tùy xương gãy, kiểu gãy, tuổi và bệnh kèm theo.",
-"nghe": "thương tư vài tuần đến vài tháng, tuỳ xương cãi, kiểu cãi, tuổi và bệnh can theo.",
-"giay": 4.3,
-"giong": 0.65
-},
-{
-"k": "2435d3d8",
-"noi": "Bột quá chặt.",
-"nghe": "Bột quá chật!",
-"giay": 0.6,
-"giong": 0.67
-},
-{
-"k": "6c7e24dd",
-"noi": "Sơ cứu khi nghi gãy xương.",
-"nghe": "Sơ cứu khi nhì gãy sương.",
-"giay": 1.4,
-"giong": 0.67
-},
-{
-"k": "7e690d3a",
-"noi": "Giữ bột khô.",
-"nghe": "Sự bột khô",
-"giay": 0.7,
-"giong": 0.67
-},
-{
-"k": "0cc54f42",
-"noi": "Không tự cắt hoặc tháo bột.",
-"nghe": "công tự cách hoặc tháo bột.",
-"giay": 1.4,
-"giong": 0.67
-},
-{
-"k": "b811994e",
-"noi": "thuốc lá làm xương và vết mổ lâu lành.",
-"nghe": "thuốc lá làm sương và vết mồ lâu lạnh",
-"giay": 1.9,
-"giong": 0.67
-},
-{
-"k": "d9000028",
-"noi": "Ăn đủ đạm.",
-"nghe": "ăn đủ đằng.",
-"giay": 0.6,
-"giong": 0.67
-},
-{
-"k": "2c3427b3",
-"noi": "Tập vận động từng giai đoạn.",
-"nghe": "tập vật động từng sai đoạn.",
-"giay": 1.3,
-"giong": 0.67
-},
-{
-"k": "f350bb81",
-"noi": "Dọn dây điện, thảm trơn, đồ đạc vướng chân.",
-"nghe": "dặn xây điện, thảm chơn, đồ đạc vướng chân.",
-"giay": 2.5,
-"giong": 0.67
-},
-{
-"k": "167c1225",
-"noi": "Hãy hỏi trong lần tái khám.",
-"nghe": "Hãy hỏi trong linh tái kháng.",
-"giay": 1.4,
-"giong": 0.67
-},
-{
-"k": "55431307",
-"noi": "nhảy, đổi hướng có kiểm soát.",
-"nghe": "Này, đổi hướng có kiểm sát.",
-"giay": 1.7,
-"giong": 0.67
-},
-{
-"k": "1e59400c",
-"noi": "Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ.",
-"nghe": "thuốc giúp sẵn nguy cơ cuộc máu đông ở chân xong 1.",
-"giay": 2.6,
-"giong": 0.67
-},
-{
-"k": "ccae930c",
-"noi": "Không dùng gấp đôi để bù.",
-"nghe": "không dùng các đôi để buộc.",
-"giay": 1.2,
-"giong": 0.67
-},
-{
-"k": "09ba9593",
-"noi": "Tôi có khâu sụn chêm không?",
-"nghe": "đối có câu sụn chêm không?",
-"giay": 1.2,
-"giong": 0.67
-},
-{
-"k": "ebb8a765",
-"noi": "Trật khớp là khi chỏm khớp mới bật ra khỏi ổ cối.",
-"nghe": "Chật khắp là khi trọng khắp mới bật ra khỏi ổ cối.",
-"giay": 2.6,
-"giong": 0.67
-},
-{
-"k": "4fab9a23",
-"noi": "Thừa cân nhiều.",
-"nghe": "thừa kênh nhiều.",
-"giay": 0.7,
-"giong": 0.67
-},
-{
-"k": "2573746c",
-"noi": "Ngồi ghế cao, có tay vịn.",
-"nghe": "Mùi ghế cao có tay vịt.",
-"giay": 1.3,
-"giong": 0.67
-},
-{
-"k": "4ea50f95",
-"noi": "Trượt mông ra mép ghế rồi mới đứng dậy.",
-"nghe": "trượt mông xa mép kế rồi mới đứng sạch.",
-"giay": 1.9,
-"giong": 0.67
-},
-{
-"k": "4836510d",
-"noi": "ba tháng đầu.",
-"nghe": "3 tháng đầu",
-"giay": 0.7,
-"giong": 0.67
-},
-{
-"k": "3260095f",
-"noi": "Tháng bốn đến hết một năm.",
-"nghe": "Tháng 4 đến hết 1 năm.",
-"giay": 1.1,
-"giong": 0.67
-},
-{
-"k": "60d962a5",
-"noi": "tránh phối hợp.",
-"nghe": "Chính phối hợp.",
-"giay": 0.6,
-"giong": 0.67
-},
-{
-"k": "4b610e9a",
-"noi": "Từng mổ cứng cột sống, có bệnh thần kinh hoặc hay quên.",
-"nghe": "từng mổ cứng cuộc sống có bệnh thần kinh hoa khai quen.",
-"giay": 3.0,
-"giong": 0.67
-},
-{
-"k": "4a2c1f16",
-"noi": "Tập cơ mông, thăng bằng, lên xuống cầu thang.",
-"nghe": "đợi cơ mông thanh bằng lên xuống cầu thanh.",
-"giay": 2.5,
-"giong": 0.67
-},
-{
-"k": "3f9c5581",
-"noi": "Sau một năm.",
-"nghe": "Sao một năm?",
-"giay": 0.6,
-"giong": 0.67
-},
-{
-"k": "b8bb659c",
-"noi": "Chảy máu do thuốc chống đông.",
-"nghe": "chảy máu xa thuốc trổng đông.",
-"giay": 1.3,
-"giong": 0.67
-},
-{
-"k": "4215f5c8",
-"noi": "Chảy máu nhiều, ép không cầm.",
-"nghe": "chạy máu dìu, ép không cầm.",
-"giay": 1.4,
-"giong": 0.67
-},
-{
-"k": "d0a17148",
-"noi": "Khi cúng lễ, hãy ngồi ghế cao hoặc đứng.",
-"nghe": "Khi cùng lẽ, hãy ngồi vé cao hoặc đứng.",
-"giay": 2.4,
-"giong": 0.67
-},
-{
-"k": "e8088a3f",
-"noi": "Đang nằm viện.",
-"nghe": "đang nằm việt.",
-"giay": 0.6,
-"giong": 0.67
-},
-{
-"k": "75167d33",
-"noi": "Đã về nhà.",
-"nghe": "Đã về nha!",
-"giay": 0.7,
-"giong": 0.67
-},
-{
-"k": "6984c89e",
-"noi": "Không cúi, không vặn lưng, không mang vật nặng quá ba đến năm ki lô gam.",
-"nghe": "không cuối, không vặt lưng, không mang vật nặng quá ba đến 5 kg.",
-"giay": 3.8,
-"giong": 0.67
-},
-{
-"k": "013bd907",
-"noi": "Xem da dưới đai và vết mổ mỗi ngày.",
-"nghe": "xem ra dưới tai và vết mộng mỗi ngày.",
-"giay": 2.1,
-"giong": 0.67
-},
-{
-"k": "9d7c1d86",
-"noi": "Nằm xuống thì làm ngược lại.",
-"nghe": "Năm xuống thì làm ngực lại.",
-"giay": 1.3,
-"giong": 0.67
-},
-{
-"k": "5f0d654f",
-"noi": "Cúi gập lưng để nâng đồ.",
-"nghe": "cuối khởp lưng để nâng đồ.",
-"giay": 1.4,
-"giong": 0.67
-},
-{
-"k": "f1ba7ef9",
-"noi": "Đột ngột khó thở, đau ngực.",
-"nghe": "đột một khó thờ đau ngực.",
-"giay": 1.4,
-"giong": 0.67
-},
-{
-"k": "5f23b74d",
-"noi": "Tôi đang có các dấu hiệu.",
-"nghe": "tôi đang có tất số hiệu\".",
-"giay": 1.1,
-"giong": 0.67
-},
-{
-"k": "ffa406b4",
-"noi": "Đến cơ sở y tế gần nhất, không chờ đến ngày hẹn.",
-"nghe": "đến cơ sở y tế gần nhất, công trở đến này hệt.",
-"giay": 2.7,
-"giong": 0.67
-},
-{
-"k": "f6d24449",
-"noi": "Giữ người bệnh nằm yên, theo dõi nhịp thở.",
-"nghe": "giữ người bệnh nằm yên theo xói nhịt hờ.",
-"giay": 2.2,
-"giong": 0.67
-},
-{
-"k": "391c7c34",
-"noi": "Nẹp bằng thanh gỗ hoặc bìa cứng có lót vải, dài qua khớp trên và khớp dưới chỗ gãy.",
-"nghe": "nệt bằng thanh cổ hoặc biệt cứng có lắt phải, dài qua khớp trên và khớp dưới chỗ cãi.",
-"giay": 4.5,
-"giong": 0.68
-},
-{
-"k": "3e2bc598",
-"noi": "Chườm lạnh qua lớp vải, mỗi lần mười lăm đến hai mươi phút, và kê cao chân.",
-"nghe": "Trường lạnh qua lớp vài mỗi lần 15 đến 20 phút và kê cao chân.",
-"giay": 4.0,
-"giong": 0.69
-},
-{
-"k": "6bfba968",
-"noi": "Tránh tháo nẹp tập khi vết mổ chưa lành hoặc chưa cắt chỉ.",
-"nghe": "tránh tháo nè tập ký vết mổ chưa lành hoặc chưa các trị.",
-"giay": 2.8,
-"giong": 0.69
-},
-{
-"k": "00c6b353",
-"noi": "Chảy máu không cầm, bầm tím lan nhanh, gối căng to đột ngột.",
-"nghe": "Chạy máu không cầm, bầm tiếm lan nhanh, cối căng ta đột ngột.",
-"giay": 3.3,
-"giong": 0.69
-},
-{
-"k": "26170bf8",
-"noi": "Dành cho mổ nội soi thắt lưng lấy đĩa đệm hoặc giải ép.",
-"nghe": "sang cho một nội xoay thắt lưng lấy, địa đệm hoặc giải ép.",
-"giay": 2.7,
-"giong": 0.69
-},
-{
-"k": "df247038",
-"noi": "Ngày giờ khám Sáng thứ Sáu hằng tuần, từ bảy giờ đến mười một giờ.",
-"nghe": "Ngày giờ khám sáng thứ 6 hàng tuần từ 7 giờ đến 11 giờ.",
-"giay": 3.2,
-"giong": 0.69
-},
-{
-"k": "595ff5bf",
-"noi": "Địa chỉ ba trăm mười lăm Nguyễn Văn Linh, phường Tân An, thành phố Cần Thơ.",
-"nghe": "Để chỉ 315 Nguyễn Phan Linh, Phường Tân An, thành phố Cần Thơ.",
-"giay": 4.1,
-"giong": 0.69
-},
-{
-"k": "56e1c330",
-"noi": "Nghi gãy đùi, háng hoặc khung chậu, không đứng được.",
-"nghe": "Nghĩ khảy đùi tháng hoặc khung chậu không đứng được.",
-"giay": 2.4,
-"giong": 0.7
-},
-{
-"k": "4fb36dbb",
-"noi": "Đột ngột khó thở, đau ngực hoặc ho ra máu.",
-"nghe": "đợt ngột khó thở, đông ngực hoặc kho ra máu.",
-"giay": 2.4,
-"giong": 0.7
-},
-{
-"k": "9bc02705",
-"noi": "ngón tê bì, tím, lạnh hoặc không cử động được.",
-"nghe": "Món tê bị tím, lạnh hoặc không cử độc được.",
-"giay": 2.7,
-"giong": 0.7
-},
-{
-"k": "117fae0e",
-"noi": "Không rắc phấn, đổ dầu hoặc rút lớp bông lót.",
-"nghe": "không giác phấn đổ dầu hoặc sút lớp bông lát.",
-"giay": 2.3,
-"giong": 0.7
-},
-{
-"k": "427a2efa",
-"noi": "Giữ ba đến năm giây, hạ chậm, làm mười lần.",
-"nghe": "dự ba đến năm xây hạ chậm làm 10 lần.",
-"giay": 2.5,
-"giong": 0.7
-},
-{
-"k": "da1616e9",
-"noi": "Gối sưng lại sau khi tăng tập, nghỉ vẫn không giảm.",
-"nghe": "và cối xưng lại sau khi tăng tập, nì vẫn không giảm.",
-"giay": 2.4,
-"giong": 0.7
-},
-{
-"k": "e2339c3a",
-"noi": "Được chịu lực bao nhiêu, gập gối đến mức nào?",
-"nghe": "được triệu lực bao nhiêu cập cối đến mức nào?",
-"giay": 2.3,
-"giong": 0.7
-},
-{
-"k": "b26606b4",
-"noi": "Đã từng trật khớp hoặc mổ lại khớp háng đó.",
-"nghe": "đã từng trịt khớp hoặc mù lại khớp tháng đó.",
-"giay": 2.2,
-"giong": 0.7
-},
-{
-"k": "e44ebfed",
-"noi": "Tránh tự ngừng đột ngột thuốc giảm đau thần kinh.",
-"nghe": "tránh tự ngừng đột một thú sảm đau thần kinh.",
-"giay": 2.1,
-"giong": 0.7
-},
-{
-"k": "7b6550c0",
-"noi": "Dễ gặp cảm giác tê, rát dọc chân hơn nếu ống nội soi đi qua lỗ bên cạnh cột sống.",
-"nghe": "dễ khắp cảm giác tê, sát giọc chân hơn nếu ống mội xoay đi qua lỗ bên cạnh cuộc sống.",
-"giay": 4.4,
-"giong": 0.7
-},
-{
-"k": "fa61a9b5",
-"noi": "Phân biệt tê bì thường gặp với dấu hiệu tụ máu nguy hiểm, và cách vận động để lưng mau lành.",
-"nghe": "phân biệt T đi thường cặp với xấu hiệu tụ máu nguy hiểm và cách vật động để lưng mau lạnh.",
-"giay": 4.6,
-"giong": 0.71
-},
-{
-"k": "de803d67",
-"noi": "Giữ an toàn và gọi một một năm.",
-"nghe": "giữ an toàn và gọi 1.1.5.",
-"giay": 1.5,
-"giong": 0.71
-},
-{
-"k": "0e3d17b3",
-"noi": "Ép chặt bằng gạc hoặc vải sạch.",
-"nghe": "ép chặt bằng cá hoặc vài sạch.",
-"giay": 1.5,
-"giong": 0.71
-},
-{
-"k": "b18cd664",
-"noi": "Thay băng, cắt chỉ theo lịch hẹn.",
-"nghe": "Thay băng cắt chì theo lịch hệt",
-"giay": 1.5,
-"giong": 0.71
-},
-{
-"k": "58665f9e",
-"noi": "Một cú ngã nhẹ cũng có thể gây gãy cổ xương đùi, cổ tay hoặc đốt sống ở người loãng xương.",
-"nghe": "Một củ ngã nhẹ cũng có thể gây khấy cổ sương đuôi, cổ tay hoặc bốt sống ở người loãng sương.",
-"giay": 5.0,
-"giong": 0.71
-},
-{
-"k": "bd0a4850",
-"noi": "Từ tuần thứ bốn, tì chân mổ tăng dần, lúc đầu vẫn dùng nạng.",
-"nghe": "Từ tuần thứ 4, tỷ trân mổ tăng dần lúc đầu vẫn dùng nạc.",
-"giay": 3.1,
-"giong": 0.71
-},
-{
-"k": "3a837903",
-"noi": "Tập cơ đùi trước, đùi sau, mông và bắp chân, tăng tải từ từ.",
-"nghe": "Tập cơ đuổi trước, đuổi sau, mung và bắt chân tăng tải từ từ.",
-"giay": 3.9,
-"giong": 0.71
-},
-{
-"k": "6470526f",
-"noi": "Nếu có khâu sụn chêm kèm theo.",
-"nghe": "nếu có khâu sụm trên kèm theo.",
-"giay": 1.7,
-"giong": 0.71
-},
-{
-"k": "26040236",
-"noi": "Từ những ngày đầu, vẫn đeo nẹp.",
-"nghe": "từ những ngày đầu vẫn theo nạc.",
-"giay": 1.6,
-"giong": 0.71
-},
-{
-"k": "803d0d74",
-"noi": "Khi nào cắt chỉ và tái khám?",
-"nghe": "Khi nào các chị và tái khám?",
-"giay": 1.8,
-"giong": 0.71
-},
-{
-"k": "73ab5211",
-"noi": "Không để ai kéo hoặc nắn chân.",
-"nghe": "không để ai kéo hoặc nắm chinh.",
-"giay": 1.6,
-"giong": 0.71
-},
-{
-"k": "61ee4076",
-"noi": "gối luôn thấp hơn háng khi ngồi.",
-"nghe": "gối luôn thấp hơn tháng kỳ ngồi.",
-"giay": 1.5,
-"giong": 0.71
-},
-{
-"k": "35cadf9c",
-"noi": "Nếu bác sĩ dặn riêng mức tì chân khác, hãy theo lời dặn đó.",
-"nghe": "Nếu bác sĩ sẵn dì mức tỷ trân khác, hãy theo lời dặn đó.",
-"giay": 3.3,
-"giong": 0.71
-},
-{
-"k": "94c6f213",
-"noi": "Gập duỗi cổ chân, gồng cơ đùi và cơ mông nhiều lần trong ngày.",
-"nghe": "gặp suối cổ chân, cộng cơ đùi và cơ mông nhiều lần trong này.",
-"giay": 3.4,
-"giong": 0.71
-},
-{
-"k": "00bbdd48",
-"noi": "Không siết quá chặt để giảm đau.",
-"nghe": "không xích quá chặt đề giảm đau.",
-"giay": 1.4,
-"giong": 0.71
-},
-{
-"k": "e41bcc1f",
-"noi": "Co gối, lăn vai và hông cùng lúc sang một bên, lưng giữ thẳng.",
-"nghe": "cao cối, lan vai và hồng cùng lúc sang một bên, lưng giữ thẳng.",
-"giay": 3.6,
-"giong": 0.71
-},
-{
-"k": "c74d6992",
-"noi": "Khi đã được phép nâng vật nhẹ.",
-"nghe": "khi đã được phép 5 vật nhạc.",
-"giay": 1.3,
-"giong": 0.71
-},
-{
-"k": "2fe5d1d3",
-"noi": "hạ người bằng hai gối, ôm vật sát người rồi đứng lên bằng chân.",
-"nghe": "2 người bằng 2 cối, ôm vật sắt người rồi đứng lên bằng chân.",
-"giay": 3.0,
-"giong": 0.71
-},
-{
-"k": "b8fe5d43",
-"noi": "Chỉ lái xe khi đã ngừng thuốc giảm đau gây buồn ngủ và phanh gấp được an toàn.",
-"nghe": "Chỉ lái xe khi đã ngừng thuốc giảm tàu cây buồn bù và phân cấp được an toàn.",
-"giay": 3.6,
-"giong": 0.72
-},
-{
-"k": "ed02f4b8",
-"noi": "Không tự nắn, kéo xương hoặc đẩy xương lộ vào trong.",
-"nghe": "không tự nắn kéo sương hoạt đẩy sương lộ vào trong.",
-"giay": 2.7,
-"giong": 0.73
-},
-{
-"k": "ce770838",
-"noi": "Lắp tay vịn và thảm chống trượt trong nhà vệ sinh.",
-"nghe": "lắt tay vị và thảm chống trượt trong Nga vệ sinh.",
-"giay": 2.3,
-"giong": 0.73
-},
-{
-"k": "2c2746a5",
-"noi": "Bó chặt có thể gây thiếu máu nuôi chi, loét da hoặc nhiễm trùng, còn xương lệch có thể liền sai trục.",
-"nghe": "bỏ chặt có thể gây thiếu máu môi chi, lét ra hoặc nhiễm trùng, còn xương lịch có thể liền xai trục.",
-"giay": 5.1,
-"giong": 0.73
-},
-{
-"k": "4bf063bf",
-"noi": "Tránh tự tháo nẹp để đi lại hoặc tập gập gối.",
-"nghe": "tránh tự tháo nẹt để đi lại hoặc tập cập cối.",
-"giay": 2.5,
-"giong": 0.73
-},
-{
-"k": "fe5a0315",
-"noi": "Nằm ngửa, kéo gót từ từ về phía mông rồi duỗi ra, làm mười lần.",
-"nghe": "5 ngửa kéo khót từ từ về phía mông rồi rỗi ra làm 10 lần.",
-"giay": 3.7,
-"giong": 0.73
-},
-{
-"k": "544ee33f",
-"noi": "Đau dữ dội không đỡ dù đã uống thuốc theo đơn.",
-"nghe": "đau sự rội, không đỡ sủ đã uống thuốc theo đơn.",
-"giay": 2.3,
-"giong": 0.73
-},
-{
-"k": "d911ac05",
-"noi": "Không bắt chéo chân, không khép chân mổ qua đường giữa.",
-"nghe": "công bất chéo chân, công khép chân mổ qua đường giữa.",
-"giay": 2.6,
-"giong": 0.73
-},
-{
-"k": "0e567392",
-"noi": "Thay khớp vì gãy cổ xương đùi hoặc hoại tử chỏm, hoặc thừa cân nhiều.",
-"nghe": "Thay khớp vì gãy cổ sương bùi hoặc hoại tự trầm hoặc thừa cân nhiều.",
-"giay": 3.8,
-"giong": 0.73
-},
-{
-"k": "c563494e",
-"noi": "Đưa khung ra trước, bước chân mổ, rồi bước chân lành.",
-"nghe": "đưa cùng dai trước bước chân mổ rồi bước chân lạnh.",
-"giay": 2.5,
-"giong": 0.73
-},
-{
-"k": "28c50b57",
-"noi": "Hạn chế chạy, nhảy, mang vác nặng và môn đối kháng.",
-"nghe": "Hàn chế chạy nhảy, mang vắt nặng và muôn đối kháng.",
-"giay": 2.8,
-"giong": 0.73
-},
-{
-"k": "2827ad8b",
-"noi": "Đưa hai chân ra khỏi giường, dùng tay đẩy người lên.",
-"nghe": "đưa 2 chân xa khỏi dường dùng tay đẩy người lên.",
-"giay": 2.9,
-"giong": 0.73
-},
-{
-"k": "a70b8be6",
-"noi": "Tăng độ gập từ từ, luôn giữ gối duỗi thẳng được hoàn toàn.",
-"nghe": "tăng độ gặp từ từ luôn giữ khối dũ ít thẳng được hoàn toàn.",
-"giay": 3.3,
-"giong": 0.74
-},
-{
-"k": "be175a00",
-"noi": "Không vừa gập háng sâu, vừa khép gối vào trong, vừa xoay bàn chân ra ngoài hoặc vặn người.",
-"nghe": "không vừa cập háng sâu, vừa khét cối vào trong, vừa xoay bàn chân sang ngoài hoặc vặt người.",
-"giay": 4.8,
-"giong": 0.74
-},
-{
-"k": "423bc975",
-"noi": "Tê bì, rát bỏng ở chân sau mổ  dị cảm.",
-"nghe": "Tb sắt bỏng ở chân sau mổ dị cảm.",
-"giay": 2.2,
-"giong": 0.74
-},
-{
-"k": "ff12c393",
-"noi": "Người nhà ở cạnh ít nhất hai mươi bốn giờ đầu.",
-"nghe": "Người nhà ở cạnh ít nhất 24h đầu.",
-"giay": 2.0,
-"giong": 0.74
-},
-{
-"k": "a19d9ba1",
-"noi": "Có dấu hiệu nguy hiểm thì gọi một một năm hoặc đến cấp cứu.",
-"nghe": "có số hiệu nguy hiểm thì gọi 1-1 năm hoặc đến cấp tiếu.",
-"giay": 3.0,
-"giong": 0.74
-},
-{
-"k": "4b738299",
-"noi": "Đau dữ dội, tăng dần, uống thuốc và kê cao không đỡ.",
-"nghe": "đau giữ rội, tăng dần, uống thuốc và kê cao không nữa.",
-"giay": 3.0,
-"giong": 0.75
-},
-{
-"k": "36014bcf",
-"noi": "Cử động nhẹ các ngón không bị thương nhiều lần trong ngày.",
-"nghe": "cựu động nhẹ các ngón không bị thương nhiều linh trong này.",
-"giay": 2.5,
-"giong": 0.75
-},
-{
-"k": "6316af0a",
-"noi": "Không chọc que, đũa hay móc áo vào trong bột để gãi.",
-"nghe": "không chọc quê bữa hay móc áo vào trong bột đề gãi.",
-"giay": 2.8,
-"giong": 0.75
-},
-{
-"k": "8b06827c",
-"noi": "Thuốc và ăn uống.",
-"nghe": "Tốt và ăn uống!",
-"giay": 0.9,
-"giong": 0.75
-},
-{
-"k": "4a6b9c80",
-"noi": "Khi còn bất động.",
-"nghe": "khi còn bất đỡ.",
-"giay": 0.7,
-"giong": 0.75
-},
-{
-"k": "d65eb2a5",
-"noi": "bác sĩ dựa vào khám và phim ích quang để quyết định.",
-"nghe": "bác sĩ sự vào khám và phim ích quan đề quyết định.",
-"giay": 2.5,
-"giong": 0.75
-},
-{
-"k": "69dbbe56",
-"noi": "Chọn ngày mổ để mở đúng giai đoạn.",
-"nghe": "cho ngày mổ để mở đúng say đoạn.",
-"giay": 1.8,
-"giong": 0.75
-},
-{
-"k": "b957de4c",
-"noi": "bắt đầu chịu lực.",
-"nghe": "bắt đầu chiệu lực.",
-"giay": 0.8,
-"giong": 0.75
-},
-{
-"k": "a25ee874",
-"noi": "mảnh ghép vẫn đang trong quá trình lành.",
-"nghe": "Mảnh kết vẫn đang trong quá trình lạnh.",
-"giay": 1.9,
-"giong": 0.75
-},
-{
-"k": "dd1d9329",
-"noi": "Thuốc phòng huyết khối.",
-"nghe": "thuốc phòng huyết cối.",
-"giay": 0.8,
-"giong": 0.75
-},
-{
-"k": "f3042735",
-"noi": "Nếu tê lan xuống bàn chân hoặc yếu chân, đi khám ngay.",
-"nghe": "nếu Tây Lan xuống bản chân hoặc yếu chân, đi khám ngày.",
-"giay": 3.1,
-"giong": 0.75
-},
-{
-"k": "78f850dc",
-"noi": "Nếu nghi trật khớp.",
-"nghe": "nếu nghi trật cướp.",
-"giay": 0.8,
-"giong": 0.75
-},
-{
-"k": "b3a00eb6",
-"noi": "gọi một một năm.",
-"nghe": "khỏi một một năm.",
-"giay": 0.7,
-"giong": 0.75
-},
-{
-"k": "a5d8f7ec",
-"noi": "Không ăn uống, vì có thể cần gây mê để nắn khớp.",
-"nghe": "Công ăn uống vì có thể cần cây mê để nắng khớp.",
-"giay": 2.9,
-"giong": 0.75
-},
-{
-"k": "c628ae6e",
-"noi": "đi vững, đi đều.",
-"nghe": "đi vững, đi điều.",
-"giay": 1.1,
-"giong": 0.75
-},
-{
-"k": "169b77f6",
-"noi": "nới dần, vẫn tránh động tác phối hợp.",
-"nghe": "nơi dần vẫn tránh trọng tác phối hợp.",
-"giay": 2.0,
-"giong": 0.75
-},
-{
-"k": "b9a79666",
-"noi": "Để ý sốt, ớn lạnh, vết mổ đỏ, chảy dịch, đau háng tăng cả khi nghỉ.",
-"nghe": "để ý xuất ấn lạnh vết mổ đỏ, trải dịch, đau háng tăng cả khi nhỉ.",
-"giay": 4.0,
-"giong": 0.75
-},
-{
-"k": "2627d296",
-"noi": "Giúp dễ chịu hơn.",
-"nghe": "giúp sẽ chịu hơn.",
-"giay": 1.0,
-"giong": 0.75
-},
-{
-"k": "48292dda",
-"noi": "Nếu có đặt vít, hàn xương hoặc mổ cổ, lịch sẽ khác.",
-"nghe": "nếu có đặc viết hàn sương hoặc mổ cổ, lịch sẽ khác.",
-"giay": 2.8,
-"giong": 0.75
-},
-{
-"k": "ae5157bc",
-"noi": "Không khám vào các ngày nghỉ lễ, Tết.",
-"nghe": "không khám vào các ngày nhị lễ tích.",
-"giay": 1.7,
-"giong": 0.75
-},
-{
-"k": "d74cca6b",
-"noi": "Nên chú trọng đủ đạm và các nguồn canxi như sữa, cá nhỏ ăn cả xương, đậu phụ.",
-"nghe": "nên chú chặng đủ đạm và tắt nguồn căng sinh như sữa, cá nhỏ, ăn cả sươn, đậu phụ.",
-"giay": 4.7,
-"giong": 0.76
-},
-{
-"k": "57df33e8",
-"noi": "Cần khám lại, đo sức cơ, làm bài kiểm tra nhảy và tự tin khi vận động.",
-"nghe": "Cần khám lại, đó rất cơ, làm bài kiểm tra nhảy và tự tin khi vật độc.",
-"giay": 4.0,
-"giong": 0.76
-},
-{
-"k": "811ecf49",
-"noi": "Không tập móc gót có tạ hoặc dây kháng lực khi chưa được phép.",
-"nghe": "và công tập móc cốt có tạo hoặc dây kháng lực khi chưa được phép.",
-"giay": 2.8,
-"giong": 0.76
-},
-{
-"k": "6cc2179b",
-"noi": "Báo bác sĩ nếu từng loét dạ dày, chảy máu, bệnh gan, thận, hoặc đang có thai.",
-"nghe": "Báo quác sĩ nếu từng hết dạ dày, chảy máu, bệnh khăn, thật hoặc đang có thai.",
-"giay": 4.8,
-"giong": 0.76
-},
-{
-"k": "f3ad183f",
-"noi": "Thay khớp vì hoại tử chỏm, gãy cổ xương đùi, hoặc đã từng mổ khớp háng đó.",
-"nghe": "Thay khớp vì hoại tự trầm, khảy cổ xương đùi hoặc đã từng mổ khớp tháng đó.",
-"giay": 4.3,
-"giong": 0.76
-},
-{
-"k": "59b060d2",
-"noi": "Với khớp háng mổ đường sau, kiêng chặt tất cả tư thế xấu trong ba tháng đầu.",
-"nghe": "Với khớp hàng mổ đường sau, kim chặt tất cả tư thế sấu trong 3 tháng đầu.",
-"giay": 3.9,
-"giong": 0.76
-},
-{
-"k": "c24178f7",
-"noi": "Ngồi mông xuống trước, duỗi chân mổ, rồi xoay cả người và hai chân vào cùng lúc.",
-"nghe": "Ngồi mong súng trước, rỗi chân mổ, rồi say cả người và hai chân vào cùng lúc.",
-"giay": 4.1,
-"giong": 0.76
-},
-{
-"k": "ac2af279",
-"noi": "Rễ thần kinh có thể bị kích thích khi mổ, dù mổ một cổng hay hai cổng.",
-"nghe": "dễ thần kinh có thể bị thích thích khi mổ dù mổ một cồng hay hai cồng.",
-"giay": 3.6,
-"giong": 0.76
-},
-{
-"k": "42dc0dec",
-"noi": "Khi chưa chắc có gãy hay không, hãy xử trí như gãy xương.",
-"nghe": "Khi chưa chắc có gãy hay không, hãy sửa chí như gãy sơm.",
-"giay": 3.1,
-"giong": 0.77
-},
-{
-"k": "13e62c54",
-"noi": "Tập cổ chân, gồng cơ đùi, nâng chân thẳng khi vẫn đeo nẹp.",
-"nghe": "tập cổ chân, cùng cơ đùi, nâng chân thẳng khi vẫn theo nẹt.",
-"giay": 3.1,
-"giong": 0.77
-},
-{
-"k": "bf37375d",
-"noi": "Bỏ nạng khi đi không khập khiễng và được bác sĩ đồng ý.",
-"nghe": "bỏ nặng khi đi không cập khiễn và được bác sĩ đồng ý.",
-"giay": 2.7,
-"giong": 0.77
-},
-{
-"k": "25e2d0ac",
-"noi": "Tập chậm, ngày ba đến bốn đợt nếu bác sĩ không dặn khác.",
-"nghe": "tập trợp ngày 3 đến 4 đợt nếu bác sĩ không dặn khác.",
-"giay": 2.9,
-"giong": 0.77
-},
-{
-"k": "fd84e663",
-"noi": "Không vắt chân này qua chân kia, kể cả khi nằm hoặc ngồi.",
-"nghe": "công phát chân này qua chân kia, kể cả khi nằm hoặc mồi.",
-"giay": 3.0,
-"giong": 0.77
-},
-{
-"k": "7c7dcf93",
-"noi": "Thường có một vết mổ nhỏ.",
-"nghe": "Thường thường có một phít mổ nhỏ.",
-"giay": 1.2,
-"giong": 0.77
-},
-{
-"k": "eb4b66e5",
-"noi": "Nếu xuất hiện đau tăng, tê hoặc tím ngón, đi cấp cứu ngay.",
-"nghe": "nếu xuất hiện đau tăng T hoặc tiếm ngón đi cấp kiểu ngay.",
-"giay": 3.3,
-"giong": 0.77
-},
-{
-"k": "8773fd90",
-"noi": "Lơ mơ, ngất, khó thở hoặc da tái lạnh.",
-"nghe": "lơ mơ ngất có thở hoặc ra tái lạnh.",
-"giay": 2.3,
-"giong": 0.78
-},
-{
-"k": "4abb4ffe",
-"noi": "Tăng dần lực tì theo mức bác sĩ dặn.",
-"nghe": "tăng dần lực tỳ theo mức bác sĩ dạc.",
-"giay": 1.9,
-"giong": 0.78
-},
-{
-"k": "40c5e524",
-"noi": "Có nên bó thuốc nam thay vì đến viện?",
-"nghe": "có nên bó thúc Nam thay vì đến Việt.",
-"giay": 1.8,
-"giong": 0.78
-},
-{
-"k": "19981ae0",
-"noi": "Tránh đi lại nhiều khi gối còn sưng căng.",
-"nghe": "tránh đi lại dù khi gối còn xương căng.",
-"giay": 2.0,
-"giong": 0.78
-},
-{
-"k": "99a79c23",
-"noi": "Một nghiên cứu theo dõi hai năm cho thấy, trong chín tháng đầu, cứ hoãn trở lại thể thao thêm một tháng thì tỷ lệ chấn thương lại giảm khoảng một nửa.",
-"nghe": "Một niên cứu theo dõi 2 năm cho thấy trong 9 tháng đầu cứu hoãn trở lại thể thao thêm 1 tháng thì tỷ lệ chấn thương lại giảm khoảng 1 đựa.",
-"giay": 7.5,
-"giong": 0.78
-},
-{
-"k": "8fe24471",
-"noi": "Cử động cổ chân nhẹ nhàng, không gắng sức đẩy bàn chân ra ngoài khi chưa được phép.",
-"nghe": "cơ động cổ chân nhẹ nhàng, không cắn sức đẩy bàn chân sang ngoài khi chưa được phết.",
-"giay": 4.1,
-"giong": 0.78
-},
-{
-"k": "fdccecac",
-"noi": "Sụn chêm cần thời gian lành, nên lịch tập thường chậm hơn trong bốn đến sáu tuần đầu.",
-"nghe": "Sụng chim cần thời gian lành nên lịch tập thường chậm hơn trong 4 đến 6 tuần đầu.",
-"giay": 4.2,
-"giong": 0.78
-},
-{
-"k": "c871ba08",
-"noi": "Nếu chưa nhấc được, tập thêm bài gồng cơ.",
-"nghe": "nếu chưa nhất được tập thêm bài gồm cơ.",
-"giay": 2.0,
-"giong": 0.78
-},
-{
-"k": "fb3aac34",
-"noi": "Bắp chân sưng, đau hoặc nóng mới xuất hiện.",
-"nghe": "bắt chân sưng đau hoặc nắng mới xuất hiện.",
-"giay": 2.1,
-"giong": 0.78
-},
-{
-"k": "591c4bb3",
-"noi": "Nghi trật khớp, hoặc ngã rồi không đứng được.",
-"nghe": "Nhi chặt khớp hoặc ngã rồi không đứng được.",
-"giay": 2.1,
-"giong": 0.78
-},
-{
-"k": "2f42b169",
-"noi": "Bàn chân tê nhiều hoặc không nhấc lên được.",
-"nghe": "bàn chân tên nhiều hoặc không nhất lên được.",
-"giay": 1.8,
-"giong": 0.78
-},
-{
-"k": "c6fb3520",
-"noi": "Phân đen, tiểu ra máu, bầm tím lan nhanh.",
-"nghe": "phân đen tiểu ra máu bầm tiếm ra nhanh.",
-"giay": 2.3,
-"giong": 0.78
-},
-{
-"k": "cd979f6b",
-"noi": "Nếu nằm nghiêng, hỏi bác sĩ được nghiêng bên nào và luôn kẹp gối dày giữa hai chân.",
-"nghe": "Nếu nằm yên, hỏi bác sĩ được nhiên bên nào và luôn kẹt khối dày giữa hai chân.",
-"giay": 4.1,
-"giong": 0.78
-},
-{
-"k": "08928c03",
-"noi": "Không cho ăn uống nếu chấn thương nặng, vì có thể phải mổ sớm.",
-"nghe": "Công tra ăn uống nếu chín thương nặng vì có thể phải mổ sớm.",
-"giay": 3.0,
-"giong": 0.79
-},
-{
-"k": "a63e4b5c",
-"noi": "Khi tắm, bọc kín hai lớp ni lông và không để nước chảy vào.",
-"nghe": "Khi tắm, bọc kiến 2 lớp nhi lông và không để nước chảy vào.",
-"giay": 3.4,
-"giong": 0.79
-},
-{
-"k": "50055a22",
-"noi": "Giấy ra viện, đơn thuốc, các phim ích quang cũ, thẻ bảo hiểm y tế, giấy tờ tùy thân và danh sách câu hỏi muốn hỏi bác sĩ.",
-"nghe": "giấy ra viện đơn thúc các phim ít quan của thẻ bảo hiểm y tế giấy tờ tùy thân và xanh xách câu hỏi muốn hỏi bác sĩ.",
-"giay": 6.7,
-"giong": 0.79
-},
-{
-"k": "48502cdc",
-"noi": "Chỉ chuyển giai đoạn khi gối đạt yêu cầu và bác sĩ đồng ý.",
-"nghe": "chỉ chuyển sai đoạn kỳ gối tạt yêu cầu và bác sĩ đồng ý.",
-"giay": 2.9,
-"giong": 0.79
-},
-{
-"k": "72e9feca",
-"noi": "Đạp xe tại chỗ nhẹ, nhún gối nông có điểm tựa khi được phép.",
-"nghe": "đập xe tại chỗ nhà nhún cối nông có điểm tựa khi được phép.",
-"giay": 3.2,
-"giong": 0.79
-},
-{
-"k": "cbc44725",
-"noi": "Tê một vùng da nhỏ phía trước gối hoặc cẳng chân khá thường gặp và có thể giảm dần.",
-"nghe": "Tên một vùng da nhỏ phía trước cối hoặc càng chân khá thường gặp và có thể giảm dân.",
-"giay": 3.9,
-"giong": 0.79
-},
-{
-"k": "bdd18c47",
-"noi": "Nằm yên, giữ chân ở tư thế ít đau nhất, chèn gối hai bên.",
-"nghe": "Nằm yên, giữ chân ở tư thế ít tao nhất trẻng khối hai bên.",
-"giay": 3.5,
-"giong": 0.79
-},
-{
-"k": "6215bd5a",
-"noi": "Từ tháng thứ bốn đến hết một năm, vẫn tránh các động tác phối hợp dễ gây trật khớp.",
-"nghe": "Từ tháng thứ 4 đến hết 1 năm, vẫn tránh tác động tác phối hợp dễ gây chặt khớp.",
-"giay": 4.0,
-"giong": 0.79
-},
-{
-"k": "239c6b25",
-"noi": "Trong một số nghiên cứu nội soi qua lỗ liên hợp, khoảng một trong mười người gặp tình trạng này.",
-"nghe": "trong một số nghiên cứu mội xoay qua lỗ liên hợp khoảng 110 người gặp tình trạng này.",
-"giay": 4.2,
-"giong": 0.79
-},
-{
-"k": "82de9310",
-"noi": "Trước và sau khi mổ.",
-"nghe": "Chúc và sau khi mổ!",
-"giay": 1.0,
-"giong": 0.8
-},
-{
-"k": "531e4bba",
-"noi": "Báo tiền sử dị ứng, bệnh tim, phổi, gan, thận.",
-"nghe": "Báo tiền sử dị ứng, bệnh tim phổi can thật.",
-"giay": 2.9,
-"giong": 0.8
-},
-{
-"k": "22c53638",
-"noi": "Gồng cơ rồi thả lỏng, không làm khớp cử động, nếu bác sĩ cho phép.",
-"nghe": "Vòng cơ rồi thả lầm, không làm khớp cửa động, nếu bác sĩ cho phép.",
-"giay": 3.7,
-"giong": 0.8
-},
-{
-"k": "3260d348",
-"noi": "Dừng tập và liên hệ bác sĩ nếu đau tăng mạnh, sưng nhiều hơn hoặc nghe tiếng  rắc  kèm đau.",
-"nghe": "Sừng tập và liên hệ bác sĩ nếu đau tăng mạnh, sừng nhiều hơn hoặc nghe tiếng sắc kèn đau.",
-"giay": 4.6,
-"giong": 0.8
-},
-{
-"k": "e28dd294",
-"noi": "Đi bằng hai nạng, không tì chân mổ xuống đất.",
-"nghe": "đi bằng hai nạ, không tỷ chân mổ xuống đất.",
-"giay": 2.1,
-"giong": 0.8
-},
-{
-"k": "c53934a7",
-"noi": "Nếu gối sưng lại, giảm tập và báo bác sĩ.",
-"nghe": "nếu cuối xương lại, giảm tập và báo bác sĩ.",
-"giay": 2.3,
-"giong": 0.8
-},
-{
-"k": "5d6be255",
-"noi": "Nên có người hướng dẫn.",
-"nghe": "nên có người hướng sấn.",
-"giay": 1.2,
-"giong": 0.8
-},
-{
-"k": "c6178ea4",
-"noi": "Căng nhẹ là bình thường.",
-"nghe": "tăng nhẹ là bình thường.",
-"giay": 1.0,
-"giong": 0.8
-},
-{
-"k": "83044338",
-"noi": "Đặt khăn cuộn dưới gót, để trống phía dưới gối.",
-"nghe": "đặt khăn cuộn dưới gót để chống phía dưới khối.",
-"giay": 2.4,
-"giong": 0.8
-},
-{
-"k": "5171e1da",
-"noi": "Dấu hiệu cần đi viện.",
-"nghe": "dấu hiệu cần đi Việt.",
-"giay": 1.1,
-"giong": 0.8
-},
-{
-"k": "30dde9f7",
-"noi": "Bàn chân lạnh, tím, tê hoặc không nhấc lên được.",
-"nghe": "bàn chân lạnh tiếm, tê hoặc không nhất lên được.",
-"giay": 2.4,
-"giong": 0.8
-},
-{
-"k": "168f0edb",
-"noi": "nhận ra và phòng tránh.",
-"nghe": "nhận ra vào phòng tránh.",
-"giay": 1.1,
-"giong": 0.8
-},
-{
-"k": "7b53eb13",
-"noi": "Có cảm giác khớp bật ra hoặc nghe tiếng  cục .",
-"nghe": "có cảm giác hướp bật xa hoặc nghe tiếng cục.",
-"giay": 2.0,
-"giong": 0.8
-},
-{
-"k": "84f6503e",
-"noi": "Xoay người trên chân mổ.",
-"nghe": "xay người trên chân mổ.",
-"giay": 1.2,
-"giong": 0.8
-},
-{
-"k": "25f04e5d",
-"noi": "Khi còn nằm viện, tập đứng và đi bằng khung.",
-"nghe": "khi còn Nam Việt tập đứng và đi bằng khung.",
-"giay": 2.1,
-"giong": 0.8
-},
-{
-"k": "8d29e33d",
-"noi": "Tăng dần quãng đường đi.",
-"nghe": "tăng dần khoãng đường đi.",
-"giay": 1.2,
-"giong": 0.8
-},
-{
-"k": "6ce80bfd",
-"noi": "Khi nào cần đi viện?",
-"nghe": "khi nào cần đi Việt.",
-"giay": 1.0,
-"giong": 0.8
-},
-{
-"k": "b220ea7c",
-"noi": "Tê vùng bẹn, hậu môn hoặc bộ phận sinh dục.",
-"nghe": "tê vùng bẹ, thậu môn hoặc bộ phận sinh dục.",
-"giay": 2.2,
-"giong": 0.8
-},
-{
-"k": "ec39d4c8",
-"noi": "Không uống thêm thuốc giảm đau rồi chờ đến sáng.",
-"nghe": "Công uống thêm thuốc giảm đau rồi trở đến sáng.",
-"giay": 2.4,
-"giong": 0.8
-},
-{
-"k": "f38742a8",
-"noi": "Gặp các dấu hiệu này phải đi cấp cứu ngay.",
-"nghe": "gặp các số hiệu này phải đi cấp cổ ngay.\"",
-"giay": 2.2,
-"giong": 0.8
-},
-{
-"k": "53930712",
-"noi": "Mặc quần áo mềm, rộng.",
-"nghe": "mà quần áo mềm rộng.",
-"giay": 1.2,
-"giong": 0.8
-},
-{
-"k": "b7861da1",
-"noi": "Mặc áo mỏng bên trong, đai ôm vừa, vẫn thở và ăn được thoải mái.",
-"nghe": "Mặt áo mỏng bên trong, đai ôm vừa, vững thờ và ăn được thoải mái.",
-"giay": 3.9,
-"giong": 0.8
-},
-{
-"k": "32ab1dc9",
-"noi": "Tựa lưng sát ghế, hai chân chạm sàn, đứng dậy đi lại sau ba mươi đến bốn mươi lăm phút.",
-"nghe": "tựa lưng sát ghế, hai chân chạm sàn, đứng dậy đi lại sau 30-45 phút.",
-"giay": 5.0,
-"giong": 0.8
-},
-{
-"k": "408c500f",
-"noi": "Cần khám ngay trong ngày.",
-"nghe": "Cần khám ngay trong này.",
-"giay": 1.1,
-"giong": 0.8
-},
-{
-"k": "e8285ee2",
-"noi": "Nếu không yếu chân, hãy nghỉ và hẹn khám sớm.",
-"nghe": "nếu không yếu chân, hãi nhì và hẹn khám sớm.",
-"giay": 2.6,
-"giong": 0.8
-},
-{
-"k": "17c26dd4",
-"noi": "Tránh đường xóc và ngồi lâu trong những tuần đầu.",
-"nghe": "tránh trường xác và ngồi lâu trong những tuần đầu.",
-"giay": 2.1,
-"giong": 0.8
-},
-{
-"k": "b8a85e07",
-"noi": "Khi đăng ký, nói rõ.",
-"nghe": "Khi đăng ký, nói sợ.",
-"giay": 1.5,
-"giong": 0.8
-},
-{
-"k": "1d960f86",
-"noi": "Đi khám ngay nếu không nhấc được bàn chân hoặc tê nhiều ở mu bàn chân.",
-"nghe": "đi khám ngay nếu không nhấp được bàn chân hoặc tên nhiều ở mua bàn chân.",
-"giay": 3.5,
-"giong": 0.81
-},
-{
-"k": "3ea12738",
-"noi": "Bạn được đứng và tì chân mổ sớm, tập đi bằng khung ngay tại bệnh viện.",
-"nghe": "bạn được đứng và tìm chân mổ sớm, tập đi bằng khung hay tại bệnh Việt.",
-"giay": 3.4,
-"giong": 0.81
-},
-{
-"k": "a7fb0f2c",
-"noi": "Đau lan xuống chân trở lại như trước mổ, thường sau khi cúi hoặc nâng nặng.",
-"nghe": "đau làm xuống chân trở lại như trước mồ, thường sau khi cuối hoặc nâng nặng.",
-"giay": 3.8,
-"giong": 0.81
-},
-{
-"k": "df56eb6d",
-"noi": "Khi không còn thuốc gây buồn ngủ, chân không yếu, phanh gấp được mà không đau.",
-"nghe": "Khi không còn thuốc cây buồn mùa, chân không yếu, phanh cấp được mà không đau.",
-"giay": 3.9,
-"giong": 0.81
-},
-{
-"k": "5dab129f",
-"noi": "Bắp chân hoặc cả chân sưng, đau, nóng mới xuất hiện.",
-"nghe": "bắt chân hoặc cả chân sưng đau, nắm mới xuất hiện.",
-"giay": 2.7,
-"giong": 0.82
-},
-{
-"k": "10e5b1ec",
-"noi": "Xem người bị nạn có tỉnh, có thở bình thường không.",
-"nghe": "Xem người định nạn có tình, có thở bình thường không?",
-"giay": 2.4,
-"giong": 0.82
-},
-{
-"k": "03e24638",
-"noi": "Không đắp lá, bôi dầu nóng hoặc xoa bóp chỗ đau.",
-"nghe": "không đắp lá, bôi dầu nắng hoặc xoá bóp chỗ đau.",
-"giay": 2.6,
-"giong": 0.82
-},
-{
-"k": "af24bda3",
-"noi": "Không tự di chuyển người nghi chấn thương cổ, lưng, trừ khi nơi đó đang nguy hiểm.",
-"nghe": "không tự di chuyển người nhí chấm thương cổ, lưng, trừ khi nơi đó, tăng nguy hiểm.",
-"giay": 4.1,
-"giong": 0.82
-},
-{
-"k": "e43d6474",
-"noi": "Giữ băng sạch và khô, rửa tay trước khi chạm vào.",
-"nghe": "giữ bong sạch và khô dừa tay trước khi chạm vào.",
-"giay": 2.7,
-"giong": 0.82
-},
-{
-"k": "85d9a257",
-"noi": "Tránh dồn hết trọng lượng ngay trong ngày đầu tập đi.",
-"nghe": "tránh rồn hết trọng lượng ngay trong này đầu tập đi.",
-"giay": 2.2,
-"giong": 0.82
-},
-{
-"k": "58febea9",
-"noi": "Nói rõ bạn đang dùng thuốc này khi nhổ răng, làm thủ thuật hoặc mua thuốc khác.",
-"nghe": "Nói xõ bạn đang dùng thuốc này khi nhổ xăm làm thủ thuật hoặc môi thuốc khác.",
-"giay": 4.1,
-"giong": 0.82
-},
-{
-"k": "d3135656",
-"noi": "Không ngồi xổm hoặc gập sâu khi đang đứng chịu lực.",
-"nghe": "không ngồi sổng hoặc cập sâu khi đang đứng chịu lực.",
-"giay": 2.4,
-"giong": 0.82
-},
-{
-"k": "56b7d470",
-"noi": "Ngồi ghế cao có tay vịn, mỗi lần không quá lâu.",
-"nghe": "Mùi ghế cao có tay vịm mỗi lần không quá lâu.",
-"giay": 2.5,
-"giong": 0.82
-},
-{
-"k": "b738ac2b",
-"noi": "Tập dạng chân sang bên và duỗi gối theo hướng dẫn.",
-"nghe": "tập dạng chân sang bên và dũi khối theo hướng dẫn.",
-"giay": 2.7,
-"giong": 0.82
-},
-{
-"k": "14c19628",
-"noi": "Vẫn kiêng chặt, dù đi lại đã gần như bình thường.",
-"nghe": "Vẫn kiên chặt, dù đi lại đã cần như bình thường.",
-"giay": 2.5,
-"giong": 0.82
-},
-{
-"k": "c323e8b2",
-"noi": "Sau khi khám ở mốc ba tháng, bác sĩ cho biết bạn được nới tư thế nào.",
-"nghe": "Sau khi khám ở mốt 3 tháng, bác sĩ cho biết bạn được nối tư thế nào.",
-"giay": 3.8,
-"giong": 0.82
-},
-{
-"k": "54537a25",
-"noi": "Đau lưng hoặc chân dữ dội, tăng nhanh, thuốc không đỡ.",
-"nghe": "Đau lưng hoặc chân xử sội tăng nhanh, thuốc không đỡ.",
-"giay": 2.7,
-"giong": 0.82
-},
-{
-"k": "0a29b63c",
-"noi": "Đai nhắc bạn không cúi, không vặn lưng, nhưng không thay cho việc giữ đúng tư thế.",
-"nghe": "đa nhắc bạn không cuối, không phạt lưng, nhưng không thay cho việc giữ đúng tư thế.",
-"giay": 4.1,
-"giong": 0.82
-},
-{
-"k": "cab853ec",
-"noi": "Nếu có ống dẫn lưu, không tự kéo hoặc rút ống.",
-"nghe": "nếu có ống sẽ lưu không tự kéo hoặc xuất ống.",
-"giay": 2.5,
-"giong": 0.82
-},
-{
-"k": "0deac0da",
-"noi": "Bác sĩ Nguyễn Hữu Thuyết, Trưởng khoa Phẫu thuật cột sống.",
-"nghe": "Bác sĩ Nguyễn Hiếu Thuyết trưởng qua phẫu thuật cột sống.",
-"giay": 2.5,
-"giong": 0.82
-},
-{
-"k": "f5b639cf",
-"noi": "Nơi điều trị Trung tâm Chấn thương chỉnh hình, Bệnh viện Đa khoa Trung ương Cần Thơ.",
-"nghe": "nơi điều trị trung tâm chấn thương trình hình, bệnh viện đa khoai trung ương cân thơ.",
-"giay": 3.9,
-"giong": 0.82
-},
-{
-"k": "71e18e85",
-"noi": "Gọi một một năm nếu bạn không tự đi được an toàn.",
-"nghe": "gọi 1-1-5 nếu bạn không tự đi được an toàn.",
-"giay": 2.3,
-"giong": 0.82
-},
-{
-"k": "a5f7d25e",
-"noi": "Tay chân biến dạng, không cử động hoặc không chịu lực được.",
-"nghe": "tay chân viến sạng không cử động hoặc không chịu lực được.",
-"giay": 2.5,
-"giong": 0.83
-},
-{
-"k": "30e2b770",
-"noi": "Theo dõi ngón tay, ngón chân.",
-"nghe": "theo xõi ngón tay ngón chân.",
-"giay": 1.7,
-"giong": 0.83
-},
-{
-"k": "1e90168d",
-"noi": "Phòng ngã cho người lớn tuổi.",
-"nghe": "phòng ngã trong người lớn tuổi.",
-"giay": 1.2,
-"giong": 0.83
-},
-{
-"k": "cd9dfa0a",
-"noi": "Nước hầm xương chứa ít canxi và không thay được bữa ăn đủ chất.",
-"nghe": "nước hầm xương chứa ít thăng xịt và không thay được bữa ăn đồ chất.\"",
-"giay": 3.0,
-"giong": 0.83
-},
-{
-"k": "51efb6df",
-"noi": "Tôi đang ở giai đoạn nào?",
-"nghe": "Tôi đang ở sai đoạn nào",
-"giay": 1.2,
-"giong": 0.83
-},
-{
-"k": "a98220e0",
-"noi": "Tháo nẹp để tập duỗi và gập gối sau khi đã cắt chỉ và bác sĩ đồng ý.",
-"nghe": "tháo nẹp để tập suối và gập cối sau khi đã cắt chì và bác sĩ đồng ý.",
-"giay": 3.7,
-"giong": 0.83
-},
-{
-"k": "e3c6cdc5",
-"noi": "biên độ gối gần như bên lành, lên xuống cầu thang vững.",
-"nghe": "biên độ khối gần như bên lành lên súng cầu thang vững.",
-"giay": 2.9,
-"giong": 0.83
-},
-{
-"k": "3e16fce3",
-"noi": "Dùng đúng loại, đúng liều và đủ số ngày ghi trong đơn.",
-"nghe": "xung đúng loại, đúng liều và đủ số ngày khi trong đơn.",
-"giay": 3.1,
-"giong": 0.83
-},
-{
-"k": "2702c053",
-"noi": "Việc văn phòng thường sớm hơn nhiều so với việc phải đứng lâu, mang vác hoặc leo trèo.",
-"nghe": "việc phan phòng thường sớm hơn nhiều so với việc phải đứng lâu, mang vác hoặc lau chèo.",
-"giay": 4.0,
-"giong": 0.83
-},
-{
-"k": "30c346ff",
-"noi": "Chân mổ ngắn hơn, xoay vào trong hoặc ra ngoài khác thường.",
-"nghe": "chân mộng ngắn hơn xoay vào trong hoặc ra ngoài các thường.",
-"giay": 2.6,
-"giong": 0.83
-},
-{
-"k": "caf3310c",
-"noi": "Các biến chứng khác cần biết.",
-"nghe": "các biến chứng khác còn biết.",
-"giay": 1.3,
-"giong": 0.83
-},
-{
-"k": "424c2538",
-"noi": "Ngủ thế nào cho an toàn?",
-"nghe": "Mùa thế nào cho an toàn?",
-"giay": 1.1,
-"giong": 0.83
-},
-{
-"k": "01fad934",
-"noi": "bấm chuông gọi điều dưỡng ngay.",
-"nghe": "bấm chuông gọi điều giữ ngay.",
-"giay": 1.4,
-"giong": 0.83
-},
-{
-"k": "ce7ccd60",
-"noi": "gọi một một năm hoặc đến bệnh viện có khoa cột sống, đồng thời gọi nơi đã mổ.",
-"nghe": "gọi một một năm hoặc đến bệnh viện có qua cuộc sống, đồng thời gọi nơi đã ngủ.",
-"giay": 3.9,
-"giong": 0.83
-},
-{
-"k": "2ae96b39",
-"noi": "Báo điều dưỡng khi ống tuột, hoặc máu ra nhiều đột ngột.",
-"nghe": "báo điều dưỡng khi ống tuột hoặc máu xa nhiều đột 1.",
-"giay": 2.7,
-"giong": 0.83
-},
-{
-"k": "86719956",
-"noi": "Đến cấp cứu ngay bây giờ.",
-"nghe": "Đến cấp cầu ngay bây giờ",
-"giay": 1.3,
-"giong": 0.83
-},
-{
-"k": "6c1e8b2c",
-"noi": "Hỏi bác sĩ trước khi chuyển giai đoạn, vì mỗi kiểu gãy và mỗi ca mổ có mức chịu lực khác nhau.",
-"nghe": "Hỏi bác sĩ trước khi chuyển giai đoạn vì mỗi chiều gãi ấy và mỗi ca mồ có mức chịu lực khác nhau.",
-"giay": 4.7,
-"giong": 0.84
-},
-{
-"k": "d6ef3a27",
-"noi": "Vui lòng nhắn Da lô hoặc gọi tổng đài trước khi đến khám để khỏi mất công đi lại.",
-"nghe": "vui lòng nhắn xa luôn hoặc gọi tổng đài trước khi đến khám tề khỏi mất công đi lại.",
-"giay": 4.2,
-"giong": 0.84
-},
-{
-"k": "db350be6",
-"noi": "đi đều hai chân, gối ít sưng, không sưng thêm sau khi tập.",
-"nghe": "Đi đều 2 chân của ít sưng không sưng thêm sau khi tập.",
-"giay": 3.6,
-"giong": 0.85
-},
-{
-"k": "86c385c5",
-"noi": "Tiếp tục giữ các tư thế phòng trật khớp, dù đã hết đau.",
-"nghe": "tiếp tục giữ các tư thế phòng chật khớp, sổ đã hết đau.",
-"giay": 2.7,
-"giong": 0.85
-},
-{
-"k": "687c14ec",
-"noi": "Báo nha sĩ và bác sĩ khác rằng bạn có khớp nhân tạo.",
-"nghe": "báo nhà sĩ và bác sĩ khác rằng bạn có khắp nhân tạo.",
-"giay": 2.9,
-"giong": 0.85
-},
-{
-"k": "046efdee",
-"noi": "Hẹn khám sớm nếu rát bỏng làm mất ngủ, không đỡ khi dùng thuốc, hoặc chưa giảm sau vài tuần.",
-"nghe": "Hẹn khám sớm nếu sắt bỏng làm mất mù không đỡ khi dùng thuốc hoặc chưa xảm sau vài tuần.",
-"giay": 4.9,
-"giong": 0.85
-},
-{
-"k": "69fb5926",
-"noi": "Đeo đai và đi bộ vài phút mỗi lần, nhiều lần trong ngày.",
-"nghe": "đau tai và đi bộ vài phút mỗi lần, nhiều lần trong ngày.",
-"giay": 2.9,
-"giong": 0.85
-},
-{
-"k": "fc183fa1",
-"noi": "Thường có hai vết mổ nhỏ gần nhau, cần giữ khô cả hai.",
-"nghe": "Thường có 2 vết mổ nhỏ gần nhau cần giữ khô cả 2.",
-"giay": 3.0,
-"giong": 0.85
-},
-{
-"k": "dc14c50b",
-"noi": "cần làm gì ngay lúc này?",
-"nghe": "Tất cả cần làm gì ngay lúc này.",
-"giay": 1.2,
-"giong": 0.86
-},
-{
-"k": "9088fba4",
-"noi": "Tôi có cần đi viện ngay không?",
-"nghe": "tôi có cần đi viện nay không?\"",
-"giay": 1.3,
-"giong": 0.86
-},
-{
-"k": "e88a160a",
-"noi": "Giữ nguyên tư thế, cố định lại.",
-"nghe": "giữ nguyên tư thế cố định này.",
-"giay": 1.7,
-"giong": 0.86
-},
-{
-"k": "c42a1a34",
-"noi": "Không đặt đá trực tiếp lên da.",
-"nghe": "không đặt đá trực tiếp lên xa.",
-"giay": 1.5,
-"giong": 0.86
-},
-{
-"k": "df079b74",
-"noi": "Mốc thời gian chỉ để tham khảo.",
-"nghe": "Vúc thời gian chỉ để tham khảo.",
-"giay": 1.5,
-"giong": 0.86
-},
-{
-"k": "882bd6a3",
-"noi": "Lưu ý theo nơi lấy mảnh ghép.",
-"nghe": "Lưu ý theo nơi lấy mảnh kết",
-"giay": 1.4,
-"giong": 0.86
-},
-{
-"k": "02cbf7a3",
-"noi": "Không tự ngừng thuốc vì thấy khỏe.",
-"nghe": "không tự ngừng thuốc vì thế khỏe.",
-"giay": 1.6,
-"giong": 0.86
-},
-{
-"k": "c8603e9c",
-"noi": "Sau cắt chỉ, tháo nẹp khi tập.",
-"nghe": "Sau các chỉ tháo nẹp khi tập.",
-"giay": 1.6,
-"giong": 0.86
-},
-{
-"k": "1806a2c2",
-"noi": "Không xoay bàn chân mổ vào trong.",
-"nghe": "không xoay bản chân mổ vào trong.",
-"giay": 1.5,
-"giong": 0.86
-},
-{
-"k": "61f15521",
-"noi": "Nếu thuộc nhóm nguy cơ cao, tiếp tục kiêng chặt như ba tháng đầu.",
-"nghe": "Nếu thuộc nhóm nguy cơ cao, tiếp tục kiên chặt như 3 tháng đầu.",
-"giay": 3.4,
-"giong": 0.86
-},
-{
-"k": "d8d1a16f",
-"noi": "Tái khám và chụp phim theo hẹn.",
-"nghe": "tái khám và chụp phim theo hệt.",
-"giay": 1.4,
-"giong": 0.86
-},
-{
-"k": "4fbbc56e",
-"noi": "Có thể sớm hoặc nhiều năm sau.",
-"nghe": "có thể sống hoặc nhiều năm sau.",
-"giay": 1.7,
-"giong": 0.86
-},
-{
-"k": "2fcfa556",
-"noi": "Lên xuống xe ô tô ra sao?",
-"nghe": "lên xuống xe ô tô ra sau",
-"giay": 1.7,
-"giong": 0.86
-},
-{
-"k": "32d2f270",
-"noi": "Quan hệ vợ chồng thường được sau vài tuần, tránh các tư thế kiêng.",
-"nghe": "quan hệ vợ trổng thường được sau vài tuần tránh các tư thế kiên.",
-"giay": 3.1,
-"giong": 0.86
-},
-{
-"k": "779c5c45",
-"noi": "Chân vẫn khỏe, đi tiểu bình thường.",
-"nghe": "Trân vẫn khỏe, đi tiểu bình thường.",
-"giay": 1.8,
-"giong": 0.86
-},
-{
-"k": "25f8c010",
-"noi": "Chân yếu đi hoặc yếu tăng dần.",
-"nghe": "trên yếu đi hoặc yếu tăng dần.",
-"giay": 1.6,
-"giong": 0.86
-},
-{
-"k": "c37d9b22",
-"noi": "Việc nhẹ, việc văn phòng có thể trở lại nếu bác sĩ đồng ý.",
-"nghe": "việc nhẹ, việc phan phòng có thể trở lại đếu bác sĩ đồng ý.",
-"giay": 3.2,
-"giong": 0.86
-},
-{
-"k": "ea61c663",
-"noi": "Không vặn lưng khi đang cầm đồ.",
-"nghe": "không phạt lưng khi đang cầm đồ.",
-"giay": 1.5,
-"giong": 0.86
-},
-{
-"k": "66722aab",
-"noi": "Chưa thi đấu hoặc đá bóng đối kháng, dù bạn cảm thấy gối đã khỏe.",
-"nghe": "chưa thi đấu hoặc đá bóng bứa kháng, dù bạn cảm thấy khối đã khỏe.",
-"giay": 3.3,
-"giong": 0.87
-},
-{
-"k": "c827f30e",
-"noi": "Tê vùng da mặt trong cẳng chân có thể gặp, hãy báo khi tái khám.",
-"nghe": "tê vùng ra mặt trong cảng chân có thể gặp, hãy báo khi tái khám.",
-"giay": 3.6,
-"giong": 0.87
-},
-{
-"k": "f0910f73",
-"noi": "Làm theo mức riêng bác sĩ ghi cho bạn, không theo lịch của người khác.",
-"nghe": "làm theo mức sinh bác sĩ khi cho bạn không theo lịch của người khác.",
-"giay": 3.1,
-"giong": 0.87
-},
-{
-"k": "b9190a07",
-"noi": "Nguy cơ cao nhất trong vài tháng đầu, khi phần mềm quanh khớp chưa lành.",
-"nghe": "Mùi cơ cao nhất trong vài tháng đầu khi phần mềm quanh khớp chưa lạnh.",
-"giay": 3.5,
-"giong": 0.87
-},
-{
-"k": "3171c2e2",
-"noi": "Chỉ chuyển từ khung sang gậy khi đi vững và được bác sĩ đồng ý.",
-"nghe": "chỉ chuyển từ không xam gậy khi đi vững và được bác sĩ đồng ý.",
-"giay": 3.1,
-"giong": 0.87
-},
-{
-"k": "2b97ab96",
-"noi": "Việc nặng và thể thao thường cần đợi khoảng ba tháng và khám lại trước.",
-"nghe": "Diệt nặng và thể thao thường cần đợi khoảng 3 tháng và khám lại trước.",
-"giay": 3.4,
-"giong": 0.87
-},
-{
-"k": "65f63008",
-"noi": "Trường hợp khẩn cấp hãy gọi một một năm, không chờ tin nhắn trả lời.",
-"nghe": "trường hợp khẩn cấp hái gọi một một năm không chờ tiêng nhắn trả lời.",
-"giay": 3.3,
-"giong": 0.87
-},
-{
-"k": "ec26757f",
-"noi": "Sau mổ tái tạo dây chằng chéo trước.",
-"nghe": "sau mổ tái tạo dây chẳng chéo trước.",
-"giay": 1.9,
-"giong": 0.88
-},
-{
-"k": "50bb6dbb",
-"noi": "Nếu lạnh, tím hoặc tê sau khi nẹp, nới dây buộc và đi cấp cứu ngay.",
-"nghe": "nếu lạnh tím hoặc tê sau khi nẹp, nỗi xây buộc và đi cấp cứu ngay.",
-"giay": 3.6,
-"giong": 0.88
-},
-{
-"k": "ceda0ea6",
-"noi": "Sưng nhiều nhất trong những ngày đầu, nên đây là lúc cần theo dõi kỹ nhất.",
-"nghe": "Xương nhiều nhất trong những ngày đầu nên đây là lúc cần theo dõi ký nhất.",
-"giay": 3.5,
-"giong": 0.88
-},
-{
-"k": "b86dfce1",
-"noi": "Dùng nạng hoặc khung tập đi đúng cách.",
-"nghe": "dùng nạn hoặc khung tập đi đúng cách.",
-"giay": 1.6,
-"giong": 0.88
-},
-{
-"k": "259fd88c",
-"noi": "Đi dép vừa chân, có đế chống trượt.",
-"nghe": "đi xếp vừa chân có đế chống trượt.",
-"giay": 1.9,
-"giong": 0.88
-},
-{
-"k": "387d0a25",
-"noi": "Tránh bỏ nạng sớm vì thấy đỡ đau.",
-"nghe": "tránh bỏ nặng sớm vì thấy đỡ đau.",
-"giay": 2.0,
-"giong": 0.88
-},
-{
-"k": "8d678086",
-"noi": "Tránh chủ quan vì gối đã hết đau.",
-"nghe": "tránh chủ quanh vì gối đã hết đau.",
-"giay": 1.8,
-"giong": 0.88
-},
-{
-"k": "26431274",
-"noi": "Nếu chưa rõ mình được lấy gân nào, hãy hỏi bác sĩ hoặc xem giấy ra viện.",
-"nghe": "Nếu chưa rõ mình được lấy gần nào, hãy hỏi bác sĩ hoặc xem giấy ra Việt.",
-"giay": 3.8,
-"giong": 0.88
-},
-{
-"k": "d9036f8f",
-"noi": "Vết mổ chảy máu nhiều, ép không cầm.",
-"nghe": "vết mùa chảy máu nhiều, ép không cầm.",
-"giay": 1.8,
-"giong": 0.88
-},
-{
-"k": "90fc68d1",
-"noi": "Hãy hỏi bác sĩ trước khi lái lại.",
-"nghe": "Hãy hỏi bác sĩ trước khi lấy lại.",
-"giay": 1.7,
-"giong": 0.88
-},
-{
-"k": "de7e84d2",
-"noi": "Dùng cây gắp dài hoặc nhờ người khác.",
-"nghe": "dùng cây khách dài hoặc nhờ người khác.",
-"giay": 1.9,
-"giong": 0.88
-},
-{
-"k": "929ee8cf",
-"noi": "Về nhà tiếp tục đi bằng khung, quãng ngắn, nhiều lần trong ngày, có người ở gần.",
-"nghe": "về nhà tiếp tục đi bằng khung, quãng ánh nhiều lần trong ngày có người ở kênh.",
-"giay": 4.2,
-"giong": 0.88
-},
-{
-"k": "98527bf2",
-"noi": "Đau đùi đột ngột, không đi được sau ngã thì phải đi viện, không tự nắn.",
-"nghe": "đau đuổi đột 1, không đi được sau ngã thì phải đi viện không tự nắn.",
-"giay": 3.3,
-"giong": 0.88
-},
-{
-"k": "05af875f",
-"noi": "Đi cấp cứu nếu phân đen, tiểu ra máu, chảy máu không cầm hoặc ngã đập đầu.",
-"nghe": "Đi cấp cứu nếu phân đen tiểu ra máu, trảy máu công cầm hoặc ngã đập đầu.",
-"giay": 4.5,
-"giong": 0.88
-},
-{
-"k": "0597669e",
-"noi": "Không được coi là dị cảm thông thường.",
-"nghe": "công được coi là dị cảm thông thường.",
-"giay": 1.6,
-"giong": 0.88
-},
-{
-"k": "8a069370",
-"noi": "Thuốc có thể gây buồn ngủ, chóng mặt, nên đứng dậy từ từ và chưa lái xe.",
-"nghe": "thúc có thể gây bồn ngủ, chóng mặt nên đứng dậy từ từ và chưa lái xe.",
-"giay": 3.9,
-"giong": 0.88
-},
-{
-"k": "cf61dae6",
-"noi": "Mổ một cổng hay hai cổng khác gì?",
-"nghe": "Mùa một cổng hay hai cổng khác gì?",
-"giay": 1.8,
-"giong": 0.88
-},
-{
-"k": "030e79a7",
-"noi": "Không nâng vật nặng trong giai đoạn đầu.",
-"nghe": "không nâng vật nặng trong sai đoạn đầu.",
-"giay": 1.6,
-"giong": 0.88
-},
-{
-"k": "68fdcf16",
-"noi": "Sốt, ớn lạnh, vết mổ đỏ, chảy dịch hoặc đau lưng tăng dần sau khi đã đỡ.",
-"nghe": "xuất ớn lạnh vết mồ đỏ chảy dịch hoặc đau lưng tăng dần sau khi đã đỡ.",
-"giay": 4.1,
-"giong": 0.88
-},
-{
-"k": "ec75c4a4",
-"noi": "Hãy hỏi bác sĩ trước khi ra viện.",
-"nghe": "Hãy hỏi bác sĩ trước khi ra Việt.",
-"giay": 1.8,
-"giong": 0.88
-},
-{
-"k": "a0e02d05",
-"noi": "Liên hệ nơi điều trị trong hôm nay.",
-"nghe": "Linh hệ nơi điều trị trong hôm nay.",
-"giay": 1.9,
-"giong": 0.88
-},
-{
-"k": "27bef29c",
-"noi": "Đánh dấu tất cả những gì bạn đang gặp.",
-"nghe": "Đánh dấu tất cả những gì bạn đang cạp.",
-"giay": 1.8,
-"giong": 0.89
-},
-{
-"k": "dbacf73d",
-"noi": "Lộ xương, vết thương sâu hoặc chảy máu nhiều.",
-"nghe": "lộ xương, viết thương sâu hoặc chảy máu nhiều.",
-"giay": 2.3,
-"giong": 0.89
-},
-{
-"k": "87df2471",
-"noi": "Mỗi ngày xem màu da, độ ấm, cảm giác của các ngón và vùng da ở mép bột.",
-"nghe": "Mỗi ngày xem màu da, độ ấm, cảm xác của các ngón vào vùng da ở mép bột.",
-"giay": 4.4,
-"giong": 0.89
-},
-{
-"k": "14e4e1e7",
-"noi": "Khi bắt đầu tập đi, mang giày vừa chân và tránh nền gồ ghề để không lật cổ chân.",
-"nghe": "Khi bắt đầu tập đi, mang sầm vừa chân và tránh nền cổ ghề để không lật cổ chân.",
-"giay": 4.2,
-"giong": 0.89
-},
-{
-"k": "3a130d97",
-"noi": "Uống hoặc tiêm vào cùng một giờ mỗi ngày.",
-"nghe": "uống hoặc tiêm vào cùng 1 giờ mỗi ngày.",
-"giay": 1.9,
-"giong": 0.89
-},
-{
-"k": "37ac474f",
-"noi": "Không vượt quá mức gập bác sĩ cho phép.",
-"nghe": "không vượt quá mức cập bác sĩ cho phép.",
-"giay": 1.8,
-"giong": 0.89
-},
-{
-"k": "f018583e",
-"noi": "Khi còn dùng nạng, lên thì bước chân lành trước, xuống thì đưa nạng và chân mổ xuống trước.",
-"nghe": "Khi còn dùng nạc lên thì bước chân lành trước, xuống thì đưa nạc và chân mổ xuống trước.",
-"giay": 4.5,
-"giong": 0.89
-},
-{
-"k": "a3022271",
-"noi": "Không ngâm bồn, bơi hoặc đắp lá cho đến khi vết mổ lành hẳn và bác sĩ cho phép.",
-"nghe": "không ngâm bồn, bơi hoặc đắt lá cho đến kỳ vết mổ lành hẳn và bác sĩ cho phép.",
-"giay": 4.2,
-"giong": 0.89
-},
-{
-"k": "91e8c99f",
-"noi": "Kiêng chặt đủ một năm nếu nguy cơ cao.",
-"nghe": "tìm chặt đủ một năm nếu nguy cơ cao.",
-"giay": 2.0,
-"giong": 0.89
-},
-{
-"k": "80513f2e",
-"noi": "Đi bộ, đạp xe yên cao là phù hợp.",
-"nghe": "Đi bộ đạp sẽ yên cao là phù hợp.",
-"giay": 1.9,
-"giong": 0.89
-},
-{
-"k": "de2630c9",
-"noi": "Dùng ghế ngồi vệ sinh có khung hoặc bệ ngồi cao, lắp tay vịn trước khi về nhà.",
-"nghe": "Dùng ghế ngồi vệ sinh có cung hoặc bệnh ngồi cao, lắp tay vịn trước khi về nhà.",
-"giay": 4.2,
-"giong": 0.89
-},
-{
-"k": "6a391f04",
-"noi": "Biến chứng này ít gặp, thường xuất hiện trong những giờ hoặc vài ngày đầu, đôi khi muộn hơn.",
-"nghe": "đến chứng này ít gặp thường xuất hiện trong những giờ hoặc vài ngày đầu đôi khi một hơn.",
-"giay": 4.3,
-"giong": 0.89
-},
-{
-"k": "e3af7fe9",
-"noi": "Bí tiểu, són tiểu hoặc không giữ được phân.",
-"nghe": "bí tiểu, xón tiểu hoặc không giữ được phân.",
-"giay": 2.1,
-"giong": 0.89
-},
-{
-"k": "448a7c74",
-"noi": "Không ăn uống, vì có thể phải mổ gấp.",
-"nghe": "Công ăn uống vì có thể phải mổ gấp.",
-"giay": 2.1,
-"giong": 0.89
-},
-{
-"k": "54d2507a",
-"noi": "Khác nhau ở số đường vào, còn cách chăm sóc và dấu hiệu nguy hiểm thì giống nhau.",
-"nghe": "khác nhau ở số đường vào, con tách chăm sóc và dấu hiệu nguy hiểm thì giống nhau.",
-"giay": 4.0,
-"giong": 0.89
-},
-{
-"k": "18c61fac",
-"noi": "Khi nằm và khi tắm có đeo đai không?",
-"nghe": "khi nằm và khi tấm có đeo đai không?",
-"giay": 1.9,
-"giong": 0.89
-},
-{
-"k": "1f7520a4",
-"noi": "Khi được tháo đai, vẫn giữ lưng thẳng và lăn người cả khối, không cúi hoặc vặn lưng.",
-"nghe": "Khi được tháo đai, vẫn giữ lưng thẳng và lăn người cả khối, không cuối hoặc vặt lưng.",
-"giay": 4.6,
-"giong": 0.89
-},
-{
-"k": "ce1a677f",
-"noi": "Tin nhắn có thể không được trả lời ngay.",
-"nghe": "Tiếng nhắn có thể không được trả lời ngay.",
-"giay": 1.8,
-"giong": 0.89
-},
-{
-"k": "832e2991",
-"noi": "Bắt đầu chạy thẳng, đường bằng, xen kẽ đi bộ.",
-"nghe": "bắt đầu chạy thẳng đường bằng xem kẽ đi bộ.",
-"giay": 2.3,
-"giong": 0.9
-},
-{
-"k": "e32ef778",
-"noi": "Có thêm vết mổ nhỏ ở mặt ngoài cổ chân, cần giữ khô và theo dõi như vết mổ ở gối.",
-"nghe": "Có thêm vết mồ nhỏ ở mặt ngoài cổ chân, cần giữ khô và theo dõi như vết mồ ở gối.",
-"giay": 4.7,
-"giong": 0.9
-},
-{
-"k": "995b8db6",
-"noi": "Khi ngủ và khi đi có cần đeo nẹp không?",
-"nghe": "khi ngủ và khi đi có cần đeo nạch không?",
-"giay": 2.1,
-"giong": 0.9
-},
-{
-"k": "22bd13ee",
-"noi": "Người có nguy cơ cao kiêng chặt đủ một năm.",
-"nghe": "người có nguy cơ cao kiên chặt đủ một năm.",
-"giay": 2.1,
-"giong": 0.9
-},
-{
-"k": "59d8b80b",
-"noi": "Bạn cứ hỏi thẳng bác sĩ về những việc này.",
-"nghe": "Bạn cứ hỏi thằng bác sĩ về những việc này.",
-"giay": 2.2,
-"giong": 0.9
-},
-{
-"k": "f406e3c8",
-"noi": "Xử lý sớm thì khả năng hồi phục tốt hơn.",
-"nghe": "Sự lý sớm thì khả năng hồi phục tốt hơn.",
-"giay": 2.3,
-"giong": 0.9
-},
-{
-"k": "7dc3d758",
-"noi": "Chân yếu đi, bước hụt, không nhấc được bàn chân.",
-"nghe": "chân yếu đi bước hụt không nhất được bàn chân.",
-"giay": 2.3,
-"giong": 0.9
-},
-{
-"k": "c96b6b80",
-"noi": "Kiểm tra da bàn chân mỗi ngày nếu còn tê.",
-"nghe": "kiểm tra xa bàn chân mỗi ngày nếu còn tê.",
-"giay": 2.4,
-"giong": 0.9
-},
-{
-"k": "b34dbf60",
-"noi": "Đeo đai trước khi ngồi dậy, đứng và đi lại.",
-"nghe": "đeo đa trước khi ngồi dậy, đứng và đi lại.",
-"giay": 2.1,
-"giong": 0.9
-},
-{
-"k": "a82c1517",
-"noi": "Đau đầu nhiều khi ngồi hoặc đứng, đỡ khi nằm.",
-"nghe": "đau đồng nhiều khi ngồi hoặc đứng, đỡ khi nằm.",
-"giay": 2.4,
-"giong": 0.9
-},
-{
-"k": "16969474",
-"noi": "Đau thường giảm trước, còn tê hồi phục chậm hơn, nhất là khi dây thần kinh đã bị ép lâu.",
-"nghe": "đau thường giảm trước, còn tê hồ phục chậm hơn nhất là khi giây thần kinh đã bị ép lâu.",
-"giay": 4.6,
-"giong": 0.9
-},
-{
-"k": "a680e7c8",
-"noi": "Không tiện đọc thì bấm vào hình cái loa để nghe.",
-"nghe": "Không tiện đọc thì bấm vào hình kấy loa để nghe.",
-"giay": 2.3,
-"giong": 0.91
-},
-{
-"k": "7ab7780f",
-"noi": "Bàn tay, bàn chân lạnh, tím, tái hoặc mất cảm giác.",
-"nghe": "bàn tay, bàn chân lạnh tím, tái hoặc mất cảm xác.",
-"giay": 3.0,
-"giong": 0.91
-},
-{
-"k": "be955316",
-"noi": "Tập thăng bằng khi có người hoặc điểm tựa bên cạnh.",
-"nghe": "đọc thăng bằng khi có người hoặc điểm tựa bên cạnh.",
-"giay": 2.1,
-"giong": 0.91
-},
-{
-"k": "6f95632b",
-"noi": "Tập tiếp đất bằng hai chân rồi một chân, sau đó mới đến đổi hướng và động tác riêng của môn thể thao.",
-"nghe": "Cập tiếp đất bằng hai chân rồi một chân, sau đó mới đến trổi hướng và động tác riêng của môn thể thao.",
-"giay": 5.3,
-"giong": 0.91
-},
-{
-"k": "831d535b",
-"noi": "Khi không còn dùng thuốc giảm đau gây buồn ngủ, đã bỏ nạng, chống chân vững và phanh gấp được an toàn.",
-"nghe": "Khi không còn dùng thuốc giảm đau khi buồn ngủ đã bỏ nạn chống chân vững và phanh gấp được an toàn.",
-"giay": 5.1,
-"giong": 0.91
-},
-{
-"k": "8b7b697a",
-"noi": "Nếu chưa rõ, hãy kiêng chặt và hỏi khi tái khám.",
-"nghe": "Nếu chưa rõ, hãy tin chặt và hỏi khi tái khám.",
-"giay": 2.8,
-"giong": 0.91
-},
-{
-"k": "b4751264",
-"noi": "Giữ vết mổ khô, dùng thuốc phòng huyết khối đúng đơn.",
-"nghe": "Giữ vết mổ Co dùng thuốc phòng huyết khối đúng đơn.",
-"giay": 2.4,
-"giong": 0.91
-},
-{
-"k": "bed7ba78",
-"noi": "bơi khi vết mổ lành hẳn và bác sĩ cho phép.",
-"nghe": "bơi khi vết mồ lành hẳn và bác sĩ cho phép.",
-"giay": 2.3,
-"giong": 0.91
-},
-{
-"k": "687df0d5",
-"noi": "Bắt đầu tập cơ bụng, cơ lưng khi được hướng dẫn.",
-"nghe": "bắt đầu tập cơ bụ cơ lưng khi được hướng dẫn.",
-"giay": 2.3,
-"giong": 0.91
-},
-{
-"k": "c9b135d5",
-"noi": "Không mang vật nặng vì nghĩ đã có đai bảo vệ.",
-"nghe": "không mang vật nặng vì nghĩ đã có tay bảo vệ.",
-"giay": 2.1,
-"giong": 0.91
-},
-{
-"k": "4bb44bd0",
-"noi": "Hãy nằm nghỉ và liên hệ nơi mổ ngay trong ngày.",
-"nghe": "Hãy nằm nghỉ và liên hệ nơi mồn ngay trong ngày.",
-"giay": 2.6,
-"giong": 0.91
-},
-{
-"k": "53faa303",
-"noi": "Luôn ưu tiên lời dặn riêng của bác sĩ mổ cho bạn.",
-"nghe": "luôn ưu tiên lời sạng riêng của bác sĩ mổ cho bạn.",
-"giay": 2.3,
-"giong": 0.92
-},
-{
-"k": "15ae5539",
-"noi": "Quyết định tùy vị trí, tuổi, triệu chứng và mức độ liền xương.",
-"nghe": "quyết định tùy vị trí, tuổi, triệu chứng và mức độ liền sương.",
-"giay": 3.1,
-"giong": 0.92
-},
-{
-"k": "8f5ceab1",
-"noi": "Chỉ chạy lại khi bác sĩ hoặc kỹ thuật viên đã kiểm tra.",
-"nghe": "chỉ chạy lại khi bác sĩ hoặc tỹ thuật viên đã kiểm tra.",
-"giay": 2.9,
-"giong": 0.92
-},
-{
-"k": "1448d4ed",
-"noi": "Nếu lấy gân mác dài, chỉ cử động trong mức không đau.",
-"nghe": "Nếu lấy kênh mác dài, chỉ cử động trong mức không đau.",
-"giay": 2.9,
-"giong": 0.92
-},
-{
-"k": "fd37d7c7",
-"noi": "Khi gối cao hơn háng, khớp bị gập quá mức và dễ trật.",
-"nghe": "Khi gối cao hơn tháng, khớp bị gập quá mức và dễ trật.",
-"giay": 3.0,
-"giong": 0.92
-},
-{
-"k": "2850d5d0",
-"noi": "Đi cấp cứu ngay, kể cả ban đêm, nếu có một dấu hiệu.",
-"nghe": "Đi cấp cứu ngay kể cả ban đêm nếu có một số hiệu.",
-"giay": 3.4,
-"giong": 0.92
-},
-{
-"k": "3548ca86",
-"noi": "Đeo đến ngày bác sĩ cho bỏ, rồi giảm dần theo hướng dẫn.",
-"nghe": "đau đến ngày bác sĩ cho bỏ rồi giảm dần theo hướng dẫn.",
-"giay": 3.0,
-"giong": 0.92
-},
-{
-"k": "0a1c9475",
-"noi": "Vết mổ nhỏ, nhưng đĩa đệm bên trong cần nhiều tuần để lành.",
-"nghe": "vết mổ nhỏ, nhưng đĩa đệp bên trong cần nhiều tuần để lành.",
-"giay": 2.9,
-"giong": 0.92
-},
-{
-"k": "00077b4f",
-"noi": "Điều quan trọng là tê không lan rộng và chân không yếu thêm.",
-"nghe": "Điều quan trọng là tê không nan rộng và chân không yếu thêm.\"",
-"giay": 2.8,
-"giong": 0.92
-},
-{
-"k": "af7bf931",
-"noi": "Cách phòng trật khớp, tập đi an toàn và nhận ra biến chứng sớm.",
-"nghe": "Tách phòng trật khớp tập đi an toàn và nhận ra biến chứng sớm.",
-"giay": 3.1,
-"giong": 0.93
-},
-{
-"k": "32431f6a",
-"noi": "Nếu không gọi được một một năm, đưa đến cơ sở y tế gần nhất.",
-"nghe": "nếu không khỏi được một một năm đưa đến cơ sở y tế gần nhất.",
-"giay": 3.2,
-"giong": 0.93
-},
-{
-"k": "6aa4c604",
-"noi": "Nếu lộ xương, che phủ và ép quanh vết thương, không ép lên đầu xương.",
-"nghe": "nếu lộ xương, tre phủ và ép quanh vết thương không ép lên đầu xương.",
-"giay": 3.8,
-"giong": 0.93
-},
-{
-"k": "d11b4091",
-"noi": "Có thể đau, bầm tím mặt sau hoặc mặt trong đùi trong những tuần đầu.",
-"nghe": "có thể đau bầm tiếm mặt sau hoặc mặt trong đùi trong những tuần đầu.",
-"giay": 3.4,
-"giong": 0.93
-},
-{
-"k": "20606952",
-"noi": "Khi muốn quay người, bước từng bước nhỏ, không đứng yên rồi vặn hông.",
-"nghe": "Khi muốn quay người, bước từng bước nhỏ, không đứng yên rồi vặt hông.",
-"giay": 3.5,
-"giong": 0.93
-},
-{
-"k": "1ee7ec7a",
-"noi": "Không trong ba tháng đầu, vì các tư thế này gập và xoay khớp nhiều.",
-"nghe": "không trong ba tháng đầu vì các tư thế này gập và xoay khớt nhiều.",
-"giay": 3.2,
-"giong": 0.93
-},
-{
-"k": "a85b46d9",
-"noi": "Phần lớn giảm dần theo thời gian, thường tính bằng tuần, có khi vài tháng.",
-"nghe": "phân lớn giảm dần theo thời gian thường tính bằng tuần có khi vài tháng.",
-"giay": 3.6,
-"giong": 0.93
-},
-{
-"k": "c2481b58",
-"noi": "Trước khi về, bạn phải đi tiểu được và cử động hai bàn chân tốt.",
-"nghe": "trước khi về bạn phải đi tiểu được và cử động 2 bàn chân tốt.",
-"giay": 3.4,
-"giong": 0.93
-},
-{
-"k": "5c6b2762",
-"noi": "Có thể phải dùng nạng và nẹp lâu hơn, và bắt đầu chịu lực muộn hơn.",
-"nghe": "có thể phải dùng nạng và nẹt lâu hơn và bắt đầu chịu lực muộn hơn.",
-"giay": 3.4,
-"giong": 0.94
-},
-{
-"k": "02b560f4",
-"noi": "Nói rõ ngày mổ, giờ bắt đầu yếu hoặc tê, và thuốc chống đông đang dùng.",
-"nghe": "Nói xõ ngày mổ giờ bắt đầu yếu hoặc tê và thuốc chống đông đang dùng.",
-"giay": 4.1,
-"giong": 0.94
-},
-{
-"k": "e937e0d3",
-"noi": "Tránh chườm nóng, hơ lửa hoặc ngâm nước nóng vùng tê, vì dễ bỏng mà không biết.",
-"nghe": "tránh trường nóng, hơ lửa hoặc ngâm nước nóng vùng tê vì dễ bỏng mà không biết.",
-"giay": 4.4,
-"giong": 0.94
-},
-{
-"k": "0d5d0747",
-"noi": "Không tự bỏ đai sớm, cũng không tự đeo kéo dài thêm, vì cơ lưng sẽ yếu đi.",
-"nghe": "không tự bỏ đai sớm, cũng không tự đeo kéo sài thêm vì cơ lưng sẽ yếu đi.",
-"giay": 4.5,
-"giong": 0.94
-},
-{
-"k": "5334e7dc",
-"noi": "Hướng dẫn ngắn, dễ làm theo cho người bệnh và người nhà, từ lúc bị nạn đến khi vận động trở lại.",
-"nghe": "hướng dẫn ngắn dễ làm theo cho người bệnh và người nhà từ lúc bị nạn đến khi vật động trở lại.",
-"giay": 5.1,
-"giong": 0.95
-},
-{
-"k": "9def35df",
-"noi": "Đeo đai rồi mới ngồi dậy, đi lại khi nhân viên y tế cho phép, có người đỡ lần đầu.",
-"nghe": "đeo đài rồi mới ngồi dậy, đi lại khi nhân viên y tế cho phép có người đỡ lần đầu.",
-"giay": 4.5,
-"giong": 0.95
-},
-{
-"k": "542b84fb",
-"noi": "Nếu bạn vẫn lo lắng hoặc triệu chứng nặng dần, hãy đi khám dù dấu hiệu không có trong danh sách.",
-"nghe": "Nếu bạn vẫn lo lắng hoặc chịu chứng nặng dần, hãy đi khám dù dấu hiệu không có trong danh sách.",
-"giay": 4.7,
-"giong": 0.95
-},
-{
-"k": "be93f692",
-"noi": "Làm gì, tập gì và tránh gì trong từng giai đoạn, từ ngày đầu về nhà đến khi chơi thể thao trở lại.",
-"nghe": "làm gì, tập gì và tránh gì trong từng giai đoạn từng ngày đầu về nhà đến khi chơi thể thao trở lại.",
-"giay": 5.1,
-"giong": 0.96
-},
-{
-"k": "b4ffbed6",
-"noi": "Trang này không lưu hay gửi thông tin của bạn đi đâu.",
-"nghe": "Trang này không lưu hay gửi thông tin của bạn đi đâu.",
-"giay": 2.6,
-"giong": 1.0
-},
-{
-"k": "bd260760",
-"noi": "Đau cổ, đau lưng kèm tê hoặc yếu tay chân.",
-"nghe": "đau cổ, đau lưng, kèm tê hoặc yếu tay chân.",
-"giay": 2.7,
-"giong": 1.0
-},
-{
-"k": "c46861a4",
-"noi": "Làm sớm, trước khi tay chân sưng lên.",
-"nghe": "Làm sớm trước khi tay chân sưng lên.",
-"giay": 2.3,
-"giong": 1.0
-},
-{
-"k": "ed90c874",
-"noi": "Không nên làm.",
-"nghe": "Không nên làm.",
-"giay": 0.6,
-"giong": 1.0
-},
-{
-"k": "31d43a6a",
-"noi": "Nên làm.",
-"nghe": "Nên làm.",
-"giay": 0.4,
-"giong": 1.0
-},
-{
-"k": "a4e0d43f",
-"noi": "Chỉ đi trên bột khi bác sĩ cho phép.",
-"nghe": "chỉ đi trên bột khi bác sĩ cho phép.",
-"giay": 1.8,
-"giong": 1.0
-},
-{
-"k": "c9e01bac",
-"noi": "Không ngâm bột trong nước, kể cả khi đã bọc.",
-"nghe": "không ngâm bột trong nước kể cả khi đã bọc.",
-"giay": 2.0,
-"giong": 1.0
-},
-{
-"k": "c281d4a8",
-"noi": "Nếu thấy quá chặt, đến viện ngay để được nới.",
-"nghe": "nếu thấy quá chặt đến viện ngay để được nới.\"",
-"giay": 2.2,
-"giong": 1.0
-},
-{
-"k": "550d597c",
-"noi": "Báo mọi thuốc đang dùng, nhất là thuốc chống đông, tiểu đường, thuốc nam.",
-"nghe": "Báo mọi thuốc đang dùng nhất là thuốc chống đông, tiểu đường, thuốc Nam.",
-"giay": 3.7,
-"giong": 1.0
-},
-{
-"k": "d21f24e4",
-"noi": "Không tự mua thêm thuốc giảm đau hoặc kháng sinh.",
-"nghe": "không tự mua thêm thuốc giảm đau hoặc kháng sinh.",
-"giay": 2.3,
-"giong": 1.0
-},
-{
-"k": "d79aa55c",
-"noi": "Người có bệnh thận, tim hoặc tiểu đường hỏi bác sĩ về chế độ riêng.",
-"nghe": "người có bệnh thận tim hoặc tiểu đường hỏi bác sĩ về chế độ riêng.",
-"giay": 3.3,
-"giong": 1.0
-},
-{
-"k": "0936b278",
-"noi": "Khi được phép cử động.",
-"nghe": "khi được phép cử động.",
-"giay": 0.9,
-"giong": 1.0
-},
-{
-"k": "57f527cc",
-"noi": "Khi được phép chịu lực.",
-"nghe": "khi được phép chịu lực.",
-"giay": 1.0,
-"giong": 1.0
-},
-{
-"k": "0642bd9a",
-"noi": "Để đèn ngủ trên lối đi ban đêm.",
-"nghe": "để đèn ngủ trên lối đi ban đêm.",
-"giay": 1.7,
-"giong": 1.0
-},
-{
-"k": "d80e9245",
-"noi": "Hết đau chưa chắc xương đã liền.",
-"nghe": "hết đau chưa chắc xương đã liền.",
-"giay": 1.6,
-"giong": 1.0
-},
-{
-"k": "e9480ca0",
-"noi": "Không phải ai cũng cần.",
-"nghe": "không phải ai cũng cần.\"",
-"giay": 1.0,
-"giong": 1.0
-},
-{
-"k": "5fc88ffe",
-"noi": "Đi tái khám cần mang gì?",
-"nghe": "Đi tái khám cần mang gì?",
-"giay": 1.4,
-"giong": 1.0
-},
-{
-"k": "f7ef1f89",
-"noi": "Dùng thuốc phòng huyết khối đúng đơn.",
-"nghe": "dùng thuốc phòng huyết khối đúng đơn.",
-"giay": 1.4,
-"giong": 1.0
-},
-{
-"k": "37ff63be",
-"noi": "lấy lại sức cơ, thăng bằng.",
-"nghe": "Lấy lại sức cơ, thăng bằng.",
-"giay": 1.5,
-"giong": 1.0
-},
-{
-"k": "74765472",
-"noi": "Đạp xe tại chỗ đều đặn.",
-"nghe": "đạp xe tại chỗ đều đặn.",
-"giay": 1.3,
-"giong": 1.0
-},
-{
-"k": "774363de",
-"noi": "tập mạnh hơn, bắt đầu chạy.",
-"nghe": "Tập mạnh hơn, bắt đầu chạy.",
-"giay": 1.3,
-"giong": 1.0
-},
-{
-"k": "3a710566",
-"noi": "xét trở lại thể thao.",
-"nghe": "Xét trở lại thể thao.",
-"giay": 1.1,
-"giong": 1.0
-},
-{
-"k": "15fe9c36",
-"noi": "Nếu quên thuốc, gọi hỏi nơi điều trị.",
-"nghe": "nếu quên thuốc gọi hỏi nơi điều trị.",
-"giay": 2.0,
-"giong": 1.0
-},
-{
-"k": "09e678d3",
-"noi": "Nôn ra máu, đi ngoài phân đen hoặc có máu, tiểu ra máu.",
-"nghe": "Nôn ra máu, đi ngoài phân đen hoặc có máu, tiểu ra máu.",
-"giay": 3.4,
-"giong": 1.0
-},
-{
-"k": "3b70f813",
-"noi": "Ngã đập đầu, dù chưa thấy triệu chứng.",
-"nghe": "Ngã đập đầu, dù chưa thấy triệu chứng.",
-"giay": 2.0,
-"giong": 1.0
-},
-{
-"k": "59d48519",
-"noi": "Năm bài tập đầu tiên.",
-"nghe": "Năm bài tập đầu tiên",
-"giay": 1.1,
-"giong": 1.0
-},
-{
-"k": "35fc5d88",
-"noi": "đau nhói thì dừng.",
-"nghe": "Đau nhói thì dừng.",
-"giay": 0.9,
-"giong": 1.0
-},
-{
-"k": "3e1c5f3f",
-"noi": "Nâng chân thẳng.",
-"nghe": "Nâng chân thẳng.",
-"giay": 0.7,
-"giong": 1.0
-},
-{
-"k": "98fff82e",
-"noi": "Gọi nơi điều trị sớm.",
-"nghe": "gọi nơi điều trị sớm.",
-"giay": 1.1,
-"giong": 1.0
-},
-{
-"k": "76a76c96",
-"noi": "Lên xuống cầu thang thế nào?",
-"nghe": "Lên xuống cầu thang thế nào?",
-"giay": 1.4,
-"giong": 1.0
-},
-{
-"k": "452d5a31",
-"noi": "Luôn vịn tay vịn, có người đi cùng trong những ngày đầu.",
-"nghe": "luôn vịn tay vịn có người đi cùng trong những ngày đầu.",
-"giay": 2.6,
-"giong": 1.0
-},
-{
-"k": "a087df80",
-"noi": "Khi nào được đi xe máy, lái ô tô?",
-"nghe": "Khi nào được đi xe máy, lái ô tô?",
-"giay": 2.1,
-"giong": 1.0
-},
-{
-"k": "081bc25a",
-"noi": "Bao giờ đi làm lại?",
-"nghe": "bao giờ đi làm lại.",
-"giay": 1.1,
-"giong": 1.0
-},
-{
-"k": "f84d4cca",
-"noi": "Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.",
-"nghe": "Hãy nói rõ công việc của bạn để bác sĩ hẹn thời điểm phù hợp.",
-"giay": 3.1,
-"giong": 1.0
-},
-{
-"k": "7af47200",
-"noi": "Cần hỏi gì trước khi ra viện?",
-"nghe": "Cần hỏi gì trước khi ra viện?",
-"giay": 1.6,
-"giong": 1.0
-},
-{
-"k": "91367758",
-"noi": "Dùng thuốc phòng huyết khối trong bao nhiêu ngày?",
-"nghe": "dùng thuốc phòng huyết khối trong bao nhiêu ngày?",
-"giay": 1.9,
-"giong": 1.0
-},
-{
-"k": "450db02c",
-"noi": "Bắt chéo chân.",
-"nghe": "Bắt chéo chân",
-"giay": 0.7,
-"giong": 1.0
-},
-{
-"k": "4b51cdc2",
-"noi": "Chỉ chuyển sang mức này sau khi bác sĩ đã khám lại và đồng ý.",
-"nghe": "chỉ chuyển sang mức này sau khi bác sĩ đã khám lại và đồng ý.",
-"giay": 3.2,
-"giong": 1.0
-},
-{
-"k": "6dd304a8",
-"noi": "Bác sĩ sẽ cho biết bạn có thuộc nhóm này không.",
-"nghe": "Bác sĩ sẽ cho biết bạn có thuộc nhóm này không?",
-"giay": 2.3,
-"giong": 1.0
-},
-{
-"k": "f917ec33",
-"noi": "đi lại an toàn.",
-"nghe": "Đi lại an toàn!",
-"giay": 0.8,
-"giong": 1.0
-},
-{
-"k": "572b08d2",
-"noi": "Lần đầu phải có nhân viên y tế đỡ, vì dễ chóng mặt.",
-"nghe": "Lần đầu phải có nhân viên y tế đỡ vì dễ chóng mặt.\"",
-"giay": 2.9,
-"giong": 1.0
-},
-{
-"k": "7c72edce",
-"noi": "lấy lại sức cơ.",
-"nghe": "Lấy lại sức cơ.",
-"giay": 0.9,
-"giong": 1.0
-},
-{
-"k": "0e8a3f2c",
-"noi": "Đạp xe tại chỗ, yên cao.",
-"nghe": "đạp xe tại chỗ yên cao.",
-"giay": 1.5,
-"giong": 1.0
-},
-{
-"k": "498ad88a",
-"noi": "Khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.",
-"nghe": "khám lại và hỏi bác sĩ tư thế nào được nới, tư thế nào nên tránh lâu dài.",
-"giay": 4.2,
-"giong": 1.0
-},
-{
-"k": "b6507b6e",
-"noi": "Tái khám và chụp phim theo hẹn, kể cả khi không đau.",
-"nghe": "tái khám và chụp phim theo hẹn kể cả khi không đau.",
-"giay": 2.8,
-"giong": 1.0
-},
-{
-"k": "d0436f4c",
-"noi": "Sau đó, chỉ thử lại khi bác sĩ đã khám và đồng ý.",
-"nghe": "Sau đó, chỉ thử lại khi bác sĩ đã khám và đồng ý.",
-"giay": 3.1,
-"giong": 1.0
-},
-{
-"k": "992f3c66",
-"noi": "Khi nào được lái xe, quan hệ vợ chồng, đi làm?",
-"nghe": "khi nào được lái xe, quan hệ vợ chồng, đi làm.",
-"giay": 2.8,
-"giong": 1.0
-},
-{
-"k": "dde1b999",
-"noi": "phải nhận ra thật sớm.",
-"nghe": "Phải nhận ra thật sớm.",
-"giay": 1.1,
-"giong": 1.0
-},
-{
-"k": "ada08a18",
-"noi": "Chạm nhẹ hoặc quần áo cọ vào cũng khó chịu.",
-"nghe": "chạm nhẹ hoặc quần áo cọ vào cũng khó chịu.",
-"giay": 2.2,
-"giong": 1.0
-},
-{
-"k": "5d73c9e9",
-"noi": "Có thể xuất hiện sau vài ngày đầu dễ chịu.",
-"nghe": "có thể xuất hiện sau vài ngày đầu dễ chịu.",
-"giay": 2.1,
-"giong": 1.0
-},
-{
-"k": "9246cdfc",
-"noi": "Dùng thuốc giảm đau thần kinh đúng đơn.",
-"nghe": "dùng thuốc giảm đau thần kinh đúng đơn.",
-"giay": 1.8,
-"giong": 1.0
-},
-{
-"k": "767dbb1e",
-"noi": "Đi bộ nhẹ nhiều lần trong ngày.",
-"nghe": "đi bộ nhẹ nhiều lần trong ngày.",
-"giay": 1.6,
-"giong": 1.0
-},
-{
-"k": "1aef0a2e",
-"noi": "đi lại sớm, theo dõi kỹ.",
-"nghe": "Đi lại sớm theo dõi kỹ.",
-"giay": 1.7,
-"giong": 1.0
-},
-{
-"k": "1ecb85fd",
-"noi": "trở lại công việc.",
-"nghe": "trở lại công việc.",
-"giay": 0.8,
-"giong": 1.0
-},
-{
-"k": "d3e1e980",
-"noi": "Tăng sức cơ thân mình, học cách nâng vật đúng.",
-"nghe": "tăng sức cơ thân mình, học cách nâng vật đúng.",
-"giay": 2.3,
-"giong": 1.0
-},
-{
-"k": "0e9f934e",
-"noi": "Hãy theo dõi thật kỹ dấu hiệu tụ máu trong những ngày đầu.",
-"nghe": "Hãy theo dõi thật kỹ dấu hiệu tụ máu trong những ngày đầu.",
-"giay": 2.8,
-"giong": 1.0
-},
-{
-"k": "bee9d923",
-"noi": "đi viện trong ngày.",
-"nghe": "đi viện trong ngày.",
-"giay": 0.8,
-"giong": 1.0
-},
-{
-"k": "ffc38d5a",
-"noi": "Không tự uống lại sớm và cũng không tự bỏ thuốc.",
-"nghe": "không tự uống lại sớm và cũng không tự bỏ thuốc.",
-"giay": 2.3,
-"giong": 1.0
-},
-{
-"k": "24161403",
-"noi": "Chưa chọn dấu hiệu nào.",
-"nghe": "Chưa chọn dấu hiệu nào.",
-"giay": 1.0,
-"giong": 1.0
-},
-{
-"k": "061eaa86",
-"noi": "Bột có thể cần được kiểm tra hoặc thay.",
-"nghe": "Bột có thể cần được kiểm tra hoặc thay.",
-"giay": 1.9,
-"giong": 1.0
-},
-{
-"k": "93a5002a",
-"noi": "Nếu không gọi được một một năm, tìm người hỗ trợ đưa đến cơ sở y tế gần nhất.",
-"nghe": "nếu không gọi được một một năm, tìm người hỗ trợ đưa đến cơ sở y tế gần nhất.",
-"giay": 4.0,
-"giong": 1.0
-},
-{
-"k": "6dc89ef0",
-"noi": "Phần tương ứng đã mở bên dưới.",
-"nghe": "phần tương ứng đã mở bên dưới.",
-"giay": 1.6,
-"giong": 1.0
-}
+[
+0.0,
+"72f81e1d",
+"Nên.",
+"Hẹn gặp lại các bạn trong những video tiếp theo."
+],
+[
+0.0,
+"895ac0d0",
+"Tránh.",
+"Các bạn hãy đăng ký kênh để ủng hộ kênh của mình nhé."
+],
+[
+0.2,
+"f3f78112",
+"Ngồi ghế thấp, ngồi xổm.",
+"Môi kế thấp, môi sồm."
+],
+[
+0.29,
+"625e17af",
+"Da lô Nhắn Da lô không chín một chín một ba một bảy ba bảy.",
+"Gia lô nhắn Gia lô 0919131737."
+],
+[
+0.33,
+"5cf6f948",
+"gọi một một năm.",
+"gọi 1-1-5."
+],
+[
+0.33,
+"b3a00eb6",
+"gọi một một năm.",
+"gọi 1-1-5."
+],
+[
+0.47,
+"ce68276d",
+"Tổng đài bệnh viện một chín không không chín không chín năm.",
+"Tổng Đài Bệnh viện 19009095"
+],
+[
+0.5,
+"1190e6d7",
+"Cầm máu.",
+"Cầm màu"
+],
+[
+0.5,
+"29260233",
+"Huyết khối.",
+"Huyết khôi"
+],
+[
+0.5,
+"3aee00cc",
+"Ngã, nghe tiếng  rắc  hoặc gối lỏng, khuỵu.",
+"Ngã nghe tiếng sắc hoặc khối lòng khuyệu."
+],
+[
+0.5,
+"4a552031",
+"Dùng cây xỏ giày, xỏ tất.",
+"Dùng cây sò dày, sò tất."
+],
+[
+0.5,
+"abd47398",
+"Bước một.",
+"Bước muộn."
+],
+[
+0.5,
+"b5d244bf",
+"Bước hai.",
+"Bước 2"
+],
+[
+0.57,
+"c93295ab",
+"Khám lại sáng thứ Sáu ngày tám tháng một năm hai nghìn không trăm hai mươi bảy.",
+"Khám lại sáng thứ sáu ngày 8 tháng 1 năm 2027."
+],
+[
+0.6,
+"7da73881",
+"Chườm lạnh qua lớp vải.",
+"Trường lạnh qua lớp vài."
+],
+[
+0.6,
+"9078ef4d",
+"Đau dữ dội tăng nhanh.",
+"Đau sữ sội tăng nhanh"
+],
+[
+0.6,
+"a6f929d3",
+"Thứ Sáu ngày một tháng một năm hai nghìn không trăm hai mươi bảy nghỉ Tết Dương lịch.",
+"thứ sáu ngày 1 tháng 1 năm 2027 nghỉ Tết Dương Lịch."
+],
+[
+0.62,
+"5a77ce37",
+"Không tự mua thêm át pi rin, i bu pờ rô phen, đi cờ lô phê nắc hoặc thuốc nam, vì có thể tăng chảy máu.",
+"Không tự mua thêm artizine, ibucroxofen, diclofenac hoặc thuốc nam vì có thể tăng chảy máu."
+],
+[
+0.62,
+"d6fc8f2f",
+"Mỗi lần khoảng mười lăm đến hai mươi phút.",
+"Mỗi lần khoảng 15 đến 20 phút."
+],
+[
+0.63,
+"e07c3730",
+"Khoảng một đến hai trong một trăm người gặp phải.",
+"Khoảng 1 đến 2 trong 100 người gặp phải."
+],
+[
+0.67,
+"3517c2ee",
+"Gân mác dài.",
+"gân mát dài"
+],
+[
+0.67,
+"4fab9a23",
+"Thừa cân nhiều.",
+"thừa cân diều."
+],
+[
+0.67,
+"651abc3e",
+"Rách màng cứng.",
+"Sách màng cứng"
+],
+[
+0.67,
+"ccae930c",
+"Không dùng gấp đôi để bù.",
+"Không dùng các đôi để bùa."
+],
+[
+0.67,
+"e8088a3f",
+"Đang nằm viện.",
+"đang nằm Việt."
+],
+[
+0.7,
+"76c44a31",
+"Tê lan sang hai chân hoặc vùng bẹn, hậu môn.",
+"Tây Lan sang hai chân hoặc vùng bẻ tậu môn."
+],
+[
+0.71,
+"9e9c0781",
+"vết mổ rỉ dịch trong như nước.",
+"Vết mổ dị dịt trong như nước."
+],
+[
+0.71,
+"de803d67",
+"Giữ an toàn và gọi một một năm.",
+"Giữ an toàn và gọi 115."
+],
+[
+0.73,
+"1e1b9385",
+"Sốt, vết mổ đỏ lan, chảy mủ, hôi hoặc hở miệng.",
+"Suốt vết mổ đỏ lan, chảy mủ, khôi hoặc khở miệng."
+],
+[
+0.73,
+"4bf063bf",
+"Tránh tự tháo nẹp để đi lại hoặc tập gập gối.",
+"Tránh tự tháo nẹt để đi lại hoặc tập cập cối."
+],
+[
+0.75,
+"064a4af9",
+"Ngồi có tựa lưng.",
+"Ngôi có tựa lưng."
+],
+[
+0.75,
+"75d664c3",
+"Tránh chạy, nhảy hoặc đổi hướng đột ngột.",
+"Tránh chạy, nhảy hoặc đổi hướng tuột một."
+],
+[
+0.75,
+"78f850dc",
+"Nếu nghi trật khớp.",
+"Nếu nghi chật khớp,"
+],
+[
+0.75,
+"7a3583d4",
+"Không xoa bóp, chườm nóng hoặc bẻ lưng.",
+"Không xoa bóp, trường nắng hoặc bẻ lưng."
+],
+[
+0.75,
+"ac77a111",
+"Khó tiểu, són tiểu.",
+"Khó tiểu, xón tiểu."
+],
+[
+0.75,
+"b931e8dd",
+"Sốt, gối nóng đỏ, sưng đau tăng, vết mổ chảy mủ hoặc rỉ dịch kéo dài.",
+"Suốt cối nóng đỏ, sưng đau tăng, vết mổ chảy mù hoặc dị dịch kéo dài."
+],
+[
+0.75,
+"cdd0fc7e",
+"Nghi trật khớp khi.",
+"Nhi trật khớp khi"
+],
+[
+0.75,
+"dd1d9329",
+"Thuốc phòng huyết khối.",
+"Thuốc phòng huyết khôi"
+],
+[
+0.75,
+"de7e84d2",
+"Dùng cây gắp dài hoặc nhờ người khác.",
+"Dùng cây khách xài hoặc nhờ người khác."
+],
+[
+0.75,
+"ee830505",
+"Thoát vị tái phát.",
+"thốt vị tái phát."
+],
+[
+0.75,
+"f44adae1",
+"Cần làm ngay.",
+"chúng ta cần làm ngay."
+],
+[
+0.75,
+"f85f3509",
+"nằm nghiêng cả khối.",
+"Nằm nhiên cả khối"
+],
+[
+0.75,
+"fe3b419c",
+"Không cố đứng dậy.",
+"Không cố đứng xệ."
+],
+[
+0.76,
+"32ab1dc9",
+"Tựa lưng sát ghế, hai chân chạm sàn, đứng dậy đi lại sau ba mươi đến bốn mươi lăm phút.",
+"Tựa lưng sắt ghế, hai chân chạm sàn, đứng dậy đi lại sau 30 đến 45 phút."
+],
+[
+0.76,
+"df247038",
+"Ngày giờ khám Sáng thứ Sáu hằng tuần, từ bảy giờ đến mười một giờ.",
+"Ngày giờ khám sáng thứ sáu hàng tuần từ 7 giờ đến 11 giờ."
+],
+[
+0.77,
+"6bd758b1",
+"Tránh cúi gập người duỗi thẳng gối để kéo giãn mạnh sau đùi.",
+"Tránh cuối gập người rũi thẳng gối để kéo sẵn mạnh sau đùi."
+],
+[
+0.78,
+"4ea50f95",
+"Trượt mông ra mép ghế rồi mới đứng dậy.",
+"trượt mông ra mét kế rồi mới đứng dậy."
+],
+[
+0.78,
+"591c4bb3",
+"Nghi trật khớp, hoặc ngã rồi không đứng được.",
+"Nhi chật khớp hoặc ngã rồi không đứng được."
+],
+[
+0.78,
+"9731fd80",
+"Bột ướt, nứt, mềm, lỏng hoặc cọ đau da.",
+"Bột ướt, nước, mềm, lòng hoặc cọ đau da."
+],
+[
+0.79,
+"391c7c34",
+"Nẹp bằng thanh gỗ hoặc bìa cứng có lót vải, dài qua khớp trên và khớp dưới chỗ gãy.",
+"Nẹt bằng thanh khổ hoặc biệt cứng có lót vài, dài qua khớp trên và khớp dưới chỗ gãy."
+],
+[
+0.79,
+"57b9fcf8",
+"Sốt, ớn lạnh, vết mổ đỏ lan, chảy mủ hoặc rỉ dịch kéo dài.",
+"Suốt ớn lạnh, vết mổ đỏ lan, chảy mù hoặc gì dịch kéo dài."
+],
+[
+0.8,
+"12f01ca4",
+"Háng cao hơn gối, hai bàn chân đặt trên sàn.",
+"Hắng cao hơn khối, hai bàn chân đặt trên sàn."
+],
+[
+0.8,
+"284691af",
+"Tôi muốn khám đích danh bác sĩ Nguyễn Hữu Thuyết .",
+"Tôi muốn khám tích danh bác sĩ Nguyễn Hiệu Thuyết."
+],
+[
+0.8,
+"2a74898a",
+"Gập gối, giữ lưng thẳng.",
+"gập khối giữ lưng thẳng."
+],
+[
+0.8,
+"3258fe57",
+"Buộc vừa đủ, không siết.",
+"Buộc vừa đủ, không xiết."
+],
+[
+0.8,
+"423bc975",
+"Tê bì, rát bỏng ở chân sau mổ  dị cảm.",
+"Tê bì sát bỏng ở chân sau mổ dị càm."
+],
+[
+0.8,
+"49f2cd7e",
+"Trật khớp háng nhân tạo.",
+"Trật khớp Hán nhân tạo."
+],
+[
+0.8,
+"4fb36dbb",
+"Đột ngột khó thở, đau ngực hoặc ho ra máu.",
+"Đột ngột khó thở, đau ngực hoặc kho sa máu"
+],
+[
+0.8,
+"5171e1da",
+"Dấu hiệu cần đi viện.",
+"Dấu hiệu còn đi viện."
+],
+[
+0.8,
+"53930712",
+"Mặc quần áo mềm, rộng.",
+"Mặc quần áo mềm, dầu."
+],
+[
+0.8,
+"5ae54643",
+"Gọi một một năm ngay.",
+"gọi một một năm này."
+],
+[
+0.8,
+"84f6503e",
+"Xoay người trên chân mổ.",
+"Sai người trên chân mổ."
+],
+[
+0.8,
+"857a0e04",
+"Tránh kê gối dưới khoeo khi nằm, vì gối dễ bị co, khó duỗi thẳng.",
+"Tránh kê gối dưới khoao khi nằm vì gối sẽ bị co khó rũi thẳng."
+],
+[
+0.8,
+"858742ba",
+"Bắp chân sưng, đau, nóng.",
+"Bát chân sưng, đau, nóng."
+],
+[
+0.8,
+"9bc02705",
+"ngón tê bì, tím, lạnh hoặc không cử động được.",
+"Món tê bị tím, lạnh hoặc không cử động được."
+],
+[
+0.8,
+"a1bfdec5",
+"Rát bỏng, châm chích, kiến bò dọc một vùng chân.",
+"Rát bỏng trong chích kín bò dọc một vùng chân"
+],
+[
+0.8,
+"b220ea7c",
+"Tê vùng bẹn, hậu môn hoặc bộ phận sinh dục.",
+"Tê vùng bẻ thậu môn hoặc bộ phận sinh dục."
+],
+[
+0.82,
+"03e24638",
+"Không đắp lá, bôi dầu nóng hoặc xoa bóp chỗ đau.",
+"không đắt lá, bôi dầu nắng hoặc xoa bóp chỗ đau."
+],
+[
+0.82,
+"0deac0da",
+"Bác sĩ Nguyễn Hữu Thuyết, Trưởng khoa Phẫu thuật cột sống.",
+"Bác sĩ Nguyễn Hữu Thuyết, trường khoa phẫu thuật cuộc sống."
+],
+[
+0.82,
+"6cc2179b",
+"Báo bác sĩ nếu từng loét dạ dày, chảy máu, bệnh gan, thận, hoặc đang có thai.",
+"Báo bác sĩ nếu từng huét dạ dày, chảy máu, bệnh khan, thật hoặc đang có thai."
+],
+[
+0.83,
+"074ec684",
+"Gối dày giữ hai chân không chụm và không xoay vào trong.",
+"Gối giày giữ hai chân không trụm và không xoay vào trong."
+],
+[
+0.83,
+"2094cf27",
+"Gân cơ đùi sau  ham trinh.",
+"Gân cơ đuổi sau ham trinh."
+],
+[
+0.83,
+"2573746c",
+"Ngồi ghế cao, có tay vịn.",
+"Ngồi ghế cao, có tay vịt."
+],
+[
+0.83,
+"595ff5bf",
+"Địa chỉ ba trăm mười lăm Nguyễn Văn Linh, phường Tân An, thành phố Cần Thơ.",
+"Địa chỉ 315 Nguyễn Văn Linh, phường Tân An, thành phố Cần Thơ"
+],
+[
+0.83,
+"6c7e24dd",
+"Sơ cứu khi nghi gãy xương.",
+"Sơ cứu khi nhi gãy xương."
+],
+[
+0.83,
+"a4a0c87a",
+"Cúi nhặt đồ khi đang ngồi.",
+"Cúi nhạt đồ khi đang ngồi."
+],
+[
+0.83,
+"ebb8a765",
+"Trật khớp là khi chỏm khớp mới bật ra khỏi ổ cối.",
+"Chật khớp là khi tròn, khớp mới bật ra khỏi ổ cối."
+],
+[
+0.83,
+"f1ba7ef9",
+"Đột ngột khó thở, đau ngực.",
+"Đột một khó thở, đau ngực"
+],
+[
+0.85,
+"00c6b353",
+"Chảy máu không cầm, bầm tím lan nhanh, gối căng to đột ngột.",
+"Chảy máu không cầm, bầm tím lan nhanh, khối căng to đột một."
+],
+[
+0.85,
+"09e678d3",
+"Nôn ra máu, đi ngoài phân đen hoặc có máu, tiểu ra máu.",
+"Nôn da máu, đi ngoài phân đen hoặc có máu, tiểu da máu."
+],
+[
+0.85,
+"6bfba968",
+"Tránh tháo nẹp tập khi vết mổ chưa lành hoặc chưa cắt chỉ.",
+"Tránh tháo nè tập khi vết mổ chưa lành hoặc chưa cắt trì."
+],
+[
+0.86,
+"0e3d17b3",
+"Ép chặt bằng gạc hoặc vải sạch.",
+"ép chặt bằng cạc hoặc vải sạch."
+],
+[
+0.86,
+"2fe5d1d3",
+"hạ người bằng hai gối, ôm vật sát người rồi đứng lên bằng chân.",
+"Hạ người bằng hai khối, ôm vật sắt người rồi đứng lên bằng chân."
+],
+[
+0.86,
+"4ae427a7",
+"Kẹp gối giữa hai chân khi ngủ.",
+"Tẹp gối giữa hai chân khi ngủ."
+],
+[
+0.86,
+"4da464cc",
+"Không đứng, không nhấc được chân mổ.",
+"không đứng, không nhất được chân mổ."
+],
+[
+0.86,
+"65f63008",
+"Trường hợp khẩn cấp hãy gọi một một năm, không chờ tin nhắn trả lời.",
+"Trường hợp khẩn cấp hãy gọi 1-1-5, không chờ tin nhắn trả lời."
+],
+[
+0.86,
+"bdd18c47",
+"Nằm yên, giữ chân ở tư thế ít đau nhất, chèn gối hai bên.",
+"Nằm yên, giữ chân ở tư thế ít đau nhất trèn khối hai bên."
+],
+[
+0.86,
+"c42a1a34",
+"Không đặt đá trực tiếp lên da.",
+"không đặt đá trực tiếp lên ra."
+],
+[
+0.86,
+"c74d6992",
+"Khi đã được phép nâng vật nhẹ.",
+"Khi đã được phép nâng vật nghè,"
+],
+[
+0.86,
+"e88a160a",
+"Giữ nguyên tư thế, cố định lại.",
+"Dưỡng nguyên tư thế cố định lại."
+],
+[
+0.86,
+"ea61c663",
+"Không vặn lưng khi đang cầm đồ.",
+"không phạt lưng khi đang cầm đồ."
+],
+[
+0.88,
+"0a67edb6",
+"Gối không duỗi thẳng được hoặc bị kẹt.",
+"Gối không rũi thẳng được hoặc bị kẹt."
+],
+[
+0.88,
+"1d960f86",
+"Đi khám ngay nếu không nhấc được bàn chân hoặc tê nhiều ở mu bàn chân.",
+"Đi khám ngay nếu không nhấp được bàn chân hoặc tên nhiều ở mu bàn chân."
+],
+[
+0.88,
+"3b70f813",
+"Ngã đập đầu, dù chưa thấy triệu chứng.",
+"Nã đập đầu dù chưa thấy triệu chứng."
+],
+[
+0.88,
+"c46861a4",
+"Làm sớm, trước khi tay chân sưng lên.",
+"Làm sớm trước khi tay chân xưng lên."
+],
+[
+0.88,
+"e937e0d3",
+"Tránh chườm nóng, hơ lửa hoặc ngâm nước nóng vùng tê, vì dễ bỏng mà không biết.",
+"Tránh trường nóng, hơ lửa hoặc ngâm nước nóng vùng T vì dễ bỏng mà không biết."
+],
+[
+0.88,
+"f3ad183f",
+"Thay khớp vì hoại tử chỏm, gãy cổ xương đùi, hoặc đã từng mổ khớp háng đó.",
+"Thay khớp vì hoại từ tròm, gãy cổ xương đùi hoặc đã từng mổ khớp háng đó."
+],
+[
+0.89,
+"239c6b25",
+"Trong một số nghiên cứu nội soi qua lỗ liên hợp, khoảng một trong mười người gặp tình trạng này.",
+"Trong một số nghiên cứu nội soi qua lỗ liên hợp, khoảng 110 người gặp tình trạng này."
+],
+[
+0.89,
+"2f42b169",
+"Bàn chân tê nhiều hoặc không nhấc lên được.",
+"Bàn chân tê nhiều hoặc không nhất lên được."
+],
+[
+0.89,
+"84f58bfd",
+"Tránh ngồi xổm, quỳ, xoay người trên chân mổ.",
+"Tránh ngồi sồm, quỳ, xoay người trên chân mổ."
+],
+[
+0.89,
+"8773fd90",
+"Lơ mơ, ngất, khó thở hoặc da tái lạnh.",
+"Lơ mơ ngất khó thở hoặc ra tái lạnh."
+],
+[
+0.89,
+"93a5002a",
+"Nếu không gọi được một một năm, tìm người hỗ trợ đưa đến cơ sở y tế gần nhất.",
+"Nếu không gọi được 1-1-5, tìm người hỗ trợ đưa đến cơ sở y tế gần nhất."
+],
+[
+0.89,
+"d6ef3a27",
+"Vui lòng nhắn Da lô hoặc gọi tổng đài trước khi đến khám để khỏi mất công đi lại.",
+"Vui lòng nhắn xa lô hoặc gọi tổng đài trước khi đến khám tể khỏi mất công đi lại."
+],
+[
+0.89,
+"dbacf73d",
+"Lộ xương, vết thương sâu hoặc chảy máu nhiều.",
+"Lộ xương, vết thương sâu hoặc chảy móng nhiều."
+],
+[
+0.89,
+"e3af7fe9",
+"Bí tiểu, són tiểu hoặc không giữ được phân.",
+"Bí tiểu, xón tiểu hoặc không giữ được phân."
+],
+[
+0.89,
+"fb3aac34",
+"Bắp chân sưng, đau hoặc nóng mới xuất hiện.",
+"Bắp chân sưng, đau hoặc nắng mới xuất hiện."
+],
+[
+0.9,
+"046efdee",
+"Hẹn khám sớm nếu rát bỏng làm mất ngủ, không đỡ khi dùng thuốc, hoặc chưa giảm sau vài tuần.",
+"Hẹn khám sớm nếu sát bỏng là mất ngủ, không đỡ khi dùng thuốc hoặc chưa giảm sau vài tuần."
+],
+[
+0.9,
+"30dde9f7",
+"Bàn chân lạnh, tím, tê hoặc không nhấc lên được.",
+"Bàn chân lạnh tím, tê hoặc không nhấp lên được."
+],
+[
+0.9,
+"56e1c330",
+"Nghi gãy đùi, háng hoặc khung chậu, không đứng được.",
+"Nghi gãy đùi, háng hoặc khung trậu không đứng được."
+],
+[
+0.9,
+"7b53eb13",
+"Có cảm giác khớp bật ra hoặc nghe tiếng  cục .",
+"có cảm giác khước bật ra hoặc nghe tiếng cục."
+],
+[
+0.9,
+"7dc3d758",
+"Chân yếu đi, bước hụt, không nhấc được bàn chân.",
+"Chân yếu đi, bước hụt, không nhất được bàn chân."
+],
+[
+0.9,
+"c96b6b80",
+"Kiểm tra da bàn chân mỗi ngày nếu còn tê.",
+"Kiểm tra ra bàn chân mỗi ngày nếu còn tê."
+],
+[
+0.9,
+"e44ebfed",
+"Tránh tự ngừng đột ngột thuốc giảm đau thần kinh.",
+"Tránh tự ngừng đột một thuốc giảm đau thần kinh."
+],
+[
+0.91,
+"10e5b1ec",
+"Xem người bị nạn có tỉnh, có thở bình thường không.",
+"Xem người bị nạn có tình có thở bình thường không?"
+],
+[
+0.91,
+"5dab129f",
+"Bắp chân hoặc cả chân sưng, đau, nóng mới xuất hiện.",
+"Bắt chân hoặc cả chân sưng, đau, nóng mới xuất hiện."
+],
+[
+0.91,
+"85d9a257",
+"Tránh dồn hết trọng lượng ngay trong ngày đầu tập đi.",
+"Tránh rồn hết trọng lượng ngay trong ngày đầu tập đi."
+],
+[
+0.91,
+"da1616e9",
+"Gối sưng lại sau khi tăng tập, nghỉ vẫn không giảm.",
+"Gối xương lại sau khi tăng tập, nghỉ vẫn không giảm."
+],
+[
+0.92,
+"2850d5d0",
+"Đi cấp cứu ngay, kể cả ban đêm, nếu có một dấu hiệu.",
+"Đi cấp cứu ngay kể cả ban đêm nếu có một số hiệu."
+],
+[
+0.92,
+"30c346ff",
+"Chân mổ ngắn hơn, xoay vào trong hoặc ra ngoài khác thường.",
+"Chân mổ ngắn hơn, xoay vào trong hoặc ra ngoài khách thường."
+],
+[
+0.92,
+"3e16fce3",
+"Dùng đúng loại, đúng liều và đủ số ngày ghi trong đơn.",
+"Dùng đúng loại, đúng liều và đủ số ngày khi trong đơn."
+],
+[
+0.92,
+"643615ff",
+"Máu đọng trong ống sống có thể chèn ép dây thần kinh.",
+"Máu đặng trong ống sống có thể chèn ép dây thần kinh."
+],
+[
+0.92,
+"a5d8f7ec",
+"Không ăn uống, vì có thể cần gây mê để nắn khớp.",
+"Không ăn uống vì có thể cần cây mê để nắn khớp."
+],
+[
+0.92,
+"a5f7d25e",
+"Tay chân biến dạng, không cử động hoặc không chịu lực được.",
+"Tay chân biến sạm, không cử động hoặc không chịu lực được."
+],
+[
+0.92,
+"fd37d7c7",
+"Khi gối cao hơn háng, khớp bị gập quá mức và dễ trật.",
+"Khi gối cao hơn háng, khớp bị gập quá mức và dễ chật."
+],
+[
+0.92,
+"fd84e663",
+"Không vắt chân này qua chân kia, kể cả khi nằm hoặc ngồi.",
+"Không vắt chân này qua chân kia kể cả khi nằm hoặc mồi."
+],
+[
+0.93,
+"053f3784",
+"Đau háng đột ngột, dữ dội, thường sau khi cúi, xoay người hoặc ngã.",
+"Đau háng đột một, dữ dội, thường sau khi cúi, xoay người hoặc ngã."
+],
+[
+0.93,
+"e41bcc1f",
+"Co gối, lăn vai và hông cùng lúc sang một bên, lưng giữ thẳng.",
+"To gối, lăn vai và hông cùng lúc sang một bên, lưng giữ thẳng."
+],
+[
+0.94,
+"26431274",
+"Nếu chưa rõ mình được lấy gân nào, hãy hỏi bác sĩ hoặc xem giấy ra viện.",
+"Nếu chưa rõ mình được lấy gân nào, hãy hỏi bác sĩ hoặc xem giấy gia viện."
+],
+[
+0.94,
+"68fdcf16",
+"Sốt, ớn lạnh, vết mổ đỏ, chảy dịch hoặc đau lưng tăng dần sau khi đã đỡ.",
+"Suốt ớn lạnh, vết mổ đỏ, chảy dịch hoặc đau lưng tăng dần sau khi đã đỡ."
+],
+[
+0.94,
+"8fe24471",
+"Cử động cổ chân nhẹ nhàng, không gắng sức đẩy bàn chân ra ngoài khi chưa được phép.",
+"Cử động cổ chân nhẹ nhàng, không gắn sức đẩy bàn chân ra ngoài khi chưa được phép."
+],
+[
+0.94,
+"ac2af279",
+"Rễ thần kinh có thể bị kích thích khi mổ, dù mổ một cổng hay hai cổng.",
+"Dễ thần kinh có thể bị kích thích khi mổ dù mổ một cổng hay hai cổng."
+],
+[
+0.94,
+"ce7ccd60",
+"gọi một một năm hoặc đến bệnh viện có khoa cột sống, đồng thời gọi nơi đã mổ.",
+"gọi một một năm hoặc đến bệnh viện có khoa cô sống, đồng thời gọi nơi đã mổ."
+],
+[
+0.96,
+"811ecf49",
+"Không tập móc gót có tạ hoặc dây kháng lực khi chưa được phép.",
+"Không tập móc có tạ hoặc dây kháng lực khi chưa được phép."
+],
+[
+1.0,
+"01fad934",
+"bấm chuông gọi điều dưỡng ngay.",
+"Bấm chuông gọi điều dưỡng ngay."
+],
+[
+1.0,
+"02b560f4",
+"Nói rõ ngày mổ, giờ bắt đầu yếu hoặc tê, và thuốc chống đông đang dùng.",
+"Nói rõ ngày mổ giờ bắt đầu yếu hoặc tê và thuốc chống đông đang dùng."
+],
+[
+1.0,
+"02cbf7a3",
+"Không tự ngừng thuốc vì thấy khỏe.",
+"không tự ngừng thuốc vì thấy khỏe."
+],
+[
+1.0,
+"030e79a7",
+"Không nâng vật nặng trong giai đoạn đầu.",
+"không nâng vật nặng trong giai đoạn đầu."
+],
+[
+1.0,
+"0597669e",
+"Không được coi là dị cảm thông thường.",
+"không được coi là dị cảm thông thường."
+],
+[
+1.0,
+"05af875f",
+"Đi cấp cứu nếu phân đen, tiểu ra máu, chảy máu không cầm hoặc ngã đập đầu.",
+"Đi cấp cứu nếu phân đen, tiểu ra máu, chảy máu không cầm hoặc ngã đập đầu."
+],
+[
+1.0,
+"08928c03",
+"Không cho ăn uống nếu chấn thương nặng, vì có thể phải mổ sớm.",
+"Không cho ăn uống nếu chấn thương nặng vì có thể phải mổ sớm."
+],
+[
+1.0,
+"14e4e1e7",
+"Khi bắt đầu tập đi, mang giày vừa chân và tránh nền gồ ghề để không lật cổ chân.",
+"Khi bắt đầu tập đi, mang giày vừa chân và tránh nền gồ ghề để không lật cổ chân."
+],
+[
+1.0,
+"15fe9c36",
+"Nếu quên thuốc, gọi hỏi nơi điều trị.",
+"Nếu quên thuốc, gọi hỏi nơi điều trị."
+],
+[
+1.0,
+"168f0edb",
+"nhận ra và phòng tránh.",
+"Nhận ra và phòng tránh."
+],
+[
+1.0,
+"19981ae0",
+"Tránh đi lại nhiều khi gối còn sưng căng.",
+"Tránh đi lại nhiều khi gối còn sưng căng."
+],
+[
+1.0,
+"1e59400c",
+"Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ.",
+"Thuốc giúp giảm nguy cơ cục máu đông ở chân sau mổ."
+],
+[
+1.0,
+"2047fd17",
+"Tránh nhờ người khác bẻ gối.",
+"Tránh nhờ người khác bẻ gối."
+],
+[
+1.0,
+"20606952",
+"Khi muốn quay người, bước từng bước nhỏ, không đứng yên rồi vặn hông.",
+"Khi muốn quay người, bước từng bước nhỏ, không đứng yên rồi vặn hông."
+],
+[
+1.0,
+"2435d3d8",
+"Bột quá chặt.",
+"Bột quá chặt."
+],
+[
+1.0,
+"25f8c010",
+"Chân yếu đi hoặc yếu tăng dần.",
+"chân yếu đi hoặc yếu tăng dần."
+],
+[
+1.0,
+"2627d296",
+"Giúp dễ chịu hơn.",
+"giúp dễ chịu hơn."
+],
+[
+1.0,
+"27bef29c",
+"Đánh dấu tất cả những gì bạn đang gặp.",
+"đánh dấu tất cả những gì bạn đang gặp."
+],
+[
+1.0,
+"2827ad8b",
+"Đưa hai chân ra khỏi giường, dùng tay đẩy người lên.",
+"Đưa hai chân ra khỏi giường, dùng tay đẩy người lên."
+],
+[
+1.0,
+"30e2b770",
+"Theo dõi ngón tay, ngón chân.",
+"Theo dõi ngón tay, ngón chân."
+],
+[
+1.0,
+"31d43a6a",
+"Nên làm.",
+"Nên làm."
+],
+[
+1.0,
+"32431f6a",
+"Nếu không gọi được một một năm, đưa đến cơ sở y tế gần nhất.",
+"Nếu không gọi được một một năm đưa đến cơ sở y tế gần nhất."
+],
+[
+1.0,
+"387d0a25",
+"Tránh bỏ nạng sớm vì thấy đỡ đau.",
+"Tránh bỏ nạng sớm vì thấy đỡ đau."
+],
+[
+1.0,
+"3a130d97",
+"Uống hoặc tiêm vào cùng một giờ mỗi ngày.",
+"Uống hoặc tiêm vào cùng một giờ mỗi ngày."
+],
+[
+1.0,
+"408c500f",
+"Cần khám ngay trong ngày.",
+"Cần khám ngay trong ngày."
+],
+[
+1.0,
+"4215f5c8",
+"Chảy máu nhiều, ép không cầm.",
+"Chảy máu nhiều, ép không cầm."
+],
+[
+1.0,
+"42dc0dec",
+"Khi chưa chắc có gãy hay không, hãy xử trí như gãy xương.",
+"Khi chưa chắc có gãy hay không, hãy xử trí như gãy xương."
+],
+[
+1.0,
+"448a7c74",
+"Không ăn uống, vì có thể phải mổ gấp.",
+"Không ăn uống vì có thể phải mổ gấp."
+],
+[
+1.0,
+"450db02c",
+"Bắt chéo chân.",
+"Bắt chéo chân."
+],
+[
+1.0,
+"4b738299",
+"Đau dữ dội, tăng dần, uống thuốc và kê cao không đỡ.",
+"Đau dữ dội, tăng dần, uống thuốc và kê cao không đỡ."
+],
+[
+1.0,
+"4bb44bd0",
+"Hãy nằm nghỉ và liên hệ nơi mổ ngay trong ngày.",
+"Hãy nằm nghỉ và liên hệ nơi mổ ngay trong ngày."
+],
+[
+1.0,
+"4e0377a3",
+"Đến cấp cứu trong ngày.",
+"đến cấp cứu trong ngày."
+],
+[
+1.0,
+"50bb6dbb",
+"Nếu lạnh, tím hoặc tê sau khi nẹp, nới dây buộc và đi cấp cứu ngay.",
+"Nếu lạnh, tím hoặc tê sau khi nẹp, nới dây buộc và đi cấp cứu ngay."
+],
+[
+1.0,
+"544ee33f",
+"Đau dữ dội không đỡ dù đã uống thuốc theo đơn.",
+"Đau dữ dội không đỡ dù đã uống thuốc theo đơn."
+],
+[
+1.0,
+"54537a25",
+"Đau lưng hoặc chân dữ dội, tăng nhanh, thuốc không đỡ.",
+"Đau lưng hoặc chân dữ dội, tăng nhanh, thuốc không đỡ."
+],
+[
+1.0,
+"579e6fbd",
+"Tháo nhẫn, vòng, đồng hồ.",
+"tháo nhẫn vòng đồng hồ."
+],
+[
+1.0,
+"58febea9",
+"Nói rõ bạn đang dùng thuốc này khi nhổ răng, làm thủ thuật hoặc mua thuốc khác.",
+"Nói rõ bạn đang dùng thuốc này khi nhổ răng, làm thủ thuật hoặc mua thuốc khác."
+],
+[
+1.0,
+"5d73c9e9",
+"Có thể xuất hiện sau vài ngày đầu dễ chịu.",
+"có thể xuất hiện sau vài ngày đầu dễ chịu."
+],
+[
+1.0,
+"5f0d654f",
+"Cúi gập lưng để nâng đồ.",
+"Cúi gập lưng để nâng đồ."
+],
+[
+1.0,
+"6a391f04",
+"Biến chứng này ít gặp, thường xuất hiện trong những giờ hoặc vài ngày đầu, đôi khi muộn hơn.",
+"Biến chứng này ít gặp, thường xuất hiện trong những giờ hoặc vài ngày đầu, đôi khi muộn hơn."
+],
+[
+1.0,
+"6aa4c604",
+"Nếu lộ xương, che phủ và ép quanh vết thương, không ép lên đầu xương.",
+"Nếu lộ xương, che phủ và ép quanh vết thương, không ép lên đầu xương."
+],
+[
+1.0,
+"6ce80bfd",
+"Khi nào cần đi viện?",
+"Khi nào cần đi viện?"
+],
+[
+1.0,
+"71e18e85",
+"Gọi một một năm nếu bạn không tự đi được an toàn.",
+"Gọi một một năm nếu bạn không tự đi được an toàn."
+],
+[
+1.0,
+"73ab5211",
+"Không để ai kéo hoặc nắn chân.",
+"Không để ai kéo hoặc nắn chân."
+],
+[
+1.0,
+"75167d33",
+"Đã về nhà.",
+"Đã về nhà"
+],
+[
+1.0,
+"767dbb1e",
+"Đi bộ nhẹ nhiều lần trong ngày.",
+"Đi bộ nhẹ nhiều lần trong ngày."
+],
+[
+1.0,
+"779c5c45",
+"Chân vẫn khỏe, đi tiểu bình thường.",
+"Chân vẫn khỏe, đi tiểu bình thường."
+],
+[
+1.0,
+"7ab7780f",
+"Bàn tay, bàn chân lạnh, tím, tái hoặc mất cảm giác.",
+"Bàn tay, bàn chân lạnh, tím, tái hoặc mất cảm giác."
+],
+[
+1.0,
+"7f4fbcd0",
+"Đi cấp cứu ngay nếu.",
+"đi cấp cứu ngay nếu"
+],
+[
+1.0,
+"86719956",
+"Đến cấp cứu ngay bây giờ.",
+"Đến cấp cứu ngay bây giờ"
+],
+[
+1.0,
+"882bd6a3",
+"Lưu ý theo nơi lấy mảnh ghép.",
+"Lưu ý theo nơi lấy mảnh ghép."
+],
+[
+1.0,
+"8a069370",
+"Thuốc có thể gây buồn ngủ, chóng mặt, nên đứng dậy từ từ và chưa lái xe.",
+"Thuốc có thể gây buồn ngủ, chóng mặt nên đứng dậy từ từ và chưa lái xe."
+],
+[
+1.0,
+"8ccc8229",
+"thả chân, chống tay ngồi dậy.",
+"Thả chân chống tay ngồi dậy."
+],
+[
+1.0,
+"8d678086",
+"Tránh chủ quan vì gối đã hết đau.",
+"Tránh chủ quan vì gối đã hết đau."
+],
+[
+1.0,
+"9088fba4",
+"Tôi có cần đi viện ngay không?",
+"Tôi có cần đi viện ngay không?"
+],
+[
+1.0,
+"921b567f",
+"Đột ngột khó thở, đau ngực, ho ra máu hoặc ngất.",
+"Đột ngột khó thở, đau ngực, ho ra máu hoặc ngất."
+],
+[
+1.0,
+"9246cdfc",
+"Dùng thuốc giảm đau thần kinh đúng đơn.",
+"Dùng thuốc giảm đau thần kinh đúng đơn."
+],
+[
+1.0,
+"956e399c",
+"Liên hệ và đặt lịch khám.",
+"Liên hệ và đặt lịch khám."
+],
+[
+1.0,
+"98fff82e",
+"Gọi nơi điều trị sớm.",
+"Gọi nơi điều trị sớm."
+],
+[
+1.0,
+"9d7c1d86",
+"Nằm xuống thì làm ngược lại.",
+"Nằm xuống thì làm ngược lại."
+],
+[
+1.0,
+"a19d9ba1",
+"Có dấu hiệu nguy hiểm thì gọi một một năm hoặc đến cấp cứu.",
+"Có dấu hiệu nguy hiểm thì gọi một một năm hoặc đến cấp cứu."
+],
+[
+1.0,
+"a7fb0f2c",
+"Đau lan xuống chân trở lại như trước mổ, thường sau khi cúi hoặc nâng nặng.",
+"Đau lan xuống chân trở lại như trước mổ, thường sau khi cúi hoặc nâng nặng."
+],
+[
+1.0,
+"a82c1517",
+"Đau đầu nhiều khi ngồi hoặc đứng, đỡ khi nằm.",
+"Đau đầu nhiều khi ngồi hoặc đứng, đỡ khi nằm."
+],
+[
+1.0,
+"a85b46d9",
+"Phần lớn giảm dần theo thời gian, thường tính bằng tuần, có khi vài tháng.",
+"Phần lớn giảm dần theo thời gian, thường tính bằng tuần có khi vài tháng."
+],
+[
+1.0,
+"ada08a18",
+"Chạm nhẹ hoặc quần áo cọ vào cũng khó chịu.",
+"Chạm nhẹ hoặc quần áo cọ vào cũng khó chịu."
+],
+[
+1.0,
+"ae5157bc",
+"Không khám vào các ngày nghỉ lễ, Tết.",
+"không khám vào các ngày nghỉ lễ Tết."
+],
+[
+1.0,
+"af24bda3",
+"Không tự di chuyển người nghi chấn thương cổ, lưng, trừ khi nơi đó đang nguy hiểm.",
+"không tự di chuyển người nghi chấn thương cổ, lưng, trừ khi nơi đó đang nguy hiểm."
+],
+[
+1.0,
+"b0237b81",
+"Từng mổ cứng cột sống.",
+"Từng mổ cứng cột sống"
+],
+[
+1.0,
+"b4ffbed6",
+"Trang này không lưu hay gửi thông tin của bạn đi đâu.",
+"Trang này không lưu hay gửi thông tin của bạn đi đâu."
+],
+[
+1.0,
+"b6891017",
+"Ai cần cẩn thận hơn.",
+"Ai cần cẩn thận hơn."
+],
+[
+1.0,
+"b8a85e07",
+"Khi đăng ký, nói rõ.",
+"Khi đăng ký, nói rõ"
+],
+[
+1.0,
+"b9190a07",
+"Nguy cơ cao nhất trong vài tháng đầu, khi phần mềm quanh khớp chưa lành.",
+"Nguy cơ cao nhất trong vài tháng đầu khi phần mềm quanh khớp chưa lành."
+],
+[
+1.0,
+"bd260760",
+"Đau cổ, đau lưng kèm tê hoặc yếu tay chân.",
+"Đau cổ, đau lưng kèm tê hoặc yếu tay chân."
+],
+[
+1.0,
+"bee9d923",
+"đi viện trong ngày.",
+"Đi viện trong ngày"
+],
+[
+1.0,
+"bf11541a",
+"Hay gặp ở dị cảm.",
+"hay gặp ở dị cảm."
+],
+[
+1.0,
+"c6fb3520",
+"Phân đen, tiểu ra máu, bầm tím lan nhanh.",
+"Phân đen tiểu ra máu, bầm tím lan nhanh."
+],
+[
+1.0,
+"c827f30e",
+"Tê vùng da mặt trong cẳng chân có thể gặp, hãy báo khi tái khám.",
+"Tê vùng da mặt trong cẳng chân có thể gặp hãy báo khi tái khám."
+],
+[
+1.0,
+"c8689c77",
+"Có bệnh thần kinh, khó giữ thăng bằng hoặc hay quên.",
+"Có bệnh thần kinh, khó giữ thăng bằng hoặc hay quên."
+],
+[
+1.0,
+"ca1fc863",
+"Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ.",
+"Tránh châm cứu, bấm huyệt mạnh gần vết mổ khi chưa hỏi bác sĩ."
+],
+[
+1.0,
+"caf3310c",
+"Các biến chứng khác cần biết.",
+"Các biến chứng khác cần biết."
+],
+[
+1.0,
+"cb3ec140",
+"Tụ máu sau mổ.",
+"Tụ máu sau mổ."
+],
+[
+1.0,
+"ce1a677f",
+"Tin nhắn có thể không được trả lời ngay.",
+"tin nhắn có thể không được trả lời ngay."
+],
+[
+1.0,
+"d11b4091",
+"Có thể đau, bầm tím mặt sau hoặc mặt trong đùi trong những tuần đầu.",
+"Có thể đau, bầm tím mặt sau hoặc mặt trong đùi trong những tuần đầu."
+],
+[
+1.0,
+"d9036f8f",
+"Vết mổ chảy máu nhiều, ép không cầm.",
+"Vết mổ chảy máu nhiều, ép không cầm."
+],
+[
+1.0,
+"dbc0f43a",
+"Nhiễm trùng.",
+"Nhiễm trùng"
+],
+[
+1.0,
+"dde1b999",
+"phải nhận ra thật sớm.",
+"phải nhận ra thật sớm."
+],
+[
+1.0,
+"e32ef778",
+"Có thêm vết mổ nhỏ ở mặt ngoài cổ chân, cần giữ khô và theo dõi như vết mổ ở gối.",
+"Có thêm vết mổ nhỏ ở mặt ngoài cổ chân cần giữ khô và theo dõi như vết mổ ở gối."
+],
+[
+1.0,
+"e45f789d",
+"Nơi khám Phòng khám theo yêu cầu.",
+"Nơi khám phòng khám theo yêu cầu."
+],
+[
+1.0,
+"e8285ee2",
+"Nếu không yếu chân, hãy nghỉ và hẹn khám sớm.",
+"Nếu không yếu chân, hãy nghỉ và hẹn khám sớm."
+],
+[
+1.0,
+"eb4b66e5",
+"Nếu xuất hiện đau tăng, tê hoặc tím ngón, đi cấp cứu ngay.",
+"Nếu xuất hiện đau tăng, tê hoặc tím ngón, đi cấp cứu ngay."
+],
+[
+1.0,
+"ec39d4c8",
+"Không uống thêm thuốc giảm đau rồi chờ đến sáng.",
+"Không uống thêm thuốc giảm đau rồi chờ đến sáng."
+],
+[
+1.0,
+"ed02f4b8",
+"Không tự nắn, kéo xương hoặc đẩy xương lộ vào trong.",
+"Không tự nắn, kéo xương hoặc đẩy xương lộ vào trong."
+],
+[
+1.0,
+"ed90c874",
+"Không nên làm.",
+"Không nên làm."
+],
+[
+1.0,
+"edb33e40",
+"Chân sưng, đau bắp chân mới xuất hiện.",
+"Chân sưng, đau bắp chân mới xuất hiện."
+],
+[
+1.0,
+"f38742a8",
+"Gặp các dấu hiệu này phải đi cấp cứu ngay.",
+"Gặp các dấu hiệu này phải đi cấp cứu ngay."
+],
+[
+1.0,
+"f406e3c8",
+"Xử lý sớm thì khả năng hồi phục tốt hơn.",
+"Xử lý sớm thì khả năng hồi phục tốt hơn."
+],
+[
+1.0,
+"f5b639cf",
+"Nơi điều trị Trung tâm Chấn thương chỉnh hình, Bệnh viện Đa khoa Trung ương Cần Thơ.",
+"nơi điều trị trung tâm chấn thương chỉnh hình, Bệnh viện Đa khoa Trung ương Cần Thơ."
+]
 ]
