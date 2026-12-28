@@ -1,0 +1,25 @@
+name: Tao giong doc
+on:
+  push:
+    branches: [giong-doc]
+    paths: ['tao-giong/cau.json','tao-giong/tao.py','.github/workflows/giong.yml']
+permissions:
+  contents: write
+jobs:
+  tao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+      - run: pip install -q piper-tts faster-whisper
+      - run: python -m piper.download_voices vi_VN-vais1000-medium
+      - run: python tao-giong/tao.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add am tao-giong/bao-cao.json
+          git commit -m "Tao file giong doc"
+          git push
