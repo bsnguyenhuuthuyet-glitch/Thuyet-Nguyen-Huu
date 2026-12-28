@@ -15,10 +15,12 @@ def nghe(k):
     s=' '.join(z.text for z in m.transcribe(a,language='vi',beam_size=2)[0]).strip()
     return difflib.SequenceMatcher(None,g(d[k]['noi']),g(s)).ratio(),s
 r=[]
-for k in d:
+# Có chi-tao.json thì chỉ tạo lại các câu trong đó
+ct=json.load(open('tao-giong/chi-tao.json')) if os.path.exists('tao-giong/chi-tao.json') else d
+for k in ct:
     tot=1.45 if len(d[k]['noi'].split())>5 else 1.75
     noi(k,tot);ghi(k)
-    if k in qt:
+    if k in qt or len(ct)<50:
         e,s=nghe(k)
         if e<.75:
             for l in(1.6,1.9):
