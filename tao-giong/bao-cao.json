@@ -1,32 +1,326 @@
 [
 [
-0.24,
-"625e17af",
-"Số Da lô. không chín một chín một ba một bảy ba bảy.",
-"Số giả lô 0919131737."
+0.5,
+"6ba85570",
+"Đi bằng hai nạng.",
+"Đi bằng 2 nặng."
 ],
 [
-0.67,
-"abd47398",
-"Bước thứ nhất.",
-"Bước thư nhất"
+0.5,
+"78aab46f",
+"Không mang dép lê.",
+"không mang xếp lề."
 ],
 [
-0.67,
-"b5d244bf",
-"Bước thứ hai.",
-"Bước thứ 2"
+0.54,
+"ac0a9fea",
+"Ngồi ở mép giường một đến hai phút, hết choáng mới đứng lên.",
+"Môi ở mép dừng 1 đến 2 phút thết chóng mới đứng lên."
+],
+[
+0.7,
+"fcc5cc38",
+"Mang giày hoặc dép có quai sau, đế chống trượt.",
+"Mang giày hoặc xét có quai sao để chống trượt."
+],
+[
+0.75,
+"dfb1535e",
+"Không uống rượu bia.",
+"Không uống sượu bia."
+],
+[
+0.75,
+"fe1eac65",
+"Ngồi trên ghế chắc, có thảm chống trượt.",
+"Mùi trên ghế chắc có thảm trống trượt."
+],
+[
+0.8,
+"3efccf83",
+"Đi nạng trong ba tuần đầu, khi chưa tì chân.",
+"Đi nạn trong 3 tuần đầu khi chưa tì chân"
+],
+[
+0.8,
+"96c81c13",
+"Dọn thảm, dây điện và đồ đạc vướng lối đi.",
+"Dặn thảm, dây điện và đồ đạp vướng lối đi."
+],
+[
+0.8,
+"c7c3e75b",
+"Chân mổ luôn nhấc khỏi sàn, mắt nhìn phía trước.",
+"Chân mổ luôn nhớ còi sàn, mắt nhìn phía trước."
+],
+[
+0.8,
+"e386c60b",
+"Kiểm tra nạng mỗi ngày.",
+"Kiểm tra nạn mỗi ngày."
+],
+[
+0.82,
+"e210fea5",
+"Nếu gối bị khuỵu, dùng lại nạng và báo bác sĩ.",
+"Nếu gối bị khuyệu, dùng lại nạm và báo bác sĩ."
+],
+[
+0.82,
+"e21a41dc",
+"Lùi đến khi chân chạm ghế, duỗi chân mổ ra trước.",
+"Lùi đến khi chân chạm khế, rũi chân mổ ra trước."
+],
+[
+0.85,
+"88c45556",
+"Đưa nạng xuống trước, rồi chân mổ, sau cùng mới đến chân lành.",
+"Đưa nạm xuống trước, rồi chân mổ, sao cùng mới đến chân lành."
+],
+[
+0.85,
+"c2ddc5fa",
+"Chỉ bỏ nạng khi đi không khập khiễng và bác sĩ đồng ý.",
+"Chỉ bỏ nạn khi đi không khập khiễm và bác sĩ đồng ý."
+],
+[
+0.86,
+"9d16d25a",
+"Lau khô sàn ngay khi có nước.",
+"lau khô sản ngay khi có nước."
+],
+[
+0.86,
+"bcb4c9e0",
+"Phòng té ngã sau mổ dây chằng.",
+"Phòng té ngã sau mổ dây tràng."
+],
+[
+0.87,
+"c57e99d7",
+"Một cú ngã có thể làm hỏng mảnh ghép, bung vết mổ hoặc gãy xương.",
+"Một cú ngã có thể làm hỏng mảnh két, bung vết mổ hoặc cãi xương."
+],
+[
+0.88,
+"77b6f6f1",
+"Lần đầu xuống giường phải có người đỡ.",
+"Lần đầu xuống sườn phải có người đỡ."
+],
+[
+0.88,
+"9becf691",
+"Đầu nạng cách nách khoảng ba ngón tay.",
+"Đầu nạng cách nách khoảng 3 ngón tay."
+],
+[
+0.88,
+"d56e9633",
+"Tuần thứ bốn, khi bắt đầu tì chân.",
+"Tuần thứ 4 khi bắt đầu tì chân"
+],
+[
+0.89,
+"f650f378",
+"Trong hình, chân mang nẹp vàng là chân mổ.",
+"Trong hình, chân măng nẹp vàng là chân mổ."
+],
+[
+0.9,
+"05c125f6",
+"Gọi người giúp, giữ nẹp và không tì chân mổ.",
+"gọi người ruốt, giữ nẹp và không tì chân mổ."
+],
+[
+0.9,
+"dcfe84bc",
+"Vẫn dùng hai nạng và tăng lực tì từ từ.",
+"Vẫn dùng hai nạn và tăng lực tì từ từ."
+],
+[
+0.91,
+"2262c140",
+"Dồn sức vào hai bàn tay, không tì nách lên nạng.",
+"Dồn sức vào hai bàn tay, không tì nách lên nặng."
+],
+[
+0.92,
+"8cef1647",
+"Cầm hai nạng một bên, tay kia vịn ghế rồi hạ người xuống.",
+"Tầm hai nạng một bên, tay kia vịn ghế rồi hạ người xuống."
+],
+[
+0.92,
+"cbafbac4",
+"Khi chân còn tê hoặc yếu do thuốc tê, chưa tự đi lại.",
+"Khi chân còn tê hoặc yếu so thuốc tê, chưa tự đi lại."
+],
+[
+0.93,
+"07b60e4d",
+"Đưa hai nạng ra trước cùng lúc, dồn sức vào tay rồi bước chân lành.",
+"Đưa hai nạn ra trước cùng lúc, dồn sức vào tay rồi bước chân lành."
+],
+[
+0.93,
+"4eb7795c",
+"Đựng đồ trong túi đeo chéo hoặc ba lô nhỏ để rảnh hai tay.",
+"Đựng đồ trong túi đeo chéo hoặc ba lô nhỏ để dành hai tay."
 ],
 [
 1.0,
-"72f81e1d",
-"Những điều nên làm.",
-"Những điều nên làm"
+"3980b3b2",
+"Lau khô sàn trước khi đứng dậy.",
+"Lau khô sàn trước khi đứng dậy."
 ],
 [
 1.0,
-"895ac0d0",
-"Những điều cần tránh.",
-"Những điều cần tránh"
+"3d783959",
+"Nhảy lò cò, vịn bàn ghế để đi.",
+"Nhảy lò cò, vịn bàn ghế để đi."
+],
+[
+1.0,
+"42021ae7",
+"Dễ ngã nhất là một đến hai ngày đầu, khi vào nhà tắm, lên xuống cầu thang và lúc mới tập tì chân.",
+"Dễ ngã nhất là một đến hai ngày đầu khi vào nhà tắm, lên xuống cầu thang và lúc mới tập tì chân."
+],
+[
+1.0,
+"4846717b",
+"Một tay vịn tay vịn, có người đi phía sau.",
+"Một tay vịn tay vịn, có người đi phía sau."
+],
+[
+1.0,
+"4a8db1b2",
+"Lên cầu thang.",
+"Lên cầu thang."
+],
+[
+1.0,
+"4c959d1d",
+"Bàn ghế có thể trượt đi và làm bạn ngã.",
+"Bàn ghế có thể trượt đi và làm bạn ngã."
+],
+[
+1.0,
+"5881acc7",
+"Đi vệ sinh ban đêm thì gọi người đi cùng.",
+"Đi vệ sinh ban đêm thì gọi người đi cùng."
+],
+[
+1.0,
+"5a184033",
+"Không cố đứng dậy ngay.",
+"Không cố đứng dậy ngay."
+],
+[
+1.0,
+"705090ff",
+"Báo nơi mổ ngay trong ngày, dù bạn vẫn còn đi được.",
+"Báo nơi mổ ngay trong ngày dù bạn vẫn còn đi được."
+],
+[
+1.0,
+"8650bf14",
+"Ngồi khi tắm.",
+"Ngồi khi tắm."
+],
+[
+1.0,
+"91920422",
+"Gọi một một năm hoặc đi cấp cứu ngay nếu đập đầu, chân biến dạng, vết mổ bung hoặc chảy máu không cầm.",
+"Gọi một một năm hoặc đi cấp cứu ngay nếu đập đầu, chân biến dạng, vết mổ bung hoặc chảy máu không cầm."
+],
+[
+1.0,
+"93d3190c",
+"Cao su ở chân nạng mòn hoặc nứt thì thay ngay.",
+"Cao su ở chân nạng mòn hoặc nứt thì thay ngay."
+],
+[
+1.0,
+"a05bd3b7",
+"Hai ngày đầu sau mổ.",
+"Hai ngày đầu sau mổ."
+],
+[
+1.0,
+"c100f397",
+"Bọc kín chỗ mổ và làm theo lời dặn về nẹp.",
+"Bọc kín chỗ mổ và làm theo lời dặn về nẹp."
+],
+[
+1.0,
+"c5ef2887",
+"Thuốc giảm đau có thể gây buồn ngủ, chóng mặt.",
+"thuốc giảm đau có thể gây buồn ngủ  chóng mặt."
+],
+[
+1.0,
+"d03e1da8",
+"Chuẩn bị nhà cửa.",
+"Chuẩn bị nhà cửa."
+],
+[
+1.0,
+"d66ba856",
+"Có người đi phía trước.",
+"có người đi phía trước."
+],
+[
+1.0,
+"d867dd15",
+"Ngồi xuống từ từ.",
+"Ngồi xuống từ từ."
+],
+[
+1.0,
+"ddd84d5e",
+"Có người lớn ở cùng qua đêm.",
+"Có người lớn ở cùng qua đêm."
+],
+[
+1.0,
+"e1656ca3",
+"Đang dùng thuốc phòng huyết khối mà đập đầu thì phải đi cấp cứu, dù chưa thấy triệu chứng.",
+"Đang dùng thuốc phòng huyết khối mà đập đầu thì phải đi cấp cứu dù chưa thấy triệu chứng."
+],
+[
+1.0,
+"e89c8303",
+"Nếu lỡ bị ngã.",
+"Nếu lỡ bị ngã,"
+],
+[
+1.0,
+"ea061bc5",
+"Để đèn ngủ và điện thoại trong tầm tay.",
+"Để đèn ngủ và điện thoại trong tầm tay."
+],
+[
+1.0,
+"eb71795e",
+"Chân mổ chỉ đưa theo, không đặt lực.",
+"Chân mổ chỉ đưa theo, không đặt lực."
+],
+[
+1.0,
+"f15055f0",
+"Dù chỉ đi vài bước vẫn phải dùng hai nạng.",
+"Dù chỉ đi vài bước vẫn phải dùng hai nạng."
+],
+[
+1.0,
+"f733ef07",
+"Xuống cầu thang.",
+"xuống cầu thang."
+],
+[
+1.0,
+"f8c04ef5",
+"Bước chân lành lên trước, rồi đưa nạng và chân mổ lên theo.",
+"Bước chân lành lên trước, rồi đưa nạng và chân mổ lên theo."
 ]
 ]
