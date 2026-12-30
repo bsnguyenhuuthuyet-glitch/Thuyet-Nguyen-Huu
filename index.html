@@ -30,8 +30,8 @@ header>div{max-width:1080px;margin:auto}
 #size{background:none;color:var(--ink);border-color:var(--ink);padding:6px 14px;flex:none}
 .hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px 36px;align-items:center}
 .bs{display:grid;grid-template-columns:clamp(118px,36vw,220px) minmax(0,1fr);gap:clamp(16px,4vw,40px);align-items:center;margin-bottom:26px}.bs img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 0;border-radius:50%;border:5px solid #fff;box-shadow:0 0 0 3px #0e2f44}
-.kh{margin:0}.kh a{display:block;border-radius:12px;overflow:hidden;border:3px solid #fff;background:#0e2f44}.kh img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;transition:opacity .4s}.kh.mo img{opacity:0}.kh figcaption{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;margin-top:8px;font-size:.95rem;font-weight:600;line-height:1.35;min-height:4.050em}.kh button{min-height:36px;padding:4px 12px;font-size:.88rem;flex:none}.kh.nho{flex:1 1 100%;padding-top:18px;border-top:1px solid #ffffff55}.kh.nho a,.kh.nho figcaption{max-width:520px}.kh.nho button{border-color:#fff}.kh.to{display:none}
-@media(min-width:1000px){.bs{grid-template-columns:190px minmax(0,1fr) 300px;gap:32px}.bs div .ten{font-size:2.55rem}.kh.to{display:block}.kh.to a img{border:0;border-radius:0;box-shadow:none;aspect-ratio:4/3;object-fit:contain}.kh.nho{display:none}}
+.kh{margin:0}.kh a{display:block;border-radius:12px;overflow:hidden;border:3px solid #fff;background:#0e2f44}.kh img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;transition:opacity .4s}.kh.mo img{opacity:0}.kh figcaption{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;margin-top:8px;font-size:.95rem;font-weight:600;line-height:1.35;min-height:5.400em}.kh button{min-height:36px;padding:4px 12px;font-size:.88rem;flex:none}.kh.nho{flex:1 1 100%;padding-top:18px;border-top:1px solid #ffffff55}.kh.nho a,.kh.nho figcaption{max-width:520px}.kh.nho button{border-color:#fff}.kh.to{display:none}
+@media(min-width:1000px){.bs{grid-template-columns:190px minmax(0,1fr) 300px;gap:32px}.bs div .ten{font-size:2.55rem}.kh.to{display:block}.kh.to a img{border:0;object-position:50% 50%;border-radius:0;box-shadow:none;aspect-ratio:4/3;object-fit:contain}.kh.nho{display:none}}
 @media(prefers-reduced-motion:reduce){.kh img{transition:none}}
 .bs .hv{font-size:clamp(1.1rem,3.4vw,1.6rem);font-weight:600;line-height:1.3}.bs .ten{font-size:clamp(1.65rem,7vw,3.4rem);font-weight:700;line-height:1.12;margin:2px 0 8px}.bs .cv{font-size:clamp(1.15rem,3.8vw,1.8rem);font-weight:700;line-height:1.25}.bs .nv{margin-top:8px;line-height:1.4}
 .tabs{display:flex;gap:6px;margin-bottom:26px;border-bottom:2px solid var(--ink)}.tabs a{min-height:48px;padding:10px 14px;display:flex;align-items:center;font-weight:600;line-height:1.25;text-decoration:none;border-radius:10px 10px 0 0}@media(max-width:640px){.tabs{display:grid;grid-template-columns:1fr 1fr;border:0}.tabs a:last-child{grid-column:1/-1}.tabs a{border:2px solid var(--ink);border-radius:10px;justify-content:center;text-align:center;padding:8px}}.tabs a[aria-current]{background:var(--act);color:var(--acti)}
@@ -413,6 +413,14 @@ o.textContent='Hôm nay là ngày thứ '+n+' sau mổ, tuần thứ '+(Math.flo
 // HÌNH HỘI NGHỊ: thêm hình mới bằng cách thêm một dòng [tên file, chú thích]
 {const HINH=[
 ["han-quoc-2026.jpg","Hội nghị KOMISS & WSC 2026, Incheon, Hàn Quốc, tháng 11/2026"],
+["hoi-nghi/cot-song-can-tho-2026-1.jpg", "Hội nghị phẫu thuật cột sống quốc tế Cần Thơ lần thứ 5, năm 2026"],
+["hoi-nghi/15-nam-bv-dhyd-can-tho-1.jpg", "Hội nghị 15 năm Bệnh viện Trường Đại học Y Dược Cần Thơ, 18–19/12/2026"],
+["hoi-nghi/ctch-tphcm-2026-1.jpg", "Hội nghị thường niên lần thứ 31, Hội Chấn thương Chỉnh hình TP. Hồ Chí Minh, 15/8/2026"],
+["hoi-nghi/than-kinh-ha-noi-2026.jpg", "Hội nghị phẫu thuật thần kinh 2026, thực hành nội soi cột sống một cổng, Hà Nội, 12/12/2026"],
+["hoi-nghi/cot-song-can-tho-2026-2.jpg", "Hội nghị phẫu thuật cột sống quốc tế Cần Thơ lần thứ 5, năm 2026"],
+["hoi-nghi/bai-chay-2026.jpg", "Khóa chuyển giao kỹ thuật mổ nội soi cột sống, Bệnh viện Bãi Cháy, Quảng Ninh, 28/8/2026"],
+["hoi-nghi/15-nam-bv-dhyd-can-tho-2.jpg", "Hội nghị 15 năm Bệnh viện Trường Đại học Y Dược Cần Thơ, 18–19/12/2026"],
+["hoi-nghi/ctch-tphcm-2026-2.jpg", "Hội nghị thường niên lần thứ 31, Hội Chấn thương Chỉnh hình TP. Hồ Chí Minh, 15/8/2026"],
 ],K=[...document.querySelectorAll('.kh')];let i=0,dung=false,luot=0;
 const hien=()=>{const [f,c]=HINH[i],l=++luot,im=new Image();im.onload=()=>{if(l!==luot)return;K.forEach(k=>k.classList.add('mo'));setTimeout(()=>{if(l!==luot)return;K.forEach(k=>{const g=k.querySelector('img');g.src=f;g.alt=c;k.querySelector('a').href=f;k.querySelector('.kh-c').textContent=c;k.classList.remove('mo')})},400)};im.src=f};
 if(HINH.length>1){K.forEach(k=>{const n=k.querySelector('button');n.hidden=false;n.onclick=()=>{dung=!dung;K.forEach(x=>x.querySelector('button').textContent=dung?'Chạy tiếp':'Dừng')}});
