@@ -2902,5 +2902,225 @@
 "6e5a98e7": {
 "goc": "Không để đầu gối chụm vào trong.",
 "noi": "Không để đầu gối chụm vào trong."
+},
+"8c1fa7ea": {
+"goc": "Được tắm vòi sen sau mổ 48 giờ, nếu vết mổ khô và bác sĩ không dặn khác.",
+"noi": "Được tắm vòi sen sau mổ bốn mươi tám giờ, nếu vết mổ khô và bác sĩ không dặn khác."
+},
+"da196b84": {
+"goc": "Khi tắm, che kín vết mổ và ngồi ghế chắc.",
+"noi": "Khi tắm, che kín vết mổ và ngồi ghế chắc."
+},
+"ee7f6364": {
+"goc": "Những điều người bệnh hay hỏi nhất",
+"noi": "Những điều người bệnh hay hỏi nhất."
+},
+"6f344bb5": {
+"goc": "Sau mổ đau bao lâu là bình thường?",
+"noi": "Sau mổ đau bao lâu là bình thường?"
+},
+"fae63ca8": {
+"goc": "Đau nhiều nhất trong những ngày đầu, rồi giảm dần qua từng tuần.",
+"noi": "Đau nhiều nhất trong những ngày đầu, rồi giảm dần qua từng tuần."
+},
+"8f56bfba": {
+"goc": "Đau tăng nhẹ sau khi tập, nghỉ thì đỡ, là thường gặp.",
+"noi": "Đau tăng nhẹ sau khi tập, nghỉ thì đỡ, là thường gặp."
+},
+"b47bafba": {
+"goc": "Đi khám ngay trong ngày nếu đau ngày càng tăng, hoặc đau kèm sốt, sưng đỏ, chảy dịch.",
+"noi": "Đi khám ngay trong ngày nếu đau ngày càng tăng, hoặc đau kèm sốt, sưng đỏ, chảy dịch."
+},
+"26a75529": {
+"goc": "Đau dữ dội đột ngột, yếu chân hoặc tê tăng:",
+"noi": "Đau dữ dội đột ngột, yếu chân hoặc tê tăng."
+},
+"8f67ae7b": {
+"goc": "đến cấp cứu ngay.",
+"noi": "đến cấp cứu ngay."
+},
+"aa70eca4": {
+"goc": "Vết mổ ngứa, sưng, bầm tím bao lâu thì hết?",
+"noi": "Vết mổ ngứa, sưng, bầm tím bao lâu thì hết?"
+},
+"48aea10f": {
+"goc": "Ngứa nhẹ khi vết mổ đang lành là thường gặp.",
+"noi": "Ngứa nhẹ khi vết mổ đang lành là thường gặp."
+},
+"fd036cf7": {
+"goc": "Không gãi, không bôi thuốc lạ.",
+"noi": "Không gãi, không bôi thuốc lạ."
+},
+"0a06b7b6": {
+"goc": "Vết bầm có thể lan xuống thấp, đổi màu rồi mờ dần sau vài tuần.",
+"noi": "Vết bầm có thể lan xuống thấp, đổi màu rồi mờ dần sau vài tuần."
+},
+"0ce6771a": {
+"goc": "Sau thay khớp hoặc mổ lớn ở chân, sưng có thể kéo dài vài tháng.",
+"noi": "Sau thay khớp hoặc mổ lớn ở chân, sưng có thể kéo dài vài tháng."
+},
+"695947b3": {
+"goc": "Đi khám trong ngày nếu vết mổ đỏ lan, nóng, chảy mủ, hoặc bắp chân mới sưng đau.",
+"noi": "Đi khám trong ngày nếu vết mổ đỏ lan, nóng, chảy mủ, hoặc bắp chân mới sưng đau."
+},
+"c4436bec": {
+"goc": "Khi nào được tắm, gội đầu?",
+"noi": "Khi nào được tắm, gội đầu?"
+},
+"c1414325": {
+"goc": "Được tắm vòi sen sau mổ 48 giờ, nếu vết mổ khô, không rỉ dịch và bác sĩ không dặn khác.",
+"noi": "Được tắm vòi sen sau mổ bốn mươi tám giờ, nếu vết mổ khô, không rỉ dịch và bác sĩ không dặn khác."
+},
+"cefd8ae0": {
+"goc": "Nếu còn ống dẫn lưu hoặc vết mổ còn rỉ dịch thì chưa tắm.",
+"noi": "Nếu còn ống dẫn lưu hoặc vết mổ còn rỉ dịch thì chưa tắm."
+},
+"da1392b2": {
+"goc": "Nếu đang bó bột, không để bột ướt.",
+"noi": "Nếu đang bó bột, không để bột ướt."
+},
+"90736175": {
+"goc": "Che kín vết mổ, ngồi ghế chắc, tắm nhanh, sau đó thấm khô và thay băng nếu băng bị ướt.",
+"noi": "Che kín vết mổ, ngồi ghế chắc, tắm nhanh, sau đó thấm khô và thay băng nếu băng bị ướt."
+},
+"a09457ac": {
+"goc": "Có thể gội đầu sớm hơn nếu có người giúp và không làm ướt vết mổ.",
+"noi": "Có thể gội đầu sớm hơn nếu có người giúp và không làm ướt vết mổ."
+},
+"e5be1412": {
+"goc": "Không ngâm bồn, không bơi cho đến khi vết mổ lành hẳn.",
+"noi": "Không ngâm bồn, không bơi cho đến khi vết mổ lành hẳn."
+},
+"328ae8bb": {
+"goc": "Mổ nội soi thoát vị đĩa đệm rồi có tái phát không?",
+"noi": "Mổ nội soi thoát vị đĩa đệm rồi có tái phát không?"
+},
+"607554f8": {
+"goc": "Có thể, nhưng không nhiều:",
+"noi": "Có thể, nhưng không nhiều."
+},
+"429c96de": {
+"goc": "khoảng 3 đến 4 trong 100 người.",
+"noi": "khoảng ba đến bốn trong một trăm người."
+},
+"e47421af": {
+"goc": "Phần lớn xảy ra trong 6 tháng đầu.",
+"noi": "Phần lớn xảy ra trong sáu tháng đầu."
+},
+"383465a5": {
+"goc": "Để giảm nguy cơ, không mang vác nặng, không cúi vặn lưng, giữ cân nặng hợp lý và bỏ thuốc lá.",
+"noi": "Để giảm nguy cơ, không mang vác nặng, không cúi vặn lưng, giữ cân nặng hợp lý và bỏ thuốc lá."
+},
+"0d1c510f": {
+"goc": "Nếu đau lan xuống chân trở lại, hãy đi khám.",
+"noi": "Nếu đau lan xuống chân trở lại, hãy đi khám."
+},
+"d30ebcf8": {
+"goc": "Mổ cột sống có bị liệt không?",
+"noi": "Mổ cột sống có bị liệt không?"
+},
+"291f7b0a": {
+"goc": "Liệt nặng sau mổ nội soi thoát vị đĩa đệm thắt lưng là hiếm, nhưng không phải bằng không.",
+"noi": "Liệt nặng sau mổ nội soi thoát vị đĩa đệm thắt lưng là hiếm, nhưng không phải bằng không."
+},
+"909d2bf2": {
+"goc": "Khoảng 1 đến 5 trong 100 người có tê hoặc yếu mới sau mổ, nhiều trường hợp hồi phục dần.",
+"noi": "Khoảng một đến năm trong một trăm người có tê hoặc yếu mới sau mổ, nhiều trường hợp hồi phục dần."
+},
+"cb73a6fc": {
+"goc": "Nguy cơ của mỗi người khác nhau, hãy hỏi bác sĩ trước khi mổ.",
+"noi": "Nguy cơ của mỗi người khác nhau, hãy hỏi bác sĩ trước khi mổ."
+},
+"bdeb811e": {
+"goc": "Gọi một một năm hoặc đến cấp cứu ngay nếu yếu chân tăng, tê vùng yên ngựa, bí tiểu hoặc không giữ được tiểu, đại tiện.",
+"noi": "Gọi một một năm hoặc đến cấp cứu ngay nếu yếu chân tăng, tê vùng yên ngựa, bí tiểu hoặc không giữ được tiểu, đại tiện."
+},
+"bdb55c94": {
+"goc": "Khớp háng nhân tạo dùng được bao lâu?",
+"noi": "Khớp háng nhân tạo dùng được bao lâu?"
+},
+"f592465d": {
+"goc": "Trong các nghiên cứu theo dõi lâu dài, khoảng 6 trong 10 khớp vẫn còn dùng được sau 25 năm.",
+"noi": "Trong các nghiên cứu theo dõi lâu dài, khoảng sáu trong mười khớp vẫn còn dùng được sau hai mươi lăm năm."
+},
+"bab96543": {
+"goc": "Khớp bền hơn nếu giữ cân nặng hợp lý, tránh té ngã và tránh môn va chạm mạnh.",
+"noi": "Khớp bền hơn nếu giữ cân nặng hợp lý, tránh té ngã và tránh môn va chạm mạnh."
+},
+"0567e9e6": {
+"goc": "Nên khám lại theo hẹn, kể cả khi không đau.",
+"noi": "Nên khám lại theo hẹn, kể cả khi không đau."
+},
+"30b97759": {
+"goc": "Có nẹp vít hoặc khớp nhân tạo thì chụp MRI, đi máy bay được không?",
+"noi": "Có nẹp vít hoặc khớp nhân tạo thì chụp em rờ ai, đi máy bay được không?"
+},
+"ea91e679": {
+"goc": "Phần lớn người có nẹp vít hoặc khớp nhân tạo vẫn chụp MRI được.",
+"noi": "Phần lớn người có nẹp vít hoặc khớp nhân tạo vẫn chụp em rờ ai được."
+},
+"13aa126b": {
+"goc": "Luôn báo trước cho nhân viên chụp và mang theo giấy ra viện.",
+"noi": "Luôn báo trước cho nhân viên chụp và mang theo giấy ra viện."
+},
+"7a94d59a": {
+"goc": "Máy dò ở sân bay có thể kêu, nhất là với khớp nhân tạo.",
+"noi": "Máy dò ở sân bay có thể kêu, nhất là với khớp nhân tạo."
+},
+"32ae0968": {
+"goc": "Chỉ cần báo nhân viên an ninh.",
+"noi": "Chỉ cần báo nhân viên an ninh."
+},
+"a8f360a9": {
+"goc": "Nếu mới mổ, hỏi bác sĩ trước khi bay đường dài vì nguy cơ huyết khối.",
+"noi": "Nếu mới mổ, hỏi bác sĩ trước khi bay đường dài vì nguy cơ huyết khối."
+},
+"a9ba755d": {
+"goc": "Mổ cột sống xong, khi nào quan hệ vợ chồng được?",
+"noi": "Mổ cột sống xong, khi nào quan hệ vợ chồng được?"
+},
+"2173c449": {
+"goc": "Thường sau 2 đến 4 tuần, khi vết mổ đã lành, đi lại thoải mái và bác sĩ không dặn khác.",
+"noi": "Thường sau hai đến bốn tuần, khi vết mổ đã lành, đi lại thoải mái và bác sĩ không dặn khác."
+},
+"c3ed1cab": {
+"goc": "Nếu mổ hàn xương, bắt vít, hãy hỏi bác sĩ thời điểm riêng.",
+"noi": "Nếu mổ hàn xương, bắt vít, hãy hỏi bác sĩ thời điểm riêng."
+},
+"d5460928": {
+"goc": "Người mới mổ nên nằm ngửa, lưng được kê đỡ, để người kia chủ động.",
+"noi": "Người mới mổ nên nằm ngửa, lưng được kê đỡ, để người kia chủ động."
+},
+"a749a952": {
+"goc": "Tránh cúi, ưỡn hoặc vặn lưng.",
+"noi": "Tránh cúi, ưỡn hoặc vặn lưng."
+},
+"a421a60f": {
+"goc": "Đau thì dừng lại.",
+"noi": "Đau thì dừng lại."
+},
+"fe6a1f73": {
+"goc": "Chi phí mổ bao nhiêu, bảo hiểm y tế trả thế nào?",
+"noi": "Chi phí mổ bao nhiêu, bảo hiểm y tế trả thế nào?"
+},
+"e5d2f4bf": {
+"goc": "Chi phí tùy loại mổ, dụng cụ và số ngày nằm viện.",
+"noi": "Chi phí tùy loại mổ, dụng cụ và số ngày nằm viện."
+},
+"c08c81f4": {
+"goc": "Hãy hỏi bệnh viện bảng dự trù trước khi mổ.",
+"noi": "Hãy hỏi bệnh viện bảng dự trù trước khi mổ."
+},
+"25b22657": {
+"goc": "Mức bảo hiểm trả tùy thẻ và việc đi đúng tuyến.",
+"noi": "Mức bảo hiểm trả tùy thẻ và việc đi đúng tuyến."
+},
+"f11ed0aa": {
+"goc": "Mang theo thẻ bảo hiểm y tế, căn cước và giấy chuyển tuyến nếu có.",
+"noi": "Mang theo thẻ bảo hiểm y tế, căn cước và giấy chuyển tuyến nếu có."
+},
+"5f168933": {
+"goc": "Nên gọi tổng đài bệnh viện để hỏi trước.",
+"noi": "Nên gọi tổng đài bệnh viện để hỏi trước."
 }
 }
