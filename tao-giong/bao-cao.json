@@ -1,38 +1,332 @@
 [
 [
-0.71,
-"6e5a98e7",
-"Không để đầu gối chụm vào trong.",
-"Không để đầu gối trụm vào chăn."
+0.5,
+"8f67ae7b",
+"đến cấp cứu ngay.",
+"Đến cấp cựu ngày."
+],
+[
+0.53,
+"429c96de",
+"khoảng ba đến bốn trong một trăm người.",
+"Khoảng 3 đến 4 trong 100 người."
+],
+[
+0.75,
+"ea91e679",
+"Phần lớn người có nẹp vít hoặc khớp nhân tạo vẫn chụp em rờ ai được.",
+"Phần lớn người có nẹt viết hoặc khớp nhân tạo vẫn chuộc em giờ ai được."
+],
+[
+0.8,
+"26a75529",
+"Đau dữ dội đột ngột, yếu chân hoặc tê tăng.",
+"Đau dữ dội đột một yếu chân hoặc tây tăng."
+],
+[
+0.81,
+"f592465d",
+"Trong các nghiên cứu theo dõi lâu dài, khoảng sáu trong mười khớp vẫn còn dùng được sau hai mươi lăm năm.",
+"Trong các nghiên cứu theo dõi lâu dài, khoảng 6 trong 10 khớp vẫn còn dùng được sau 25 năm."
+],
+[
+0.82,
+"909d2bf2",
+"Khoảng một đến năm trong một trăm người có tê hoặc yếu mới sau mổ, nhiều trường hợp hồi phục dần.",
+"Khoảng 1 đến 500 người có tê hoặc yếu mới sau mổ, nhiều trường hợp hồi phục dần."
+],
+[
+0.82,
+"a9ba755d",
+"Mổ cột sống xong, khi nào quan hệ vợ chồng được?",
+"Mùa cổ sống xong, khi nào quan hệ vợ chồng được."
+],
+[
+0.82,
+"c1414325",
+"Được tắm vòi sen sau mổ bốn mươi tám giờ, nếu vết mổ khô, không rỉ dịch và bác sĩ không dặn khác.",
+"Được tắm vòi sen sau mổ 48 giờ nếu vết mổ khô không dị dịch và bác sĩ không dặn khắc."
+],
+[
+0.83,
+"a749a952",
+"Tránh cúi, ưỡn hoặc vặn lưng.",
+"tránh cúi, ưỡn hoặc vặt lưng."
+],
+[
+0.83,
+"c4436bec",
+"Khi nào được tắm, gội đầu?",
+"Khi nào được tắm, khội đầu."
+],
+[
+0.83,
+"e5d2f4bf",
+"Chi phí tùy loại mổ, dụng cụ và số ngày nằm viện.",
+"Chi phí tùy loại mổ, dụng cụ và số ngày năm Việt."
+],
+[
+0.83,
+"fd036cf7",
+"Không gãi, không bôi thuốc lạ.",
+"Không gãi, không bôi thút lạ."
+],
+[
+0.84,
+"8c1fa7ea",
+"Được tắm vòi sen sau mổ bốn mươi tám giờ, nếu vết mổ khô và bác sĩ không dặn khác.",
+"được tắm vòi sen sau mùa 48 giờ nếu vết mổ khô và bác sĩ không dặn khác."
+],
+[
+0.85,
+"13aa126b",
+"Luôn báo trước cho nhân viên chụp và mang theo giấy ra viện.",
+"Luôn báo trước cho nhân viên chuộc và mang theo giấy gia viện."
+],
+[
+0.85,
+"c3ed1cab",
+"Nếu mổ hàn xương, bắt vít, hãy hỏi bác sĩ thời điểm riêng.",
+"Nếu mù hành xương, bắt vít hãy hỏi bác sĩ thời điểm riêng."
+],
+[
+0.86,
+"d30ebcf8",
+"Mổ cột sống có bị liệt không?",
+"Mùa cột sống có bị liệt không?"
+],
+[
+0.86,
+"ee7f6364",
+"Những điều người bệnh hay hỏi nhất.",
+"Những điều người bệnh hay hò nhất"
+],
+[
+0.87,
+"0a06b7b6",
+"Vết bầm có thể lan xuống thấp, đổi màu rồi mờ dần sau vài tuần.",
+"Vết bầm có thể lan súng thấp, đổi màu rồi mở dần sau vài tuần."
+],
+[
+0.87,
+"f11ed0aa",
+"Mang theo thẻ bảo hiểm y tế, căn cước và giấy chuyển tuyến nếu có.",
+"Mang theo thẻ bảo hiểm y tế, căn cướp và giấy truyền tuyến nếu có."
 ],
 [
 0.88,
-"35c0f0a9",
-"Chỉ chuyển từ khung sang nạng hoặc gậy khi đi vững và được bác sĩ đồng ý.",
-"Chỉ chuyển từ khung sang nặng hoặc gậy khi đi vững phải được bác sĩ đồng ý."
+"30b97759",
+"Có nẹp vít hoặc khớp nhân tạo thì chụp em rờ ai, đi máy bay được không?",
+"Có nẹp viết hoặc khớp nhân tạo thì chụp em giờ ai đi máy bay được không?"
 ],
 [
 0.88,
-"95105803",
-"Đẩy ghế lùi hết cỡ, ngả lưng ghế.",
-"Đẩy ghế lùi hết cỡ, ngà lưng ghế."
+"e47421af",
+"Phần lớn xảy ra trong sáu tháng đầu.",
+"Phần lớn xảy ra trong 6 tháng đầu."
 ],
 [
-0.88,
-"ff24e762",
-"Khi nằm nghiêng, nằm nghiêng về bên lành và luôn kẹp gối dày giữa hai chân.",
-"Khi nằm nghiêng, nằm nghiêng về bên lành và luôn kẹp khối giày giữa hai chân."
+0.89,
+"695947b3",
+"Đi khám trong ngày nếu vết mổ đỏ lan, nóng, chảy mủ, hoặc bắp chân mới sưng đau.",
+"Đi khám trong ngày nếu vết mổ đỏ lan, nóng, chảy mủ hoặc bắp chân mối xương đau."
+],
+[
+0.89,
+"bab96543",
+"Khớp bền hơn nếu giữ cân nặng hợp lý, tránh té ngã và tránh môn va chạm mạnh.",
+"Khớp bền hơn nếu giữ cân nặng hợp lý, tránh té ngã và tránh môn pha chạm mạch."
+],
+[
+0.9,
+"2173c449",
+"Thường sau hai đến bốn tuần, khi vết mổ đã lành, đi lại thoải mái và bác sĩ không dặn khác.",
+"Thường sau 2 đến 4 tuần, khi vết mổ đã lành, đi lại thoải mái và bác sĩ không dặn khác."
+],
+[
+0.9,
+"48aea10f",
+"Ngứa nhẹ khi vết mổ đang lành là thường gặp.",
+"Người nhẹ khi vết mổ đang lành là thường gặp."
+],
+[
+0.9,
+"da196b84",
+"Khi tắm, che kín vết mổ và ngồi ghế chắc.",
+"Khi tắm, che kín vết mổ và mồi ghế chắc."
+],
+[
+0.92,
+"328ae8bb",
+"Mổ nội soi thoát vị đĩa đệm rồi có tái phát không?",
+"Mồ nội soi thoát vị đĩa đệm rồi có tái phát không?"
+],
+[
+0.93,
+"0ce6771a",
+"Sau thay khớp hoặc mổ lớn ở chân, sưng có thể kéo dài vài tháng.",
+"Sau thay khớp hoặc mổ lớn ở chân, xưng có thể kéo dài vài tháng."
+],
+[
+0.93,
+"7a94d59a",
+"Máy dò ở sân bay có thể kêu, nhất là với khớp nhân tạo.",
+"Máy sò ở sân bay có thể kêu nhất là với khớp nhân tạo."
+],
+[
+0.93,
+"cefd8ae0",
+"Nếu còn ống dẫn lưu hoặc vết mổ còn rỉ dịch thì chưa tắm.",
+"Nếu còn ống dẫn lưu hoặc vết mổ còn dị dịch thì chưa tắm."
+],
+[
+0.94,
+"b47bafba",
+"Đi khám ngay trong ngày nếu đau ngày càng tăng, hoặc đau kèm sốt, sưng đỏ, chảy dịch.",
+"Đi khám ngay trong ngày nếu đau ngày càng tăng hoặc đau kèm suốt, sưng đỏ, chảy dịch."
+],
+[
+0.95,
+"383465a5",
+"Để giảm nguy cơ, không mang vác nặng, không cúi vặn lưng, giữ cân nặng hợp lý và bỏ thuốc lá.",
+"để giảm nguy cơ không mang vác nặng, không cúi vặt lưng, giữ cân nặng hợp lý và bỏ thuốc lá."
+],
+[
+0.95,
+"90736175",
+"Che kín vết mổ, ngồi ghế chắc, tắm nhanh, sau đó thấm khô và thay băng nếu băng bị ướt.",
+"Che kín vết mổ, mồi ghế chắc, tắm nhanh, sau đó thấm khô và thay băng nếu băng bị ướt."
+],
+[
+0.96,
+"bdeb811e",
+"Gọi một một năm hoặc đến cấp cứu ngay nếu yếu chân tăng, tê vùng yên ngựa, bí tiểu hoặc không giữ được tiểu, đại tiện.",
+"Gọi một một năm hoặc đến cấp cứu ngay nếu yếu chân tăng, tê vùng yên ngượng, bí tiểu hoặc không giữ được tiểu, đại tiện."
 ],
 [
 1.0,
-"784555b2",
-"Xoay thân người cùng với chân, đưa từng chân vào xe.",
-"Xoay thân người cùng với chân, đưa từng chân vào xe."
+"0567e9e6",
+"Nên khám lại theo hẹn, kể cả khi không đau.",
+"nên khám lại theo hẹn kể cả khi không đau."
 ],
 [
 1.0,
-"c84316a6",
-"Quay lưng vào xe, đưa chân mổ ra trước rồi ngồi xuống từ từ.",
-"quay lưng vào xe, đưa chân mổ ra trước rồi ngồi xuống từ từ."
+"0d1c510f",
+"Nếu đau lan xuống chân trở lại, hãy đi khám.",
+"Nếu đau lan xuống chân trở lại, hãy đi khám."
+],
+[
+1.0,
+"25b22657",
+"Mức bảo hiểm trả tùy thẻ và việc đi đúng tuyến.",
+"Mức bảo hiểm trả tùy thẻ và việc đi đúng tuyến."
+],
+[
+1.0,
+"291f7b0a",
+"Liệt nặng sau mổ nội soi thoát vị đĩa đệm thắt lưng là hiếm, nhưng không phải bằng không.",
+"Liệt nặng sau mổ nội soi thoát vị đĩa đệm thắt lưng là hiếm nhưng không phải bằng không."
+],
+[
+1.0,
+"32ae0968",
+"Chỉ cần báo nhân viên an ninh.",
+"Chỉ cần báo nhân viên an ninh."
+],
+[
+1.0,
+"5f168933",
+"Nên gọi tổng đài bệnh viện để hỏi trước.",
+"Nên gọi Tổng Đài Bệnh viện để hỏi trước."
+],
+[
+1.0,
+"607554f8",
+"Có thể, nhưng không nhiều.",
+"có thể nhưng không nhiều."
+],
+[
+1.0,
+"6f344bb5",
+"Sau mổ đau bao lâu là bình thường?",
+"Sau mổ đau bao lâu là bình thường?"
+],
+[
+1.0,
+"8f56bfba",
+"Đau tăng nhẹ sau khi tập, nghỉ thì đỡ, là thường gặp.",
+"Đau tăng nhẹ sau khi tập, nghỉ thì đỡ là thường gặp."
+],
+[
+1.0,
+"a09457ac",
+"Có thể gội đầu sớm hơn nếu có người giúp và không làm ướt vết mổ.",
+"có thể gội đầu sớm hơn nếu có người giúp và không làm ướt vết mổ."
+],
+[
+1.0,
+"a421a60f",
+"Đau thì dừng lại.",
+"Đau thì dừng lại."
+],
+[
+1.0,
+"a8f360a9",
+"Nếu mới mổ, hỏi bác sĩ trước khi bay đường dài vì nguy cơ huyết khối.",
+"Nếu mới mổ, hỏi bác sĩ trước khi bay đường dài vì nguy cơ huyết khối."
+],
+[
+1.0,
+"aa70eca4",
+"Vết mổ ngứa, sưng, bầm tím bao lâu thì hết?",
+"Vết mổ ngứa sưng, bầm tím bao lâu thì hết."
+],
+[
+1.0,
+"bdb55c94",
+"Khớp háng nhân tạo dùng được bao lâu?",
+"khớp háng nhân tạo dùng được bao lâu."
+],
+[
+1.0,
+"c08c81f4",
+"Hãy hỏi bệnh viện bảng dự trù trước khi mổ.",
+"Hãy hỏi bệnh viện bảng dự trù trước khi mổ."
+],
+[
+1.0,
+"cb73a6fc",
+"Nguy cơ của mỗi người khác nhau, hãy hỏi bác sĩ trước khi mổ.",
+"Nguy cơ của mỗi người khác nhau, hãy hỏi bác sĩ trước khi mổ."
+],
+[
+1.0,
+"d5460928",
+"Người mới mổ nên nằm ngửa, lưng được kê đỡ, để người kia chủ động.",
+"Người mới mổ nên nằm ngửa, lưng được kê đỡ để người kia chủ động."
+],
+[
+1.0,
+"da1392b2",
+"Nếu đang bó bột, không để bột ướt.",
+"Nếu đang bó bột, không để bột ướt."
+],
+[
+1.0,
+"e5be1412",
+"Không ngâm bồn, không bơi cho đến khi vết mổ lành hẳn.",
+"Không ngâm bồn, không bơi cho đến khi vết mổ lành hẳn."
+],
+[
+1.0,
+"fae63ca8",
+"Đau nhiều nhất trong những ngày đầu, rồi giảm dần qua từng tuần.",
+"Đau nhiều nhất trong những ngày đầu rồi giảm dần qua từng tuần."
+],
+[
+1.0,
+"fe6a1f73",
+"Chi phí mổ bao nhiêu, bảo hiểm y tế trả thế nào?",
+"Chi phí mổ bao nhiêu, bảo hiểm y tế trả thế nào."
 ]
 ]
